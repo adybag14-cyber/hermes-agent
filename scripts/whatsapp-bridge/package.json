@@ -15,8 +15,11 @@
   },
   "overrides": {
     "sharp": "0.35.5",
-    "protobufjs": "^7.5.5",
+    "protobufjs": "7.6.6",
     "body-parser": "1.20.9",
-    "proxy-addr": "2.0.8"
+    "proxy-addr": "2.0.8",
+    "music-metadata": "11.16.1",
+    "qs": "6.17.1",
+    "ws@^8": "8.23.1"
   }
 }

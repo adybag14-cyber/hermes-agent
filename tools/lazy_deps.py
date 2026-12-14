@@ -107,8 +107,8 @@ LAZY_DEPS: dict[str, tuple[str, ...]] = {
 
     # ─── Memory providers ──────────────────────────────────────────────────
     "memory.hy_memory": (
-        "hy-memory @ git+https://github.com/adybag14-cyber/Hy-Memory.git@a4ba7bcaa8b6347febb966445814ea9a51ae1538",
-        "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@8f60a3606141bf1b388e0df57faf4982580a9384",
+        "hy-memory @ git+https://github.com/adybag14-cyber/Hy-Memory.git@58444c17e03d4a58ba45a4f40ecdb5e640421280",
+        "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@8f666e6778f8b44f4e8837df5328dc0718565ba3",
     ),
     "memory.honcho": ("honcho-ai==2.9.0",),
     "memory.hindsight": ("hindsight-client==1.2.1",),

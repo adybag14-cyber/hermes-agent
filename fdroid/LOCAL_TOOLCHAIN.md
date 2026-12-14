@@ -58,7 +58,11 @@ git -C "$FDROIDDATA_ROOT" diff -- \
 The render transaction requires exactly one current-version build, preserves
 the autoupdater-resolved full Git commit, every historical `Builds` entry, and
 all unrelated live metadata, and overlays the exact `sudo`, `ndk`, `gradle`,
-`gradleprops`, `scanignore`, and `prebuild` fields. It then verifies that
+`gradleprops`, `scanignore`, and `prebuild` fields. The live 0.13.162 build also has a separate runtime preparation
+command. The preview removes only this exact duplicate from the target
+build because the bound prebuild already performs it; a different command
+requires review and stops rendering. Direct verification rejects any
+remaining separate build command. It then verifies that
 `hermesFdroidSourceBinding=true` and the leading
 `android_fdroid_source_binding.py prepare` handoff match the committed template
 exactly. A missing/duplicate target, unresolved tag, old two-`sed` recipe,

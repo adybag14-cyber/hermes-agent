@@ -6,6 +6,8 @@ import com.chaquo.python.PythonPlugin
 import groovy.json.JsonSlurper
 import java.security.MessageDigest
 import org.gradle.api.artifacts.Configuration
+import org.gradle.jvm.toolchain.JavaLanguageVersion
+import org.gradle.jvm.toolchain.JavaToolchainService
 import java.nio.file.Files
 
 plugins {
@@ -259,7 +261,7 @@ val keystoreProperties = Properties().apply {
     }
 }
 val hasReleaseKeystore = keystoreProperties.isNotEmpty()
-val liteRtLmStableVersion = "0.19.1"
+val liteRtLmStableVersion = "0.20.1"
 val liteRtLmVersion = providers.gradleProperty("hermesLiteRtLmVersion")
     .getOrElse(liteRtLmStableVersion)
     .trim()
@@ -343,6 +345,12 @@ if (hermesSourceDigest.isNotBlank()) {
         "A source-bound release-evidence build must use the release LiteRT-LM version " +
             "$liteRtLmStableVersion, got $liteRtLmVersion"
     }
+}
+
+// LiteRT-LM 0.20.1 ships classfile 69. Resolve this launcher lazily for JVM tests
+// only; Android packaging and the F-Droid buildserver continue to use JDK 21.
+val hostTestLauncher = extensions.getByType<JavaToolchainService>().launcherFor {
+    languageVersion.set(JavaLanguageVersion.of(25))
 }
 
 android {
@@ -476,6 +484,7 @@ android {
         unitTests {
             isIncludeAndroidResources = true
             all { test ->
+                test.javaLauncher.set(hostTestLauncher)
                 test.maxParallelForks = 1
                 test.jvmArgs(
                     "--add-opens=java.base/java.io=ALL-UNNAMED",

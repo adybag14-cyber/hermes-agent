@@ -1311,3 +1311,90 @@ def test_autoupdater_preview_rejects_a_template_that_can_emit_unbound(tmp_path: 
             VERSION_CODE,
         )
     assert metadata.read_text(encoding="utf-8") == original
+
+
+# Independently copied from the central 0.13.162 metadata. The source-bound
+# template performs this preparation in prebuild rather than build.
+_LEGACY_RUNTIME_BUILD = (
+    '    build: ANDROID_NDK_HOME="/opt/android-sdk/ndk/27.3.13750724" python3 -B '
+    '../../scripts/prepare_android_python_runtime.py\n'
+    '      prepare --output "$HOME/.gradle/hermes-python-runtime" --work-dir '
+    '"$HOME/hermes-python-build"\n'
+)
+
+
+@pytest.mark.parametrize("newline", ["\n", "\r\n"])
+def test_preview_retires_only_target_duplicate_runtime_step(tmp_path: Path, newline: str):
+    binding = _load_binding_module()
+    template = REPO_ROOT / "fdroid/com.mobilefork.hermesagent.yml.template"
+    metadata = tmp_path / "preview.yml"
+    original = _autoupdater_metadata().replace(
+        "    subdir: android/app\n", "    subdir: android/app\n" + _LEGACY_RUNTIME_BUILD
+    )
+    metadata.write_bytes(original.replace("\n", newline).encode())
+    before = yaml.safe_load(original)
+    rendered = binding.render_autoupdate_metadata_preview(metadata, template)
+    assert rendered.commit == RESOLVED_RELEASE_COMMIT
+    payload = metadata.read_bytes()
+    text = payload.decode().replace(newline, "\n")
+    after = yaml.safe_load(text)
+    assert after["Builds"][0] == before["Builds"][0]
+    assert "build" not in after["Builds"][1]
+    assert text.count("prepare_android_python_runtime.py") == 2  # historical + target
+    assert before["Builds"][1]["antifeatures"] == after["Builds"][1]["antifeatures"]
+    binding.verify_autoupdate_metadata_preview(metadata, template)
+    binding.render_autoupdate_metadata_preview(metadata, template)
+    assert metadata.read_bytes() == payload
+
+
+def test_preview_rejects_a_different_or_reinserted_build_step(tmp_path: Path):
+    binding = _load_binding_module()
+    template = REPO_ROOT / "fdroid/com.mobilefork.hermesagent.yml.template"
+    metadata = tmp_path / "preview.yml"
+    previous = _autoupdater_metadata()
+    other = previous.replace("    antifeatures:", "    build: echo review-me\n    antifeatures:")
+    metadata.write_text(other, encoding="utf-8")
+    with pytest.raises(binding.FdroidSourceBindingError, match="unrecognized autoupdater build"):
+        binding.render_autoupdate_metadata_preview(metadata, template)
+    assert metadata.read_text(encoding="utf-8") == other
+    metadata.write_text(previous, encoding="utf-8")
+    binding.render_autoupdate_metadata_preview(metadata, template)
+    valid = metadata.read_text(encoding="utf-8")
+    metadata.write_text(
+        valid.replace("    antifeatures:", _LEGACY_RUNTIME_BUILD + "    antifeatures:"),
+        encoding="utf-8",
+    )
+    with pytest.raises(binding.FdroidSourceBindingError, match="separate build step"):
+        binding.verify_autoupdate_metadata_preview(metadata, template)
+
+
+def test_preview_rejects_a_template_with_a_second_build_step(tmp_path: Path):
+    binding = _load_binding_module()
+    metadata = tmp_path / "preview.yml"
+    metadata.write_text(_autoupdater_metadata(), encoding="utf-8")
+    original = REPO_ROOT / "fdroid/com.mobilefork.hermesagent.yml.template"
+    template = tmp_path / "template.yml"
+    template.write_text(
+        original.read_text(encoding="utf-8").replace(
+            "    prebuild:", _LEGACY_RUNTIME_BUILD + "    prebuild:"
+        ),
+        encoding="utf-8",
+    )
+    with pytest.raises(binding.FdroidSourceBindingError, match="second runtime build"):
+        binding.render_autoupdate_metadata_preview(metadata, template)
+    assert metadata.read_text(encoding="utf-8") == _autoupdater_metadata()
+
+
+def test_preview_requires_one_complete_release_identity(tmp_path: Path, monkeypatch):
+    binding = _load_binding_module()
+    metadata = tmp_path / "preview.yml"
+    metadata.write_text(_autoupdater_metadata(), encoding="utf-8")
+    template = REPO_ROOT / "fdroid/com.mobilefork.hermesagent.yml.template"
+    with pytest.raises(binding.FdroidSourceBindingError, match="supply both"):
+        binding.render_autoupdate_metadata_preview(metadata, template, VERSION_NAME)
+    identity = tmp_path / "release.version"
+    identity.write_text("versionName=0.13.159\n", encoding="utf-8")
+    monkeypatch.setattr(binding, "VERSION_FILE", identity)
+    with pytest.raises(binding.FdroidSourceBindingError, match="invalid F-Droid release identity"):
+        binding.render_autoupdate_metadata_preview(metadata, template)
+    assert metadata.read_text(encoding="utf-8") == _autoupdater_metadata()

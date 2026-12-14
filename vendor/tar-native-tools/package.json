@@ -1,0 +1,14 @@
+{
+  "name": "@mobilefork/tar-native-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stream adapter for older native addon installers using the pinned npm tar implementation",
+  "license": "MIT",
+  "main": "index.cjs",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "dependencies": {
+    "npm-tar": "npm:tar@8.0.2"
+  }
+}

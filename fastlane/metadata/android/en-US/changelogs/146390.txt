@@ -1,0 +1,1 @@
+Update LiteRT-LM to 0.20.1 and refresh the file-locking dependency shared by embedded Python and the build tools. Keep the existing model files and settings. Improve F-Droid build verification so the Python runtime preparation runs only once in the source-bound preview.
