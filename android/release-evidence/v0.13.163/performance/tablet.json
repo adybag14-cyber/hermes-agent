@@ -1,0 +1,259 @@
+{
+  "benchmark": {
+    "androidx_benchmark_coordinate": "androidx.benchmark:benchmark-macro-junit4:1.4.1",
+    "compilation_mode": "Full",
+    "iteration_count": 5,
+    "profiling_mode": "None",
+    "reporting_package_compilation_mode": "run-from-apk",
+    "runner": "androidx.test.runner.AndroidJUnitRunner",
+    "suppressed_errors": [
+      "EMULATOR"
+    ],
+    "target_compiler_filter": "speed",
+    "target_debuggable": false,
+    "target_package_id": "com.mobilefork.hermesagent",
+    "target_profileable_by_shell": true,
+    "test_id": "com.mobilefork.hermesagent.macrobenchmark.HermesSettingsScrollBenchmark#settingsListFling",
+    "test_package_id": "com.mobilefork.hermesagent.macrobenchmark"
+  },
+  "benchmark_target_apk_sha256": "74e53a0612e7141934b649743d0fe32e3a9ff5e9161721f9730030db403f41f8",
+  "benchmark_test_apk_sha256": "f613b336fb5f53ccb32e5cd70549235a45137496976d967d04ce21a1e81e0aa5",
+  "build_variant": "benchmark",
+  "collector": {
+    "benchmark_target_apk_device_path": "/data/app/~~m8FVFiSkf0vVucAz-6ZUew==/com.mobilefork.hermesagent-j1hOISDKV1_YC2ENcdOJUQ==/base.apk",
+    "benchmark_test_apk_device_path": "/data/app/~~rkgmtB47rOPgx4g3Fy4FRA==/com.mobilefork.hermesagent.macrobenchmark-VG6A275HS7peoJeJDJP4IA==/base.apk",
+    "git_object_format": "sha1",
+    "scenario": "settings-list-fling",
+    "source_digest_algorithm": "sha256-git-tree-contents-v1",
+    "source_file_count": 12885
+  },
+  "device": {
+    "acceleration_check": "accel:\n0\nWHPX(10.0.26300) is installed and usable.\naccel",
+    "acceleration_check_exit_code": 0,
+    "active_qemu_process_count": 1,
+    "android_sdk": 37,
+    "avd_name": "Agent_Release_158_Play16K_20260926_Readme_16G",
+    "boot_id": "6ed7a1a9-c915-482c-9c4a-5648cb59ed2f",
+    "build_fingerprint": "google/sdk_gphone16k_x86_64/emu64xa16k:17/CE2A.260420.051.A3/16571990:userdebug/dev-keys",
+    "emulator_pid": 34728,
+    "emulator_process_name": "qemu-system-x86_64.exe",
+    "emulator_public_command": "qemu-system-x86_64.exe -avd Agent_Release_158_Play16K_20260926_Readme_16G -port 5582 -gpu host -accel on",
+    "emulator_public_command_sha256": "2ce61596634098f33b28b2bd44c41484da23a07a985b16b291a526f51fbebbb9",
+    "emulator_raw_command_sha256": "5b47108a0827c3d57ee3f860d529894b622fbb0802e3b915d093829abaa3f9fd",
+    "gpu_renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 4090/PCIe/SSE2)",
+    "hardware_acceleration": true,
+    "model": "sdk_gphone16k_x86_64",
+    "serial": "emulator-5582",
+    "supported_abis": [
+      "x86_64",
+      "arm64-v8a"
+    ]
+  },
+  "evidence_classification": {
+    "environment": "headed-hardware-accelerated-avd",
+    "representative_end_user_benchmark": false,
+    "result_kind": "validation-signal"
+  },
+  "evidence_run_id": "v0.13.163-cb2f2d422fb09ef7-20261214-r2",
+  "frames": {
+    "frame_overrun_ms": {
+      "p50": -8.142628,
+      "p90": -5.809263,
+      "p95": -4.980609,
+      "p99": -3.0591908999999893
+    },
+    "frame_timing_overrun_positive": 3,
+    "frame_timing_overrun_positive_percent": 0.2245508982035928,
+    "frame_timing_total_rendered": 1336,
+    "iterations": [
+      {
+        "frame_timing_frame_count": 269,
+        "frame_timing_overrun_positive_frames": 2,
+        "frame_timing_overrun_positive_percent": 0.7434944237918215,
+        "iteration": 1,
+        "perfetto_app_deadline_missed_and_dropped_frames": 0,
+        "perfetto_app_deadline_missed_frames": 1,
+        "perfetto_app_deadline_missed_or_dropped_frames": 1,
+        "perfetto_app_deadline_missed_or_dropped_percent": 0.36900369003690037,
+        "perfetto_app_deadline_missed_percent": 0.36900369003690037,
+        "perfetto_dropped_frames": 0,
+        "perfetto_non_deadline_self_jank_tagged_frames": 0,
+        "perfetto_other_jank_tagged_frames": 3,
+        "perfetto_overlapping_jank_tag_frames": 0,
+        "perfetto_self_jank_tagged_frames": 1,
+        "perfetto_self_jank_tagged_percent": 0.36900369003690037,
+        "perfetto_surface_frame_timeline_tokens": 271,
+        "perfetto_unknown_tag_frames": 0
+      },
+      {
+        "frame_timing_frame_count": 268,
+        "frame_timing_overrun_positive_frames": 0,
+        "frame_timing_overrun_positive_percent": 0.0,
+        "iteration": 2,
+        "perfetto_app_deadline_missed_and_dropped_frames": 0,
+        "perfetto_app_deadline_missed_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_percent": 0.0,
+        "perfetto_app_deadline_missed_percent": 0.0,
+        "perfetto_dropped_frames": 0,
+        "perfetto_non_deadline_self_jank_tagged_frames": 0,
+        "perfetto_other_jank_tagged_frames": 1,
+        "perfetto_overlapping_jank_tag_frames": 0,
+        "perfetto_self_jank_tagged_frames": 0,
+        "perfetto_self_jank_tagged_percent": 0.0,
+        "perfetto_surface_frame_timeline_tokens": 271,
+        "perfetto_unknown_tag_frames": 0
+      },
+      {
+        "frame_timing_frame_count": 264,
+        "frame_timing_overrun_positive_frames": 1,
+        "frame_timing_overrun_positive_percent": 0.3787878787878788,
+        "iteration": 3,
+        "perfetto_app_deadline_missed_and_dropped_frames": 0,
+        "perfetto_app_deadline_missed_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_percent": 0.0,
+        "perfetto_app_deadline_missed_percent": 0.0,
+        "perfetto_dropped_frames": 0,
+        "perfetto_non_deadline_self_jank_tagged_frames": 0,
+        "perfetto_other_jank_tagged_frames": 6,
+        "perfetto_overlapping_jank_tag_frames": 0,
+        "perfetto_self_jank_tagged_frames": 0,
+        "perfetto_self_jank_tagged_percent": 0.0,
+        "perfetto_surface_frame_timeline_tokens": 268,
+        "perfetto_unknown_tag_frames": 0
+      },
+      {
+        "frame_timing_frame_count": 265,
+        "frame_timing_overrun_positive_frames": 0,
+        "frame_timing_overrun_positive_percent": 0.0,
+        "iteration": 4,
+        "perfetto_app_deadline_missed_and_dropped_frames": 0,
+        "perfetto_app_deadline_missed_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_percent": 0.0,
+        "perfetto_app_deadline_missed_percent": 0.0,
+        "perfetto_dropped_frames": 0,
+        "perfetto_non_deadline_self_jank_tagged_frames": 0,
+        "perfetto_other_jank_tagged_frames": 1,
+        "perfetto_overlapping_jank_tag_frames": 0,
+        "perfetto_self_jank_tagged_frames": 0,
+        "perfetto_self_jank_tagged_percent": 0.0,
+        "perfetto_surface_frame_timeline_tokens": 268,
+        "perfetto_unknown_tag_frames": 0
+      },
+      {
+        "frame_timing_frame_count": 270,
+        "frame_timing_overrun_positive_frames": 0,
+        "frame_timing_overrun_positive_percent": 0.0,
+        "iteration": 5,
+        "perfetto_app_deadline_missed_and_dropped_frames": 0,
+        "perfetto_app_deadline_missed_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_frames": 0,
+        "perfetto_app_deadline_missed_or_dropped_percent": 0.0,
+        "perfetto_app_deadline_missed_percent": 0.0,
+        "perfetto_dropped_frames": 0,
+        "perfetto_non_deadline_self_jank_tagged_frames": 0,
+        "perfetto_other_jank_tagged_frames": 1,
+        "perfetto_overlapping_jank_tag_frames": 0,
+        "perfetto_self_jank_tagged_frames": 0,
+        "perfetto_self_jank_tagged_percent": 0.0,
+        "perfetto_surface_frame_timeline_tokens": 272,
+        "perfetto_unknown_tag_frames": 0
+      }
+    ],
+    "metric_source": "androidx.macrobenchmark.FrameTimingMetric+HermesFrameJankMetric",
+    "p50_ms": 6.5891,
+    "p90_ms": 8.1396,
+    "p95_ms": 9.04465,
+    "p99_ms": 10.515210000000003,
+    "perfetto_app_deadline_missed": 1,
+    "perfetto_app_deadline_missed_and_dropped": 0,
+    "perfetto_app_deadline_missed_or_dropped": 1,
+    "perfetto_app_deadline_missed_or_dropped_percent": 0.07407407407407407,
+    "perfetto_app_deadline_missed_percent": 0.07407407407407407,
+    "perfetto_dropped": 0,
+    "perfetto_non_deadline_self_jank_tagged": 0,
+    "perfetto_other_jank_tagged": 12,
+    "perfetto_overlapping_jank_tag": 0,
+    "perfetto_self_jank_tagged": 1,
+    "perfetto_self_jank_tagged_percent": 0.07407407407407407,
+    "perfetto_surface_frame_timeline_tokens": 1350,
+    "perfetto_unknown_tag": 0
+  },
+  "launch": {
+    "cold_total_ms": 432,
+    "cold_wait_ms": 434,
+    "warm_process_pid": 6354,
+    "warm_total_ms": 146
+  },
+  "litertlm_coordinate": "com.google.ai.edge.litertlm:litertlm-android:0.20.1",
+  "memory": {
+    "total_pss_kb": 76123,
+    "total_rss_kb": 210136
+  },
+  "package_id": "com.mobilefork.hermesagent",
+  "profile": "tablet",
+  "raw_evidence": {
+    "host": {
+      "bytes": 683101,
+      "path": "performance/tablet.host.raw.json",
+      "sha256": "49ea69d01da7d8dd9c4ab7db8e578babe2e745f57a1bd535154031329125bce6"
+    },
+    "macrobenchmark": {
+      "bytes": 109330,
+      "path": "performance/tablet.macrobenchmark.raw.json",
+      "sha256": "52c3660584610e3220771d0f6b78e43485067e106cc66575108b7e09e3a20b07"
+    }
+  },
+  "recorded_at_epoch_ms": 1797284143130,
+  "release_source_digest": "cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755",
+  "schema": "hermes-android-performance-evidence-v2",
+  "screen": {
+    "density_dpi": 320,
+    "font_scale": 1.0,
+    "height_dp": 900,
+    "height_px": 1800,
+    "width_dp": 1280,
+    "width_px": 2560
+  },
+  "traces": [
+    {
+      "bytes": 5123687,
+      "iteration": 1,
+      "path": "performance/tablet.traces/iteration-001.perfetto-trace",
+      "sha256": "e6453e21d8fdc7d05bb6a6f9d5ccd3a5edf7542084256511177e72ac4d36f821",
+      "source_name": "HermesSettingsScrollBenchmark_settingsListFling_iter000_2026-12-14-21-30-46.perfetto-trace"
+    },
+    {
+      "bytes": 6603550,
+      "iteration": 2,
+      "path": "performance/tablet.traces/iteration-002.perfetto-trace",
+      "sha256": "692f6b738cf1dbcd35bf1581eee31f49f01a0f3493cefb9a6c5c70500b851bf2",
+      "source_name": "HermesSettingsScrollBenchmark_settingsListFling_iter001_2026-12-14-21-31-48.perfetto-trace"
+    },
+    {
+      "bytes": 4960913,
+      "iteration": 3,
+      "path": "performance/tablet.traces/iteration-003.perfetto-trace",
+      "sha256": "3a7400eeebf854724b0a55bd4618dd570c7c7a3b74f42a83d831c0246034a559",
+      "source_name": "HermesSettingsScrollBenchmark_settingsListFling_iter002_2026-12-14-21-32-51.perfetto-trace"
+    },
+    {
+      "bytes": 4892500,
+      "iteration": 4,
+      "path": "performance/tablet.traces/iteration-004.perfetto-trace",
+      "sha256": "d7112812bad53f38d022bf602d7a4bb0510f246847e62244cfadc14f2666e28f",
+      "source_name": "HermesSettingsScrollBenchmark_settingsListFling_iter003_2026-12-14-21-33-53.perfetto-trace"
+    },
+    {
+      "bytes": 4711843,
+      "iteration": 5,
+      "path": "performance/tablet.traces/iteration-005.perfetto-trace",
+      "sha256": "0591a553cc3c4ff7589d2d126a2f3808f17fff546f22a77a630de0a1eef41962",
+      "source_name": "HermesSettingsScrollBenchmark_settingsListFling_iter004_2026-12-14-21-34-56.perfetto-trace"
+    }
+  ],
+  "version_code": 146390,
+  "version_name": "0.13.163"
+}
