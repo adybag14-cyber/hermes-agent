@@ -8,7 +8,7 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-11-30T14:27:05.844492936Z"
+exclude-newer = "2026-11-30T15:33:22.296808349Z"
 exclude-newer-span = "P14D"
 
 [options.exclude-newer-package]
@@ -983,8 +983,8 @@ wheels = [
 
 [[package]]
 name = "chromadb"
-version = "1.5.9+agent.2"
-source = { git = "https://github.com/adybag14-cyber/chroma.git?rev=8f60a3606141bf1b388e0df57faf4982580a9384#8f60a3606141bf1b388e0df57faf4982580a9384" }
+version = "1.5.9+agent.3"
+source = { git = "https://github.com/adybag14-cyber/chroma.git?rev=8f666e6778f8b44f4e8837df5328dc0718565ba3#8f666e6778f8b44f4e8837df5328dc0718565ba3" }
 dependencies = [
     { name = "anyio" },
     { name = "bcrypt" },
@@ -998,6 +998,7 @@ dependencies = [
     { name = "kubernetes" },
     { name = "mmh3" },
     { name = "numpy" },
+    { name = "oauthlib" },
     { name = "onnxruntime" },
     { name = "opentelemetry-api" },
     { name = "opentelemetry-exporter-otlp-proto-grpc" },
@@ -2167,7 +2168,7 @@ requires-dist = [
     { name = "boto3", marker = "extra == 'bedrock'", specifier = "==1.44.3" },
     { name = "brotlicffi", marker = "extra == 'messaging'", specifier = "==1.2.1.0" },
     { name = "certifi", specifier = "==2026.10.23" },
-    { name = "chromadb", marker = "extra == 'hy-memory'", git = "https://github.com/adybag14-cyber/chroma.git?rev=8f60a3606141bf1b388e0df57faf4982580a9384" },
+    { name = "chromadb", marker = "extra == 'hy-memory'", git = "https://github.com/adybag14-cyber/chroma.git?rev=8f666e6778f8b44f4e8837df5328dc0718565ba3" },
     { name = "concurrent-log-handler", marker = "sys_platform == 'win32'", specifier = "==0.9.31" },
     { name = "croniter", specifier = "==7.0.0" },
     { name = "croniter", marker = "extra == 'android'", specifier = ">=7.0.0,<8" },
@@ -2218,7 +2219,7 @@ requires-dist = [
     { name = "httpx2", marker = "extra == 'computer-use'", specifier = "==2.16.0" },
     { name = "httpx2", marker = "extra == 'dev'", specifier = "==2.16.0" },
     { name = "httpx2", marker = "extra == 'mcp'", specifier = "==2.16.0" },
-    { name = "hy-memory", marker = "extra == 'hy-memory'", git = "https://github.com/adybag14-cyber/Hy-Memory.git?rev=a4ba7bcaa8b6347febb966445814ea9a51ae1538" },
+    { name = "hy-memory", marker = "extra == 'hy-memory'", git = "https://github.com/adybag14-cyber/Hy-Memory.git?rev=58444c17e03d4a58ba45a4f40ecdb5e640421280" },
     { name = "jinja2", specifier = "==3.1.6" },
     { name = "lark-oapi", marker = "extra == 'feishu'", specifier = "==1.7.5" },
     { name = "markdown", specifier = "==3.11.3" },
@@ -2539,8 +2540,8 @@ wheels = [
 
 [[package]]
 name = "hy-memory"
-version = "2.0.5+agent.2"
-source = { git = "https://github.com/adybag14-cyber/Hy-Memory.git?rev=a4ba7bcaa8b6347febb966445814ea9a51ae1538#a4ba7bcaa8b6347febb966445814ea9a51ae1538" }
+version = "2.0.5+agent.3"
+source = { git = "https://github.com/adybag14-cyber/Hy-Memory.git?rev=58444c17e03d4a58ba45a4f40ecdb5e640421280#58444c17e03d4a58ba45a4f40ecdb5e640421280" }
 dependencies = [
     { name = "chromadb" },
     { name = "jieba" },
