@@ -11,7 +11,7 @@
     "tests-js"
   ],
   "scripts": {
-    "postinstall": "echo '\u2705 Node dependencies installed. Run: python run_agent.py --help'",
+    "postinstall": "echo '✅ Node dependencies installed. Run: python run_agent.py --help'",
     "install:root": "npm install --workspaces=false",
     "install:web": "npm install --workspace web",
     "install:tui": "npm install --workspace ui-tui",
@@ -54,12 +54,12 @@
     "lodash": "4.18.1",
     "yauzl": "^3.3.1",
     "protobufjs": "^8.7.1",
-    "brace-expansion": "5.0.11",
+    "brace-expansion": "5.1.0",
     "mermaid": "11.16.1",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "browserslist": "4.28.7",
-    "sanitize-html": "2.17.7",
-    "ip-address": "10.3.1",
+    "sanitize-html": "2.18.2",
+    "ip-address": "10.7.7",
     "nanoid@^3": "3.3.18",
     "nanoid@^6": "6.0.0",
     "js-yaml@^4": "4.3.2",
@@ -71,14 +71,31 @@
     "@xmldom/xmldom@^0.9": "0.9.12",
     "fast-uri@^3": "3.1.9",
     "http-cache-semantics": "4.3.0",
-    "joi@^17": "17.13.7",
-    "joi@^18": "18.3.0",
+    "joi@^17": "17.13.9",
+    "joi@^18": "18.3.2",
     "sharp": "0.35.5",
     "source-map-js": "1.2.2",
-    "follow-redirects": "1.16.1",
+    "follow-redirects": "1.16.3",
     "zod@^4": "4.6.7",
     "postcss": "8.5.23",
-    "tar": "7.5.22"
+    "cross-spawn": "7.1.2",
+    "katex": "0.18.10",
+    "postcss-selector-parser@^6": "6.1.6",
+    "ws@^8": "8.23.1",
+    "minimatch@>=7 <11": "11.0.13",
+    "glob@^10": "14.0.7",
+    "@mapbox/node-pre-gyp": {
+      "tar": "file:vendor/tar-native-tools"
+    },
+    "cacache": {
+      "tar": "8.0.2"
+    },
+    "app-builder-lib": {
+      "tar": "8.0.2"
+    },
+    "node-gyp": {
+      "tar": "file:vendor/tar-native-tools"
+    }
   },
   "engines": {
     "node": "^22.22.0 || ^24.11.0 || >=26.0.0",
