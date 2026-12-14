@@ -149,9 +149,10 @@ _ALIAS_GROUPS: Dict[str, Tuple[str, ...]] = {
 ALIASES: Dict[str, str] = {alias: canon for canon, aliases in _ALIAS_GROUPS.items() for alias in aliases}
 
 
-# -- Display labels for providers not in the models.dev catalog ---------------
+# -- Stable labels for absent or differently branded models.dev entries ------
 
 _LABEL_OVERRIDES: Dict[str, str] = {
+    "xai": "xAI",
     "zai-coding-plan": "Z.AI Coding Plan",
     "moa": "Mixture of Agents", "nous": "Nous Portal", "openai-codex": "ChatGPT or Codex Subscription",
     "copilot-acp": "GitHub Copilot ACP", "stepfun": "StepFun Step Plan", "xiaomi": "Xiaomi MiMo", "gmi": "GMI Cloud",

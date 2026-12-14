@@ -262,6 +262,8 @@ class TestInstallCuaDriverUpgrade:
                  "which",
                  return_value="/usr/local/bin/cua-driver",
              ), \
+             patch.object(tools_config, "_cua_install_lock_held", return_value=False), \
+             patch.object(tools_config, "_cua_release_endpoint_reachable", return_value=True) as reachable, \
              patch.object(tools_config, "_clear_stale_cua_install_lock"), \
              patch.object(
                  tools_config,
@@ -276,6 +278,7 @@ class TestInstallCuaDriverUpgrade:
                 installer_timeout=120,
             ) is True
 
+        reachable.assert_called_once_with()
         assert popen.call_args.kwargs["stdin"] is subprocess.DEVNULL
         fake_proc.communicate.assert_called_once_with(timeout=120)
 

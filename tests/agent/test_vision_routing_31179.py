@@ -181,6 +181,22 @@ model:
         monkeypatch.setenv("DEEPSEEK_API_KEY", "sk-test")
         _fresh_modules()
 
+        # The decision is based on the provider's input modalities, not on
+        # a successful fetch or this machine having a warm models.dev cache.
+        catalogue = {
+            "deepseek": {
+                "id": "deepseek",
+                "models": {
+                    "deepseek-v4-pro": {
+                        "id": "deepseek-v4-pro",
+                        "attachment": False,
+                        "modalities": {"input": ["text"], "output": ["text"]},
+                    }
+                },
+            }
+        }
+        monkeypatch.setattr("agent.models_dev.fetch_models_dev", lambda **_: catalogue)
+
         from agent.auxiliary_client import resolve_vision_provider_client
         provider, client, _model = resolve_vision_provider_client(provider="auto")
         assert client is None, (
