@@ -1,0 +1,226 @@
+evidence_type=headed-ui-coverage-bound
+evidence_identity=section:Kanban
+artifact=headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-5-kanban
+coverage_kind=app-section
+page_id=Kanban
+profile=phone-411x914dp
+language=en
+theme_id=hermes
+theme_primary=#24D6A3
+theme_secondary=#F1B84B
+theme_background=#03090C
+theme_surface=#0A1418
+theme_surface_variant=#111E22
+card_shape=rounded
+ui_font_scale=1.0
+screen_width_dp=411
+screen_height_dp=914
+system_font_scale=1.0
+package_id=com.mobilefork.hermesagent
+version_name=0.13.163
+version_code=146390
+build_variant=debug
+source_digest=cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755
+candidate_apk_sha256=509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8
+instrumentation_apk_sha256=7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc
+evidence_run_id=v0.13.163-cb2f2d422fb09ef7-20261214-r2
+device_serial=emulator-5582
+avd_name=Agent_Release_158_Phone_20260926_Readme
+device_boot_id=a2f19649-1c14-4961-a6f1-9b8fadc2e094
+build_fingerprint=google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys
+screenshot_sha256=6f7cf81ffa365abb1fae57491deb1baa59c06c2bb491f97e2b6988aab502544e
+sentinel=Kanban
+sentinel=HermesKanbanScreen
+
+Printing with useUnmergedTree = 'true'
+Node #1 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+   Shape = 'RectangleShape'
+    |-Node #3 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+      TestTagsAsResourceId = 'true'
+       |-Node #5 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+         IsContainer = 'true'
+         Shape = 'RectangleShape'
+          |-Node #18 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          | IsContainer = 'true'
+          | Shape = 'RectangleShape'
+          |  |-Node #991 at (l=32.0, t=274.0, r=1048.0, b=2316.0)px, Tag: 'HermesKanbanScreen'
+          |     |-Node #992 at (l=32.0, t=274.0, r=226.0, b=348.0)px
+          |     | Text = '[Kanban]'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |-Node #993 at (l=32.0, t=374.0, r=1048.0, b=458.0)px
+          |     | Text = '[Human board control for the shared Agent kanban DB. Workers still need the gateway dispatcher.]'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |-Node #1052 at (l=32.0, t=484.0, r=561.0, b=526.0)px
+          |     | Text = '[Waiting for Agent Python runtime…]'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |-Node #994 at (l=32.0, t=552.0, r=1048.0, b=678.0)px
+          |     | HorizontalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=717.0, reverseScrolling=false)'
+          |     | IsTraversalGroup = 'true'
+          |     | Shape = 'androidx.compose.foundation.HorizontalScrollableClipShape@8335018'
+          |     | Actions = [ScrollBy, ScrollByOffset]
+          |     |  |-Node #995 at (l=32.0, t=573.0, r=210.0, b=657.0)px, Tag: 'HermesKanbanFilter_all'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Checkbox'
+          |     |  | Selected = 'true'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #998 at (l=74.0, t=589.0, r=168.0, b=642.0)px
+          |     |  |    Text = '[all (0)]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #999 at (l=231.0, t=573.0, r=461.0, b=657.0)px, Tag: 'HermesKanbanFilter_ready'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Checkbox'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1002 at (l=273.0, t=589.0, r=419.0, b=642.0)px
+          |     |  |    Text = '[ready (0)]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1003 at (l=482.0, t=573.0, r=746.0, b=657.0)px, Tag: 'HermesKanbanFilter_running'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Checkbox'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1006 at (l=524.0, t=589.0, r=704.0, b=642.0)px
+          |     |  |    Text = '[running (0)]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1007 at (l=767.0, t=573.0, r=1035.0, b=657.0)px, Tag: 'HermesKanbanFilter_blocked'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Checkbox'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1010 at (l=809.0, t=589.0, r=993.0, b=642.0)px
+          |     |  |    Text = '[blocked (0)]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1011 at (l=1056.0, t=573.0, r=1269.0, b=657.0)px, Tag: 'HermesKanbanFilter_todo'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Checkbox'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1014 at (l=1098.0, t=589.0, r=1227.0, b=642.0)px
+          |     |  |    Text = '[todo (0)]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1015 at (l=1290.0, t=573.0, r=1524.0, b=657.0)px, Tag: 'HermesKanbanFilter_triage'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Checkbox'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1018 at (l=1332.0, t=589.0, r=1482.0, b=642.0)px
+          |     |  |    Text = '[triage (0)]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1019 at (l=1545.0, t=573.0, r=1765.0, b=657.0)px, Tag: 'HermesKanbanFilter_done'
+          |     |    Focused = 'false'
+          |     |    Role = 'Checkbox'
+          |     |    Selected = 'false'
+          |     |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+          |     |    Actions = [OnClick, RequestFocus]
+          |     |    MergeDescendants = 'true'
+          |     |     |-Node #1022 at (l=1587.0, t=589.0, r=1723.0, b=642.0)px
+          |     |       Text = '[done (0)]'
+          |     |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |-Node #1023 at (l=32.0, t=704.0, r=1048.0, b=1409.0)px
+          |     | IsContainer = 'true'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |     |  |-Node #1025 at (l=64.0, t=736.0, r=217.0, b=789.0)px
+          |     |  | Text = '[New task]'
+          |     |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1026 at (l=64.0, t=810.0, r=1016.0, b=978.0)px, Tag: 'HermesKanbanTitleInput'
+          |     |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |     |  | EditableText = ''
+          |     |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@b380a30'
+          |     |  | Focused = 'false'
+          |     |  | ImeAction = 'Default'
+          |     |  | InputText = ''
+          |     |  | IsEditable = 'true'
+          |     |  | TextSelectionRange = 'TextRange(0, 0)'
+          |     |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1030 at (l=64.0, t=831.0, r=1016.0, b=978.0)px
+          |     |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |     |  |  |-Node #1035 at (l=106.0, t=873.0, r=194.0, b=936.0)px
+          |     |  |  | Text = '[Title]'
+          |     |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |  |-Node #1032 at (l=106.0, t=873.0, r=974.0, b=936.0)px
+          |     |  |    Shape = 'RectangleShape'
+          |     |  |-Node #1036 at (l=64.0, t=999.0, r=1016.0, b=1230.0)px, Tag: 'HermesKanbanBodyInput'
+          |     |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |     |  | EditableText = ''
+          |     |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@68e9bcf'
+          |     |  | Focused = 'false'
+          |     |  | ImeAction = 'Default'
+          |     |  | InputText = ''
+          |     |  | IsEditable = 'true'
+          |     |  | TextSelectionRange = 'TextRange(0, 0)'
+          |     |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1040 at (l=64.0, t=1020.0, r=1016.0, b=1230.0)px
+          |     |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |     |  |  |-Node #1045 at (l=106.0, t=1062.0, r=450.0, b=1125.0)px
+          |     |  |  | Text = '[Details (optional)]'
+          |     |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |  |-Node #1042 at (l=106.0, t=1062.0, r=974.0, b=1188.0)px
+          |     |  |    Shape = 'RectangleShape'
+          |     |  |-Node #1046 at (l=64.0, t=1262.0, r=378.0, b=1367.0)px, Tag: 'HermesKanbanCreateButton'
+          |     |    Role = 'Button'
+          |     |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |    [Disabled]
+          |     |    Actions = [OnClick]
+          |     |    MergeDescendants = 'true'
+          |     |     |-Node #1048 at (l=127.0, t=1288.0, r=315.0, b=1341.0)px
+          |     |       Text = '[Create task]'
+          |     |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |-Node #1049 at (l=32.0, t=1435.0, r=1048.0, b=2316.0)px, Tag: 'HermesKanbanTaskList'
+          |       CollectionInfo = 'CollectionInfo(rowCount=1, columnCount=1)'
+          |       IsTraversalGroup = 'true'
+          |       Shape = 'androidx.compose.foundation.VerticalScrollableClipShape@e206e29'
+          |       VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+          |       Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |-Node #150 at (l=0.0, t=0.0, r=1080.0, b=253.0)px
+            IsContainer = 'true'
+            Shape = 'RoundedCornerShape(topStart = CornerSize(size = 28.0.dp), topEnd = CornerSize(size = 28.0.dp), bottomEnd = CornerSize(size = 28.0.dp), bottomStart = CornerSize(size = 28.0.dp))'
+             |-Node #154 at (l=32.0, t=95.0, r=158.0, b=221.0)px, Tag: 'HermesShellDrawerButton'
+             | ContentDescription = '[Open navigation menu]'
+             | Focused = 'false'
+             | Role = 'Button'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+             | Actions = [OnClick, RequestFocus]
+             | MergeDescendants = 'true'
+             |  |-Node #156 at (l=72.0, t=140.0, r=119.0, b=145.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #157 at (l=72.0, t=156.0, r=119.0, b=161.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #158 at (l=72.0, t=172.0, r=119.0, b=177.0)px
+             |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |-Node #159 at (l=179.0, t=119.0, r=258.0, b=198.0)px
+             | ContentDescription = '[Agent logo]'
+             | Role = 'Image'
+             | Shape = 'RectangleShape'
+             |-Node #161 at (l=279.0, t=106.0, r=426.0, b=169.0)px
+             | Text = '[Kanban]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #162 at (l=279.0, t=169.0, r=779.0, b=211.0)px
+             | Text = '[Shared task board and human task control]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #164 at (l=800.0, t=126.0, r=930.0, b=190.0)px
+             | IsContainer = 'true'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+             |  |-Node #165 at (l=816.0, t=137.0, r=914.0, b=179.0)px
+             |    Text = '[ALPHA]'
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #166 at (l=941.0, t=126.0, r=1048.0, b=190.0)px
+               IsContainer = 'true'
+               Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+                |-Node #167 at (l=957.0, t=137.0, r=1032.0, b=179.0)px
+                  Text = '[FORK]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

@@ -1,0 +1,218 @@
+evidence_type=headed-ui-coverage-bound
+evidence_identity=section:Hermes
+artifact=headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-1-hermes
+coverage_kind=app-section
+page_id=Hermes
+profile=phone-411x914dp
+language=en
+theme_id=hermes
+theme_primary=#24D6A3
+theme_secondary=#F1B84B
+theme_background=#03090C
+theme_surface=#0A1418
+theme_surface_variant=#111E22
+card_shape=rounded
+ui_font_scale=1.0
+screen_width_dp=411
+screen_height_dp=914
+system_font_scale=1.0
+package_id=com.mobilefork.hermesagent
+version_name=0.13.163
+version_code=146390
+build_variant=debug
+source_digest=cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755
+candidate_apk_sha256=509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8
+instrumentation_apk_sha256=7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc
+evidence_run_id=v0.13.163-cb2f2d422fb09ef7-20261214-r2
+device_serial=emulator-5582
+avd_name=Agent_Release_158_Phone_20260926_Readme
+device_boot_id=a2f19649-1c14-4961-a6f1-9b8fadc2e094
+build_fingerprint=google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys
+screenshot_sha256=e9671f66054c3d7898a255d96d4430fe889c75c2c5770bb2e353baebacb74ffa
+sentinel=HermesChatInput
+
+Printing with useUnmergedTree = 'true'
+Node #1 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+   Shape = 'RectangleShape'
+    |-Node #3 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+      TestTagsAsResourceId = 'true'
+       |-Node #5 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+         IsContainer = 'true'
+         Shape = 'RectangleShape'
+          |-Node #18 at (l=0.0, t=128.0, r=1080.0, b=2337.0)px
+            IsContainer = 'true'
+            Shape = 'RectangleShape'
+             |-Node #19 at (l=0.0, t=128.0, r=1080.0, b=2337.0)px
+               IsContainer = 'true'
+               Shape = 'RectangleShape'
+                |-Node #23 at (l=21.0, t=139.0, r=1059.0, b=307.0)px
+                | IsContainer = 'true'
+                | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+                |  |-Node #38 at (l=47.0, t=160.0, r=173.0, b=286.0)px, Tag: 'HermesChatDrawerButton'
+                |  | ContentDescription = '[Open navigation menu]'
+                |  | Focused = 'false'
+                |  | Role = 'Button'
+                |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |  | Actions = [OnClick, RequestFocus]
+                |  | MergeDescendants = 'true'
+                |  |  |-Node #40 at (l=87.0, t=205.0, r=134.0, b=210.0)px
+                |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+                |  |  |-Node #41 at (l=87.0, t=221.0, r=134.0, b=226.0)px
+                |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+                |  |  |-Node #42 at (l=87.0, t=237.0, r=134.0, b=242.0)px
+                |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+                |  |-Node #43 at (l=194.0, t=192.0, r=257.0, b=255.0)px
+                |  | ContentDescription = '[Agent]'
+                |  | Role = 'Image'
+                |  |-Node #45 at (l=278.0, t=176.0, r=461.0, b=229.0)px
+                |  | Text = '[Agent Chat]'
+                |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |  |-Node #46 at (l=278.0, t=229.0, r=406.0, b=271.0)px
+                |  | Text = '[New chat]'
+                |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |  |-Node #48 at (l=626.0, t=172.0, r=731.0, b=277.0)px, Tag: 'HermesChatHistoryButton'
+                |  | Focused = 'false'
+                |  | Role = 'Button'
+                |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |  | Actions = [OnClick, RequestFocus]
+                |  | MergeDescendants = 'true'
+                |  |  |-Node #49 at (l=652.0, t=198.0, r=705.0, b=251.0)px
+                |  |    ContentDescription = '[Open history]'
+                |  |    Role = 'Image'
+                |  |-Node #50 at (l=741.0, t=176.0, r=917.0, b=271.0)px, Tag: 'HermesChatDisplayToggle'
+                |  | Focused = 'false'
+                |  | Role = 'Button'
+                |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+                |  | Actions = [OnClick, RequestFocus]
+                |  | MergeDescendants = 'true'
+                |  |  |-Node #52 at (l=762.0, t=203.0, r=896.0, b=245.0)px
+                |  |    Text = '[Compact]'
+                |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |  |-Node #53 at (l=928.0, t=171.0, r=1033.0, b=276.0)px, Tag: 'HermesFloatingActionButton'
+                |     |-Node #54 at (l=929.0, t=172.0, r=1034.0, b=277.0)px, Tag: 'HermesChatPageActionsButton'
+                |       Focused = 'false'
+                |       Role = 'Button'
+                |       Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |       Actions = [OnClick, RequestFocus]
+                |       MergeDescendants = 'true'
+                |        |-Node #55 at (l=955.0, t=198.0, r=1008.0, b=251.0)px
+                |          ContentDescription = '[Open page actions]'
+                |          Role = 'Image'
+                |-Node #25 at (l=21.0, t=318.0, r=1059.0, b=434.0)px, Tag: 'HermesChatReadinessStrip'
+                | IsContainer = 'true'
+                | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+                |  |-Node #27 at (l=47.0, t=334.0, r=1033.0, b=418.0)px
+                |    Text = '[Ready · remote openrouter · anthropic/claude-sonnet-4 · Python optional · saved facts 0]'
+                |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |-Node #28 at (l=21.0, t=445.0, r=1059.0, b=1989.0)px
+                | CollectionInfo = 'CollectionInfo(rowCount=1, columnCount=1)'
+                | IsTraversalGroup = 'true'
+                | Shape = 'androidx.compose.foundation.VerticalScrollableClipShape@e206e29'
+                | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+                | Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+                |  |-Node #78 at (l=21.0, t=477.0, r=1059.0, b=947.0)px
+                |    IsContainer = 'true'
+                |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+                |     |-Node #80 at (l=42.0, t=498.0, r=340.0, b=551.0)px
+                |     | Text = '[Welcome to Agent]'
+                |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     |-Node #81 at (l=42.0, t=564.0, r=1038.0, b=648.0)px
+                |     | Text = '[Use chat for normal prompts, voice input, or native app commands like /help, /history, /provider, and /signin.]'
+                |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     |-Node #82 at (l=42.0, t=672.0, r=394.0, b=777.0)px, Tag: 'HermesSignalToolsToggle'
+                |     | Focused = 'false'
+                |     | Role = 'Button'
+                |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |     | Actions = [OnClick, RequestFocus]
+                |     | MergeDescendants = 'true'
+                |     |  |-Node #84 at (l=74.0, t=698.0, r=362.0, b=751.0)px
+                |     |    Text = '[Show signal tools]'
+                |     |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     |-Node #86 at (l=42.0, t=811.0, r=360.0, b=916.0)px, Tag: 'HermesEmptyChatNewChatButton'
+                |     | Focused = 'false'
+                |     | Role = 'Button'
+                |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |     | Actions = [OnClick, RequestFocus]
+                |     | MergeDescendants = 'true'
+                |     |  |-Node #88 at (l=131.0, t=843.0, r=272.0, b=885.0)px
+                |     |    Text = '[New chat]'
+                |     |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     |-Node #89 at (l=381.0, t=811.0, r=699.0, b=916.0)px, Tag: 'HermesEmptyChatAccountsButton'
+                |     | Focused = 'false'
+                |     | Role = 'Button'
+                |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |     | Actions = [OnClick, RequestFocus]
+                |     | MergeDescendants = 'true'
+                |     |  |-Node #91 at (l=469.0, t=843.0, r=611.0, b=885.0)px
+                |     |    Text = '[Accounts]'
+                |     |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     |-Node #92 at (l=720.0, t=811.0, r=1038.0, b=916.0)px, Tag: 'HermesEmptyChatSettingsButton'
+                |       Focused = 'false'
+                |       Role = 'Button'
+                |       Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |       Actions = [OnClick, RequestFocus]
+                |       MergeDescendants = 'true'
+                |        |-Node #94 at (l=816.0, t=843.0, r=942.0, b=885.0)px
+                |          Text = '[Settings]'
+                |          Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |-Node #30 at (l=21.0, t=2021.0, r=239.0, b=2105.0)px, Tag: 'HermesToggleIntermediateSteps'
+                | Focused = 'false'
+                | Role = 'Button'
+                | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                | Actions = [OnClick, RequestFocus]
+                | MergeDescendants = 'true'
+                |  |-Node #32 at (l=42.0, t=2037.0, r=218.0, b=2090.0)px
+                |    Text = '[Hide steps]'
+                |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |-Node #33 at (l=21.0, t=2137.0, r=1059.0, b=2326.0)px
+                  IsContainer = 'true'
+                  Shape = 'RoundedCornerShape(topStart = CornerSize(size = 24.0.dp), topEnd = CornerSize(size = 24.0.dp), bottomEnd = CornerSize(size = 24.0.dp), bottomStart = CornerSize(size = 24.0.dp))'
+                   |-Node #35 at (l=47.0, t=2158.0, r=1033.0, b=2305.0)px, Tag: 'HermesChatComposerFrame'
+                      |-Node #57 at (l=47.0, t=2158.0, r=1033.0, b=2305.0)px, Tag: 'HermesChatComposerRow'
+                         |-Node #58 at (l=58.0, t=2180.0, r=163.0, b=2285.0)px, Tag: 'HermesChatMoreInputActionsButton'
+                         | Focused = 'false'
+                         | Role = 'Button'
+                         | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                         | Actions = [OnClick, RequestFocus]
+                         | MergeDescendants = 'true'
+                         |  |-Node #59 at (l=82.0, t=2204.0, r=140.0, b=2262.0)px
+                         |    ContentDescription = '[More input actions]'
+                         |    Role = 'Image'
+                         |-Node #60 at (l=189.0, t=2158.0, r=644.0, b=2305.0)px, Tag: 'HermesChatInput'
+                         | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+                         | EditableText = ''
+                         | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@21595ae'
+                         | Focused = 'false'
+                         | ImeAction = 'Send'
+                         | InputText = ''
+                         | IsEditable = 'true'
+                         | TextSelectionRange = 'TextRange(0, 0)'
+                         | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+                         | MergeDescendants = 'true'
+                         |  |-Node #64 at (l=189.0, t=2158.0, r=644.0, b=2305.0)px
+                         |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 28.0.dp), topEnd = CornerSize(size = 28.0.dp), bottomEnd = CornerSize(size = 28.0.dp), bottomStart = CornerSize(size = 28.0.dp))'
+                         |  |-Node #68 at (l=231.0, t=2200.0, r=602.0, b=2263.0)px
+                         |  | Shape = 'RectangleShape'
+                         |  |-Node #65 at (l=231.0, t=2200.0, r=540.0, b=2263.0)px
+                         |     |-Node #66 at (l=231.0, t=2200.0, r=540.0, b=2263.0)px
+                         |       Text = '[Message Agent]'
+                         |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                         |-Node #70 at (l=671.0, t=2180.0, r=776.0, b=2285.0)px, Tag: 'HermesChatMicButton'
+                         | Focused = 'false'
+                         | Role = 'Button'
+                         | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                         | Actions = [OnClick, RequestFocus]
+                         | MergeDescendants = 'true'
+                         |  |-Node #71 at (l=695.0, t=2204.0, r=753.0, b=2262.0)px
+                         |    ContentDescription = '[Voice input]'
+                         |    Role = 'Image'
+                         |-Node #74 at (l=802.0, t=2180.0, r=1033.0, b=2285.0)px, Tag: 'HermesChatSendButton'
+                           Role = 'Button'
+                           Shape = 'RoundedCornerShape(topStart = CornerSize(size = 28.0.dp), topEnd = CornerSize(size = 28.0.dp), bottomEnd = CornerSize(size = 28.0.dp), bottomStart = CornerSize(size = 28.0.dp))'
+                           [Disabled]
+                           Actions = [OnClick]
+                           MergeDescendants = 'true'
+                            |-Node #76 at (l=876.0, t=2206.0, r=959.0, b=2259.0)px
+                              Text = '[Send]'
+                              Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

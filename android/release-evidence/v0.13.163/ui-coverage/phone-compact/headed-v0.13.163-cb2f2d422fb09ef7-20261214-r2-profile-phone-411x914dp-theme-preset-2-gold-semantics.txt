@@ -1,0 +1,392 @@
+evidence_type=headed-ui-coverage-bound
+evidence_identity=appearance-preset:gold
+artifact=headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-2-gold
+coverage_kind=appearance-preset
+page_id=Settings.Theme
+profile=phone-411x914dp
+language=en
+theme_id=gold
+theme_primary=#D2B35E
+theme_secondary=#8C7BFF
+theme_background=#080808
+theme_surface=#14130F
+theme_surface_variant=#211D14
+card_shape=rounded
+ui_font_scale=1.0
+screen_width_dp=411
+screen_height_dp=914
+system_font_scale=1.0
+package_id=com.mobilefork.hermesagent
+version_name=0.13.163
+version_code=146390
+build_variant=debug
+source_digest=cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755
+candidate_apk_sha256=509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8
+instrumentation_apk_sha256=7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc
+evidence_run_id=v0.13.163-cb2f2d422fb09ef7-20261214-r2
+device_serial=emulator-5582
+avd_name=Agent_Release_158_Phone_20260926_Readme
+device_boot_id=a2f19649-1c14-4961-a6f1-9b8fadc2e094
+build_fingerprint=google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys
+screenshot_sha256=f294ac3dcd3c0847c597847670bc6f385745756ee738295b4fad22252af76ba3
+sentinel=Gold noir
+
+Printing with useUnmergedTree = 'true'
+Node #1 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+   Shape = 'RectangleShape'
+    |-Node #3 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+      TestTagsAsResourceId = 'true'
+       |-Node #5 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+         IsContainer = 'true'
+         Shape = 'RectangleShape'
+          |-Node #18 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          | IsContainer = 'true'
+          | Shape = 'RectangleShape'
+          |  |-Node #1894 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          |    IsContainer = 'true'
+          |    Shape = 'RectangleShape'
+          |     |-Node #1897 at (l=42.0, t=285.0, r=1038.0, b=659.0)px, Tag: 'HermesSettingsPageNavigation'
+          |     | IsContainer = 'true'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |     |  |-Node #1899 at (l=68.0, t=306.0, r=365.0, b=359.0)px
+          |     |  | Text = '[Settings  ›  Theme]'
+          |     |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1902 at (l=68.0, t=375.0, r=226.0, b=501.0)px, Tag: 'HermesSettingsPage_Overview'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1904 at (l=94.0, t=417.0, r=200.0, b=459.0)px
+          |     |  |    Text = '[General]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1905 at (l=242.0, t=375.0, r=394.0, b=501.0)px, Tag: 'HermesSettingsPage_Models'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1907 at (l=268.0, t=417.0, r=368.0, b=459.0)px
+          |     |  |    Text = '[Models]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1908 at (l=410.0, t=375.0, r=562.0, b=501.0)px, Tag: 'HermesSettingsPage_Theme'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'true'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1910 at (l=439.0, t=417.0, r=533.0, b=459.0)px
+          |     |  |    Text = '[Theme]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1911 at (l=578.0, t=375.0, r=730.0, b=501.0)px, Tag: 'HermesSettingsPage_Tools'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #1913 at (l=617.0, t=417.0, r=692.0, b=459.0)px
+          |     |  |    Text = '[Tools]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #1914 at (l=68.0, t=512.0, r=374.0, b=638.0)px, Tag: 'HermesSettingsPage_Privacy'
+          |     |    Focused = 'false'
+          |     |    Role = 'Tab'
+          |     |    Selected = 'false'
+          |     |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |    Actions = [OnClick, RequestFocus]
+          |     |    MergeDescendants = 'true'
+          |     |     |-Node #1916 at (l=94.0, t=554.0, r=348.0, b=596.0)px
+          |     |       Text = '[Privacy and safety]'
+          |     |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |-Node #1917 at (l=42.0, t=691.0, r=1038.0, b=2305.0)px, Tag: 'HermesSettingsContentList'
+          |       CollectionInfo = 'CollectionInfo(rowCount=2, columnCount=1)'
+          |       IsTraversalGroup = 'true'
+          |       Shape = 'androidx.compose.foundation.VerticalScrollableClipShape@e206e29'
+          |       VerticalScrollAxisRange = 'ScrollAxisRange(value=1162.0, maxValue=1262.0, reverseScrolling=false)'
+          |       Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |        |-Node #1964 at (l=42.0, t=-471.0, r=1038.0, b=2396.0)px, Tag: 'HermesAppearanceCard'
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #1966 at (l=84.0, t=-429.0, r=525.0, b=-366.0)px, Tag: 'HermesAppearanceCardTop'
+          |        |  | Text = '[Theme and chat layout]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1967 at (l=84.0, t=-334.0, r=996.0, b=-250.0)px
+          |        |  | Text = '[Tune compact or expanded chat, keyword highlighting, app colours, and rounded or squared cards.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1968 at (l=84.0, t=-218.0, r=286.0, b=-165.0)px
+          |        |  | Text = '[Chat display]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1971 at (l=84.0, t=-122.0, r=358.0, b=-17.0)px, Tag: 'ChatDisplayCompact'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | [Disabled]
+          |        |  | Actions = [OnClick]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1973 at (l=147.0, t=-96.0, r=295.0, b=-43.0)px
+          |        |  |    Text = '[Compact]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1974 at (l=379.0, t=-122.0, r=664.0, b=-17.0)px, Tag: 'ChatDisplayExpanded'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1976 at (l=442.0, t=-96.0, r=601.0, b=-43.0)px
+          |        |  |    Text = '[Expanded]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1979 at (l=84.0, t=25.0, r=571.0, b=78.0)px
+          |        |  | Text = '[Keyword and skill highlighting]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1980 at (l=84.0, t=89.0, r=859.0, b=173.0)px
+          |        |  | Text = '[Subtle pills for commands, tools, skills, attachments, and agent actions.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1981 at (l=859.0, t=57.0, r=996.0, b=141.0)px
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=2)'
+          |        |  | ContentDescription = '[Keyword and skill highlighting]'
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@8a926bc'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Switch'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | ToggleableState = 'On'
+          |        |  | Actions = [OnClick, OnFillData, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1982 at (l=922.0, t=68.0, r=985.0, b=131.0)px
+          |        |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |-Node #1983 at (l=84.0, t=205.0, r=378.0, b=258.0)px, Tag: 'UiFontScaleValueLabel'
+          |        |  | Text = '[UI font size: 100%]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1984 at (l=58.0, t=295.0, r=1022.0, b=411.0)px, Tag: 'UiFontScaleSlider'
+          |        |  | ContentDescription = '[UI font size: 100%]'
+          |        |  | Focused = 'false'
+          |        |  | ProgressBarRangeInfo = 'ProgressBarRangeInfo(current=1.0, range=0.8..1.3, steps=0)'
+          |        |  | StateDescription = '1.0'
+          |        |  | Actions = [RequestFocus, SetProgress]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1986 at (l=444.0, t=295.0, r=455.0, b=411.0)px
+          |        |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |-Node #1989 at (l=84.0, t=448.0, r=325.0, b=501.0)px
+          |        |  | Text = '[Colour presets]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1992 at (l=84.0, t=544.0, r=448.0, b=649.0)px, Tag: 'AppearancePreset-hermes'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1994 at (l=147.0, t=570.0, r=385.0, b=623.0)px
+          |        |  |    Text = '[Agent emerald]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1995 at (l=469.0, t=544.0, r=824.0, b=649.0)px, Tag: 'AppearancePreset-legacy'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1997 at (l=532.0, t=570.0, r=761.0, b=623.0)px
+          |        |  |    Text = '[Legacy purple]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1998 at (l=84.0, t=691.0, r=359.0, b=796.0)px, Tag: 'AppearancePreset-gold'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2000 at (l=147.0, t=717.0, r=296.0, b=770.0)px
+          |        |  |    Text = '[Gold noir]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #2001 at (l=380.0, t=691.0, r=646.0, b=796.0)px, Tag: 'AppearancePreset-graphite'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2003 at (l=443.0, t=717.0, r=583.0, b=770.0)px
+          |        |  |    Text = '[Graphite]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #2004 at (l=84.0, t=838.0, r=432.0, b=943.0)px, Tag: 'AppearancePreset-contrast'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2006 at (l=147.0, t=864.0, r=369.0, b=917.0)px
+          |        |  |    Text = '[High contrast]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #2007 at (l=84.0, t=985.0, r=996.0, b=1153.0)px, Tag: 'AppearancePrimaryHexField'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | EditableText = '#D2B35E'
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@2c4ab30'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = '#D2B35E'
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2011 at (l=84.0, t=1006.0, r=996.0, b=1153.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #2016 at (l=126.0, t=985.0, r=491.0, b=1027.0)px
+          |        |  |  | Text = '[Accent / user bubble hex]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #2013 at (l=126.0, t=1048.0, r=954.0, b=1111.0)px
+          |        |  |    Shape = 'RectangleShape'
+          |        |  |-Node #2017 at (l=84.0, t=1185.0, r=996.0, b=1353.0)px, Tag: 'AppearanceSecondaryHexField'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | EditableText = '#8C7BFF'
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@105b3a9'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = '#8C7BFF'
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2021 at (l=84.0, t=1206.0, r=996.0, b=1353.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #2026 at (l=126.0, t=1185.0, r=448.0, b=1227.0)px
+          |        |  |  | Text = '[Secondary accent hex]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #2023 at (l=126.0, t=1248.0, r=954.0, b=1311.0)px
+          |        |  |    Shape = 'RectangleShape'
+          |        |  |-Node #2027 at (l=84.0, t=1385.0, r=996.0, b=1553.0)px, Tag: 'AppearanceBackgroundHexField'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | EditableText = '#080808'
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@9e12d2e'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = '#080808'
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2031 at (l=84.0, t=1406.0, r=996.0, b=1553.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #2036 at (l=126.0, t=1385.0, r=361.0, b=1427.0)px
+          |        |  |  | Text = '[Background hex]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #2033 at (l=126.0, t=1448.0, r=954.0, b=1511.0)px
+          |        |  |    Shape = 'RectangleShape'
+          |        |  |-Node #2037 at (l=84.0, t=1585.0, r=996.0, b=1753.0)px, Tag: 'AppearanceSurfaceHexField'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | EditableText = '#14130F'
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@3870cf'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = '#14130F'
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2041 at (l=84.0, t=1606.0, r=996.0, b=1753.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #2046 at (l=126.0, t=1585.0, r=537.0, b=1627.0)px
+          |        |  |  | Text = '[Composer/card surface hex]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #2043 at (l=126.0, t=1648.0, r=954.0, b=1711.0)px
+          |        |  |    Shape = 'RectangleShape'
+          |        |  |-Node #2047 at (l=84.0, t=1785.0, r=996.0, b=1953.0)px, Tag: 'AppearanceSurfaceVariantHexField'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | EditableText = '#211D14'
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@9814a5c'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = '#211D14'
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2051 at (l=84.0, t=1806.0, r=996.0, b=1953.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #2056 at (l=126.0, t=1785.0, r=494.0, b=1827.0)px
+          |        |  |  | Text = '[Assistant/card panel hex]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #2053 at (l=126.0, t=1848.0, r=954.0, b=1911.0)px
+          |        |  |    Shape = 'RectangleShape'
+          |        |  |-Node #2057 at (l=84.0, t=1985.0, r=356.0, b=2038.0)px
+          |        |  | Text = '[Cards and boxes]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #2060 at (l=84.0, t=2081.0, r=355.0, b=2186.0)px, Tag: 'CardShape-rounded'
+          |        |  | Role = 'Button'
+          |        |  | Selected = 'true'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | [Disabled]
+          |        |  | Actions = [OnClick]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2062 at (l=147.0, t=2107.0, r=292.0, b=2160.0)px
+          |        |  |    Text = '[Rounded]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #2063 at (l=376.0, t=2081.0, r=571.0, b=2186.0)px, Tag: 'CardShape-soft'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Selected = 'false'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2065 at (l=439.0, t=2107.0, r=508.0, b=2160.0)px
+          |        |  |    Text = '[Soft]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #2066 at (l=592.0, t=2081.0, r=833.0, b=2186.0)px, Tag: 'CardShape-square'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Selected = 'false'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #2068 at (l=655.0, t=2107.0, r=770.0, b=2160.0)px
+          |        |  |    Text = '[Square]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #2069 at (l=84.0, t=2239.0, r=996.0, b=2344.0)px, Tag: 'SaveAppearanceButton'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #2071 at (l=401.0, t=2265.0, r=679.0, b=2318.0)px
+          |        |       Text = '[Save appearance]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #2074 at (l=42.0, t=691.0, r=1038.0, b=817.0)px
+          |          LiveRegion = 'Polite'
+          |          Text = '[Appearance saved.]'
+          |          Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |-Node #150 at (l=0.0, t=0.0, r=1080.0, b=253.0)px
+            IsContainer = 'true'
+            Shape = 'RoundedCornerShape(topStart = CornerSize(size = 28.0.dp), topEnd = CornerSize(size = 28.0.dp), bottomEnd = CornerSize(size = 28.0.dp), bottomStart = CornerSize(size = 28.0.dp))'
+             |-Node #154 at (l=32.0, t=95.0, r=158.0, b=221.0)px, Tag: 'HermesShellDrawerButton'
+             | ContentDescription = '[Open navigation menu]'
+             | Focused = 'false'
+             | Role = 'Button'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+             | Actions = [OnClick, RequestFocus]
+             | MergeDescendants = 'true'
+             |  |-Node #156 at (l=72.0, t=140.0, r=119.0, b=145.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #157 at (l=72.0, t=156.0, r=119.0, b=161.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #158 at (l=72.0, t=172.0, r=119.0, b=177.0)px
+             |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |-Node #159 at (l=179.0, t=119.0, r=258.0, b=198.0)px
+             | ContentDescription = '[Agent logo]'
+             | Role = 'Image'
+             | Shape = 'RectangleShape'
+             |-Node #161 at (l=279.0, t=106.0, r=440.0, b=169.0)px
+             | Text = '[Settings]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #162 at (l=279.0, t=169.0, r=779.0, b=211.0)px
+             | Text = '[Runtime provider and API configuration]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #164 at (l=800.0, t=126.0, r=930.0, b=190.0)px
+             | IsContainer = 'true'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+             |  |-Node #165 at (l=816.0, t=137.0, r=914.0, b=179.0)px
+             |    Text = '[ALPHA]'
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #166 at (l=941.0, t=126.0, r=1048.0, b=190.0)px
+               IsContainer = 'true'
+               Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+                |-Node #167 at (l=957.0, t=137.0, r=1032.0, b=179.0)px
+                  Text = '[FORK]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

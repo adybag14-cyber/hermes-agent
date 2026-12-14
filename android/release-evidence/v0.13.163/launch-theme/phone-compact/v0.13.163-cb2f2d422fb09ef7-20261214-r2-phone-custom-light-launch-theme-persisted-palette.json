@@ -1,0 +1,25 @@
+{
+  "contains_only_filtered_palette_state": true,
+  "identity": {
+    "avd_name": "Agent_Release_158_Phone_20260926_Readme",
+    "candidate_apk_sha256": "509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8",
+    "device_boot_id": "a2f19649-1c14-4961-a6f1-9b8fadc2e094",
+    "device_serial": "emulator-5582",
+    "evidence_run_id": "v0.13.163-cb2f2d422fb09ef7-20261214-r2",
+    "instrumentation_apk_sha256": "7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc",
+    "profile": "phone-411x914dp",
+    "source_digest": "cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755"
+  },
+  "palette": {
+    "card_shape": "rounded",
+    "theme_background": "#FAFBFF",
+    "theme_primary": "#1565C0",
+    "theme_secondary": "#8E24AA",
+    "theme_surface": "#FFFFFF",
+    "theme_surface_variant": "#E8EEF8",
+    "ui_font_scale": 1.0
+  },
+  "schema": "hermes-persisted-palette-state-v1",
+  "shared_preferences_xml_sha256": "ab77cbd8d51bfe73e7ad08f42eb493a778b2b08bccbcf52497cbc31af2253bf7",
+  "theme_id": "custom-light"
+}
