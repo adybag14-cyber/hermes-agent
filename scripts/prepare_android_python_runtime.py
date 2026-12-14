@@ -40,7 +40,7 @@ BUILD_PINS = (
     "pip==26.3", "cibuildwheel==4.3.5", "build==1.6.1", "maturin==1.16.0",
     "setuptools==84.2.1", "wheel==0.48.0", "packaging==26.3", "bashlex==0.18",
     "bracex==3.0.1", "certifi==2026.10.23", "dependency-groups==1.3.2",
-    "filelock==4.2.4", "humanize==4.16.0", "platformdirs==4.11.7",
+    "filelock==4.3.2", "humanize==4.16.0", "platformdirs==4.11.7",
     "pyproject-hooks==1.2.0",
 )
 

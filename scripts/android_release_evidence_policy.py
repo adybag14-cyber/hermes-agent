@@ -42,6 +42,7 @@ def required_litertlm_coordinate(tag: str) -> str:
     """Bind each release to its runtime without relabeling historical evidence."""
     version = _release_version(tag)
     for minimum, sdk in (
+        ((0, 13, 163), "0.20.1"),
         ((0, 13, 162), "0.19.1"),
         ((0, 13, 161), "0.18.1"),
         ((0, 13, 158), "0.17.1"),

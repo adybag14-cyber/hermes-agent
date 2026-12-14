@@ -124,9 +124,9 @@
       "sha256": "b98f97d90d434c5cf7a39afd5ac82a732e7ec750f163a613c842fb5052c653ed"
     },
     {
-      "filename": "filelock-4.2.10-py3-none-any.whl",
-      "bytes": 218040,
-      "sha256": "9479aaeb4db20b5a53e3da28493edd24720b66b8a0b84030aa56ccdf243d6857"
+      "filename": "filelock-4.3.2-py3-none-any.whl",
+      "bytes": 244905,
+      "sha256": "02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b"
     },
     {
       "filename": "fire-0.7.1-py3-none-any.whl",

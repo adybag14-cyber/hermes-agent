@@ -409,7 +409,10 @@ constraint-dependencies = [
   "huggingface-hub>=1.5,<2",  # Shared with the supported Hindsight embedding stack.
   "anyio>=4.14.2,<5",  # CVE-2026-63374: certificate hostname validation.
   "tornado>=6.5.9,<7",  # HTTP response bounds, form parsing, and static paths.
-  "filelock>=4.2.1,<5",  # Symlink-safe lock ownership.
+  "filelock>=4.3.2,<5",  # Keep host and Android lock ownership fixes aligned.
+  "semver>=3.1.3,<4",  # GHSA-3qgw-g8j9-rcg4 (vercel-workflow).
+  "av>=18.1.1,<19; python_version < '3.12'",  # PyAV yanked 18.1.0.
+  "av>=19.0.2,<20; python_version >= '3.12'",  # Preserve the existing 19.x lane.
   "fsspec>=2026.6.0,<2027",  # Reject executable cache metadata.
 ]
 override-dependencies = [

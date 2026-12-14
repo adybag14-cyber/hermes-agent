@@ -17,7 +17,8 @@ The ``render-autoupdate-preview`` phase is a separate, local-only transaction.
 It preserves the autoupdater's resolved release commit and all unrelated live
 metadata while replacing only the target build's ``sudo``, ``ndk``, ``gradle``,
 ``gradleprops``, ``scanignore``, and ``prebuild`` fields with the exact repository template
-contract. The matching
+contract. It also retires only the known duplicate runtime build step.
+The matching
 ``verify-autoupdate-preview`` phase fails closed before a pinned buildserver run
 if that source-binding contract is missing, stale, or ambiguous.
 """
@@ -48,8 +49,7 @@ if str(SCRIPT_DIR) not in sys.path:
 
 BINDING_SCHEMA = "hermes-android-fdroid-source-binding-v1"
 BINDING_FILE_NAME = "hermes-android-fdroid-source-binding.properties"
-AUTUPDATE_VERSION_NAME = "0.13.159"
-AUTUPDATE_VERSION_CODE = "145990"
+VERSION_FILE = SCRIPT_DIR.parent / "fdroid" / "com.mobilefork.hermesagent.version"
 EXPECTED_REMOTE_REPOSITORY = "https://github.com/adybag14-cyber/hermes-agent.git"
 GRADLE_PATH = PurePosixPath("android/app/build.gradle.kts")
 SOURCE_DIGEST_EXCLUDED_PREFIX = PurePosixPath("android/release-evidence")
@@ -153,6 +153,15 @@ EXPECTED_METADATA_PREBUILD = (
     "\"python3\"/return\n"
     "        if (osName.contains(\"windows\")) \"python\" else \"python3.13\"/' "
     "build.gradle.kts\n"
+)
+# fdroiddata's 0.13.162 entry performs this work in a separate build step.
+# Our source-bound prebuild already does the same preparation. Never run it
+# twice or silently discard a different command copied by checkupdates.
+LEGACY_RUNTIME_BUILD = (
+    '    build: ANDROID_NDK_HOME="/opt/android-sdk/ndk/27.3.13750724" python3 -B '
+    '../../scripts/prepare_android_python_runtime.py\n'
+    '      prepare --output "$HOME/.gradle/hermes-python-runtime" --work-dir '
+    '"$HOME/hermes-python-build"\n'
 )
 METADATA_OVERLAY_FIELDS = ("sudo", "ndk", "gradle", "gradleprops", "scanignore", "prebuild")
 YAML_BUILD_START_RE = re.compile(r"^  - (?P<key>[A-Za-z][A-Za-z0-9]*):(?:[ \t]*(?P<value>.*))?$")
@@ -937,6 +946,22 @@ def _read_utf8_regular_file(path: Path, label: str) -> tuple[Path, bytes, str]:
     return candidate.resolve(), payload, text
 
 
+def _preview_identity(
+    version: str | None, version_code: str | int | None
+) -> tuple[str, str]:
+    # The standalone CLI and library must follow the checked-in release,
+    # not the potentially stale release inherited from fdroiddata.
+    if version is None and version_code is None:
+        _, _, text = _read_utf8_regular_file(VERSION_FILE, "F-Droid release identity")
+        match = re.fullmatch(r"versionName=([0-9.]+)\r?\nversionCode=([0-9]+)(?:\r?\n)?", text)
+        if match is None:
+            raise FdroidSourceBindingError("invalid F-Droid release identity")
+        version, version_code = match.groups()
+    if version is None or version_code is None:
+        raise FdroidSourceBindingError("supply both version and version code, or neither")
+    return _normalize_version(version), _normalize_version_code(version_code)
+
+
 def _yaml_scalar(value: str | None, label: str) -> str:
     if value is None:
         raise FdroidSourceBindingError(f"F-Droid metadata {label} must be a scalar")
@@ -1096,6 +1121,10 @@ def _assert_template_metadata_contract(
         version_name,
         version_code,
     )
+    if "build" in block.fields:
+        raise FdroidSourceBindingError(
+            "F-Droid template must not include a second runtime build step"
+        )
     expected = {
         "sudo": EXPECTED_METADATA_SUDO,
         "ndk": EXPECTED_METADATA_NDK,
@@ -1168,6 +1197,10 @@ def _verify_metadata_preview_text(
             "autoupdater metadata must resolve the release tag to a full lowercase Git commit; "
             f"got {commit!r}"
         )
+    if "build" in metadata_build.fields:
+        raise FdroidSourceBindingError(
+            "autoupdater metadata preview must not include a separate build step"
+        )
     for field_name in METADATA_OVERLAY_FIELDS:
         metadata_field = metadata_build.fields.get(field_name)
         template_field = template_build.fields.get(field_name)
@@ -1196,11 +1229,10 @@ def _verify_metadata_preview_text(
 def verify_autoupdate_metadata_preview(
     metadata_file: Path,
     template_file: Path,
-    version: str = AUTUPDATE_VERSION_NAME,
-    version_code: str | int = AUTUPDATE_VERSION_CODE,
+    version: str | None = None,
+    version_code: str | int | None = None,
 ) -> VerifiedMetadataPreview:
-    version_name = _normalize_version(version)
-    normalized_code = _normalize_version_code(version_code)
+    version_name, normalized_code = _preview_identity(version, version_code)
     metadata_path, _, metadata_text = _read_utf8_regular_file(
         metadata_file,
         "autoupdater metadata",
@@ -1250,11 +1282,10 @@ def _atomic_replace_file(path: Path, payload: bytes, mode: int) -> None:
 def render_autoupdate_metadata_preview(
     metadata_file: Path,
     template_file: Path,
-    version: str = AUTUPDATE_VERSION_NAME,
-    version_code: str | int = AUTUPDATE_VERSION_CODE,
+    version: str | None = None,
+    version_code: str | int | None = None,
 ) -> VerifiedMetadataPreview:
-    version_name = _normalize_version(version)
-    normalized_code = _normalize_version_code(version_code)
+    version_name, normalized_code = _preview_identity(version, version_code)
     metadata_path, metadata_payload, metadata_text = _read_utf8_regular_file(
         metadata_file,
         "autoupdater metadata",
@@ -1300,6 +1331,13 @@ def render_autoupdate_metadata_preview(
                 "autoupdater metadata build has no gradle field before source-binding overlay"
             )
         insertion = gradle_field[1]
+    legacy = metadata_build.fields.get("build")
+    if legacy is not None:
+        if _canonical_field(metadata_lines, legacy) != LEGACY_RUNTIME_BUILD:
+            raise FdroidSourceBindingError(
+                "refusing to replace an unrecognized autoupdater build step"
+            )
+        existing_fields.append(legacy)
     removed_lines = {
         index
         for field in existing_fields
@@ -1509,8 +1547,8 @@ def main() -> int:
         command_parser = subparsers.add_parser(command)
         command_parser.add_argument("--metadata", type=Path, required=True)
         command_parser.add_argument("--template", type=Path, required=True)
-        command_parser.add_argument("--version", default=AUTUPDATE_VERSION_NAME)
-        command_parser.add_argument("--version-code", default=AUTUPDATE_VERSION_CODE)
+        command_parser.add_argument("--version")
+        command_parser.add_argument("--version-code")
     args = parser.parse_args()
     try:
         if args.command == "prepare":
