@@ -1,0 +1,1720 @@
+{
+  "contract": {
+    "avd_metrics_are_validation_signals_not_end_user_benchmarks": true,
+    "dropped_frames_are_budgeted_with_app_deadline_misses": true,
+    "frame_timing_positive_overrun_is_nongating_avd_buffer_queue_diagnostic": true,
+    "languages": [
+      "en",
+      "zh",
+      "es",
+      "de",
+      "pt",
+      "fr"
+    ],
+    "launch_theme_capture_does_not_self_certify_pixels": true,
+    "maximum_frame_duration_cpu_p95_ms": 50.0,
+    "maximum_frame_duration_cpu_p99_ms": 100.0,
+    "maximum_perfetto_app_deadline_missed_or_dropped_percent": 10.0,
+    "minimum_frame_timing_samples_per_profile": 100,
+    "minimum_macrobenchmark_iterations_per_profile": 5,
+    "minimum_perfetto_surface_frame_timeline_tokens_per_profile": 100,
+    "only_suppressed_macrobenchmark_error": "EMULATOR",
+    "physical_validation_optional": true,
+    "physical_validation_waived_for_this_release": true,
+    "play_edition_deprecated_from": "v0.13.162",
+    "profiles": [
+      "phone-compact",
+      "tablet"
+    ],
+    "released_editions": [
+      "full"
+    ],
+    "requested_macrobenchmark_compilation_mode": "Full",
+    "required_androidx_reporting_package_compilation_mode": "run-from-apk",
+    "required_app_sections": [
+      "Hermes",
+      "Accounts",
+      "NousPortal",
+      "Device",
+      "Kanban",
+      "Terminal",
+      "Settings"
+    ],
+    "required_measured_target_compiler_filter": "speed",
+    "required_nested_settings_pages": [
+      "Overview",
+      "Models",
+      "Theme",
+      "Tools",
+      "Privacy"
+    ],
+    "required_non_overview_device_pages": [
+      "Linux",
+      "Connectivity",
+      "Files",
+      "Controls",
+      "Automations"
+    ],
+    "required_recommended_model_ids": [
+      "qwen35-08b-q4km-gguf",
+      "nanbeige4.2-3b-q4-k-m",
+      "minicpm5-1b-fable5-q4km-gguf",
+      "minicpm5-1b-web-litert-lm",
+      "vibethinker-3b-litert-lm"
+    ],
+    "requires_androidx_macrobenchmark_raw_json": true,
+    "requires_comprehensive_ui_inventory_per_profile": true,
+    "requires_hardware_accelerated_avd": true,
+    "requires_historical_issue8_e4b_cpu_speculation_off_completion": true,
+    "requires_host_raw_transcript": true,
+    "requires_human_frame_by_frame_launch_theme_review": false,
+    "requires_issue16_fresh_debian_guest_https_and_clean_stopped_disposition": true,
+    "requires_issue8_exact_direct_tool_and_metadata_only_12b_preflight": true,
+    "requires_nondebuggable_profileable_target": true,
+    "requires_one_perfetto_trace_per_iteration": true,
+    "requires_one_physical_arm64_nanbeige_repair_record": false,
+    "requires_persisted_palette_bound_launcher_and_deep_link_capture_per_profile": true,
+    "requires_runtime_health_and_nonempty_completion": true,
+    "requires_six_language_recommended_model_and_framework_ui_inventory": true,
+    "requires_zero_perfetto_unknown_or_overlapping_self_other_jank_tags": true,
+    "ui_screenshot_and_semantics_per_language_and_profile": true
+  },
+  "evidence": {
+    "file_count": 299,
+    "files": [
+      {
+        "bytes": 6701,
+        "path": "issues/issue-16-debian-sandbox.json",
+        "sha256": "3a3d974259bac5b62e79f8099ee604993a8e09825188d7956c7f3ae4d5fb7fac"
+      },
+      {
+        "bytes": 8075,
+        "path": "issues/issue-8-tool-and-preflight.json",
+        "sha256": "dbc00441af4cc8d594cb3e6a17d41123f7287fb95af3d9248c939c6b746ee7c0"
+      },
+      {
+        "bytes": 5311,
+        "path": "launch-theme/phone-compact/manifest.json",
+        "sha256": "c1aa61749ca9efd1d9082ffb6bce429def76ae33d8cb6f2ad2d4dfb7a879dbcd"
+      },
+      {
+        "bytes": 33222,
+        "path": "launch-theme/phone-compact/v0.13.163-cb2f2d422fb09ef7-20261214-r2-phone-custom-light-launch-theme-cold-deep-link-activity.txt",
+        "sha256": "b3098d51ca8cdb0a7ec2a3b3d95a3f904f49a4c9bd7bb3ed0d983ad4cca47cbf"
+      },
+      {
+        "bytes": 479680,
+        "path": "launch-theme/phone-compact/v0.13.163-cb2f2d422fb09ef7-20261214-r2-phone-custom-light-launch-theme-cold-deep-link-settled.png",
+        "sha256": "01be8a99920d265914791f7189ff2e62a4dd720c3d49d69326de37fb5279172b"
+      },
+      {
+        "bytes": 1260262,
+        "path": "launch-theme/phone-compact/v0.13.163-cb2f2d422fb09ef7-20261214-r2-phone-custom-light-launch-theme-cold-deep-link.mp4",
+        "sha256": "95fa6c9f0dc11ca5b99aa32dc66552df45c251fb4fb276bef7af7926b88ea6d7"
+      },
+      {
+        "bytes": 33186,
+        "path": "launch-theme/phone-compact/v0.13.163-cb2f2d422fb09ef7-20261214-r2-phone-custom-light-launch-theme-cold-launcher-tap-activity.txt",
+        "sha256": "cd6c7bc7abec2b440464a3a6c6ee67e745e926c171b1ed1ed83075896d251a24"
+      },
+      {
+        "bytes": 479668,
+        "path": "launch-theme/phone-compact/v0.13.163-cb2f2d422fb09ef7-20261214-r2-phone-custom-light-launch-theme-cold-launcher-tap-settled.png",
+        "sha256": "27fe667192ed2c598ee8c5d8691a10c55537a954e8826e398f02f4d0d5e836aa"
+      },
+      {
+        "bytes": 651547,
+        "path": "launch-theme/phone-compact/v0.13.163-cb2f2d422fb09ef7-20261214-r2-phone-custom-light-launch-theme-cold-launcher-tap.mp4",
+        "sha256": "36ae4f07499a8d19f606a3921d9f13e73edb4a8c5daf049240b6b1550218af32"
+      },
+      {
+        "bytes": 1070,
+        "path": "launch-theme/phone-compact/v0.13.163-cb2f2d422fb09ef7-20261214-r2-phone-custom-light-launch-theme-persisted-palette.json",
+        "sha256": "97a553833f0e4b768939a072df8186f117c2bd627f459373d20c821ab6b0cad3"
+      },
+      {
+        "bytes": 5339,
+        "path": "launch-theme/tablet/manifest.json",
+        "sha256": "d8827480befdbf0ef937fdd753c74e4952dfcd66fe1d920db586ca202e5e11dc"
+      },
+      {
+        "bytes": 35477,
+        "path": "launch-theme/tablet/v0.13.163-cb2f2d422fb09ef7-20261214-r2-tablet-custom-light-launch-theme-cold-deep-link-activity.txt",
+        "sha256": "ac448bc808f572905243b3c204617ddec2176f9a8098ce9e0cffca5445765527"
+      },
+      {
+        "bytes": 615434,
+        "path": "launch-theme/tablet/v0.13.163-cb2f2d422fb09ef7-20261214-r2-tablet-custom-light-launch-theme-cold-deep-link-settled.png",
+        "sha256": "5f89f2bf48bdcd3bf394976794a55b7a7811229dab5497719e6aaf1adad86810"
+      },
+      {
+        "bytes": 1390923,
+        "path": "launch-theme/tablet/v0.13.163-cb2f2d422fb09ef7-20261214-r2-tablet-custom-light-launch-theme-cold-deep-link.mp4",
+        "sha256": "8ad4eeab8d15939ee8610d3296d9e90213f4936606c136e0d8286b5b22bf1079"
+      },
+      {
+        "bytes": 34921,
+        "path": "launch-theme/tablet/v0.13.163-cb2f2d422fb09ef7-20261214-r2-tablet-custom-light-launch-theme-cold-launcher-tap-activity.txt",
+        "sha256": "ae84e900ed48ca2232ec658a6b218c1ba2abe7a6b704e82660176c18820bff28"
+      },
+      {
+        "bytes": 498527,
+        "path": "launch-theme/tablet/v0.13.163-cb2f2d422fb09ef7-20261214-r2-tablet-custom-light-launch-theme-cold-launcher-tap-settled.png",
+        "sha256": "2c98e7e44fcdb3076eab2d195faf4973b21b56db077cfda76e33180c2f25bcfb"
+      },
+      {
+        "bytes": 2482131,
+        "path": "launch-theme/tablet/v0.13.163-cb2f2d422fb09ef7-20261214-r2-tablet-custom-light-launch-theme-cold-launcher-tap.mp4",
+        "sha256": "78bb8c726b4c011d193fa4b949016a7a1f76a330f72596edb57142e5c66454c2"
+      },
+      {
+        "bytes": 1078,
+        "path": "launch-theme/tablet/v0.13.163-cb2f2d422fb09ef7-20261214-r2-tablet-custom-light-launch-theme-persisted-palette.json",
+        "sha256": "ebb89a34e88fccb3c05c21098b1b605f6a55fca208e10b7e0d4cac317e671a87"
+      },
+      {
+        "bytes": 3271,
+        "path": "models/gemma-4-e4b-litert-lm.json",
+        "sha256": "bc0720cb6de3c19beaf123c89b559ae7690609cb7da6f02a6440458b2bcbfe41"
+      },
+      {
+        "bytes": 2933,
+        "path": "models/minicpm5-1b-fable5-q4-k-m.json",
+        "sha256": "aae74b3f60c0d184af6d08c5c4fef54a5881dfdc5a12e4f0f4308c776c769d85"
+      },
+      {
+        "bytes": 3559,
+        "path": "models/minicpm5-1b-web-litert-lm.json",
+        "sha256": "469ed50995d8865f081b7993870371cf50c223fdf73ae5cc4e412f3a6bdca516"
+      },
+      {
+        "bytes": 2882,
+        "path": "models/nanbeige4.2-3b-q4-k-m.json",
+        "sha256": "45f63d1eba6cc833a5cdfa15d88f8d27b04d8fcb89c62918793c520cd0d5b33e"
+      },
+      {
+        "bytes": 2821,
+        "path": "models/qwen3.5-0.8b-q4-k-m.json",
+        "sha256": "02e768c6b01f66dc4feef123f22327e035187eab948778d2a82b38acd43939a4"
+      },
+      {
+        "bytes": 3563,
+        "path": "models/vibethinker-3b-litert-lm.json",
+        "sha256": "200537c2759efcf619f5ae27e2c120fe0920750d0476ba7079a11b74845824ca"
+      },
+      {
+        "bytes": 700822,
+        "path": "performance/phone-compact.host.raw.json",
+        "sha256": "d0d63b6c4a03a0eeb9c4b8d0662635c2a1e54f13b5c8017660a8e2f75fadc7c6"
+      },
+      {
+        "bytes": 11265,
+        "path": "performance/phone-compact.json",
+        "sha256": "ba93440fc5d32914b6b84607462148b1fa7b4323324815e4390add7b96c95318"
+      },
+      {
+        "bytes": 116825,
+        "path": "performance/phone-compact.macrobenchmark.raw.json",
+        "sha256": "ae04176f270f7ae87aff9a5ea8533b8f38dbf4bfe4b27a677d15e1cf04130392"
+      },
+      {
+        "bytes": 5811162,
+        "path": "performance/phone-compact.traces/iteration-001.perfetto-trace",
+        "sha256": "258aaafaa037677823916ab4cbffe5894330325aaa5587fad49ac58ebdf8a4ad"
+      },
+      {
+        "bytes": 4526704,
+        "path": "performance/phone-compact.traces/iteration-002.perfetto-trace",
+        "sha256": "3f0a0160e514aeacac57c67c935f3569936fccb1ba3bfe569253e29368a33e58"
+      },
+      {
+        "bytes": 5900958,
+        "path": "performance/phone-compact.traces/iteration-003.perfetto-trace",
+        "sha256": "d6e942f065f87b6196a44de90c26d6dfb4280a5a3f38120865011415bd50aff2"
+      },
+      {
+        "bytes": 4508991,
+        "path": "performance/phone-compact.traces/iteration-004.perfetto-trace",
+        "sha256": "99236523882dfc0173662c5cb772f8018bc84fe8b480323151b999d4e124e6dc"
+      },
+      {
+        "bytes": 4219692,
+        "path": "performance/phone-compact.traces/iteration-005.perfetto-trace",
+        "sha256": "e8f50a0c179d438732f112f1b3e8960266d516d7f4d74fdd187b97198b4fc23e"
+      },
+      {
+        "bytes": 683101,
+        "path": "performance/tablet.host.raw.json",
+        "sha256": "49ea69d01da7d8dd9c4ab7db8e578babe2e745f57a1bd535154031329125bce6"
+      },
+      {
+        "bytes": 11154,
+        "path": "performance/tablet.json",
+        "sha256": "beedf19e74ff4f56c9fdeaf992037e5928c646f4f5a22ac40ae00a7e6aa18929"
+      },
+      {
+        "bytes": 109330,
+        "path": "performance/tablet.macrobenchmark.raw.json",
+        "sha256": "52c3660584610e3220771d0f6b78e43485067e106cc66575108b7e09e3a20b07"
+      },
+      {
+        "bytes": 5123687,
+        "path": "performance/tablet.traces/iteration-001.perfetto-trace",
+        "sha256": "e6453e21d8fdc7d05bb6a6f9d5ccd3a5edf7542084256511177e72ac4d36f821"
+      },
+      {
+        "bytes": 6603550,
+        "path": "performance/tablet.traces/iteration-002.perfetto-trace",
+        "sha256": "692f6b738cf1dbcd35bf1581eee31f49f01a0f3493cefb9a6c5c70500b851bf2"
+      },
+      {
+        "bytes": 4960913,
+        "path": "performance/tablet.traces/iteration-003.perfetto-trace",
+        "sha256": "3a7400eeebf854724b0a55bd4618dd570c7c7a3b74f42a83d831c0246034a559"
+      },
+      {
+        "bytes": 4892500,
+        "path": "performance/tablet.traces/iteration-004.perfetto-trace",
+        "sha256": "d7112812bad53f38d022bf602d7a4bb0510f246847e62244cfadc14f2666e28f"
+      },
+      {
+        "bytes": 4711843,
+        "path": "performance/tablet.traces/iteration-005.perfetto-trace",
+        "sha256": "0591a553cc3c4ff7589d2d126a2f3808f17fff546f22a77a630de0a1eef41962"
+      },
+      {
+        "bytes": 473854,
+        "path": "ui/phone-compact/de/screen.png",
+        "sha256": "1d6940cdfbb7ac60a0ba9df20156bd379dc579c5e3fd32dd968ff4ae60be8a32"
+      },
+      {
+        "bytes": 17215,
+        "path": "ui/phone-compact/de/semantics.txt",
+        "sha256": "63a4bbb6220fc2e1546ed31dcf25c8efeeaeae1c0c1463fb2b18b19a5a6bd50b"
+      },
+      {
+        "bytes": 467091,
+        "path": "ui/phone-compact/en/screen.png",
+        "sha256": "af9cef66b8d8c6bc2e9cd488a3af67a2c4aefa16531d5292badd252db19952ed"
+      },
+      {
+        "bytes": 16981,
+        "path": "ui/phone-compact/en/semantics.txt",
+        "sha256": "a92ac8eca01a5e7e0eab1818156c4753e24763719cb94a8713b384d3acfc49de"
+      },
+      {
+        "bytes": 465576,
+        "path": "ui/phone-compact/es/screen.png",
+        "sha256": "16adc2021b68bb6f017533d621e8306683bfadae6553b6617e490e837ca2e661"
+      },
+      {
+        "bytes": 17186,
+        "path": "ui/phone-compact/es/semantics.txt",
+        "sha256": "5bc053ffc05def2776dc5099a6a71a48f0d63724f4c3eed99ad52729252e1ad9"
+      },
+      {
+        "bytes": 459897,
+        "path": "ui/phone-compact/fr/screen.png",
+        "sha256": "f013a246179457cfde4d516b1fae13a98db5084e938548b60f347f0fca197a7b"
+      },
+      {
+        "bytes": 17257,
+        "path": "ui/phone-compact/fr/semantics.txt",
+        "sha256": "51d2c7a34ff783fc64c43d31a7f4f9564e688eeb708bd37c2c3cfb151f81bb0c"
+      },
+      {
+        "bytes": 464339,
+        "path": "ui/phone-compact/pt/screen.png",
+        "sha256": "b99359165f12e5c2b7db4e51cfee7b442fa3eef7382774a9f4b1a4993c38aa3f"
+      },
+      {
+        "bytes": 17169,
+        "path": "ui/phone-compact/pt/semantics.txt",
+        "sha256": "d893fb306c0ad7aa1f1d8b221f7c6e53d388344c7a03e47dc76ab36cce9b6a88"
+      },
+      {
+        "bytes": 515359,
+        "path": "ui/phone-compact/zh/screen.png",
+        "sha256": "1d73daffa60fcc520cf70ee33de267ce02d08695f84dd8e4974d398eb0f5e66c"
+      },
+      {
+        "bytes": 16984,
+        "path": "ui/phone-compact/zh/semantics.txt",
+        "sha256": "57434919d6edf7c4d36950355c01274bbb73bdec7c83f40c40cdb01a121d8710"
+      },
+      {
+        "bytes": 483040,
+        "path": "ui/tablet/de/screen.png",
+        "sha256": "67ae4e39292c17f7621ee7fb0a1487b1124704c3a4977a6d919335c7b535b23d"
+      },
+      {
+        "bytes": 34056,
+        "path": "ui/tablet/de/semantics.txt",
+        "sha256": "111d1718974f81c100d3fc51cf1aa508a4045a262c2bdd8b32a2b9351b809e6d"
+      },
+      {
+        "bytes": 467960,
+        "path": "ui/tablet/en/screen.png",
+        "sha256": "d75883e02e95a0889243192c28228e8eb7d514b77439bbc608371a1e71361915"
+      },
+      {
+        "bytes": 33704,
+        "path": "ui/tablet/en/semantics.txt",
+        "sha256": "a37c23ce1450581c9277e1173f30eab38067091d2138cbf648ab52f261865110"
+      },
+      {
+        "bytes": 472891,
+        "path": "ui/tablet/es/screen.png",
+        "sha256": "a9e70247cec3740798b96907790c6fd8d43beb6a05c5c15bb47b835118cd3a63"
+      },
+      {
+        "bytes": 34014,
+        "path": "ui/tablet/es/semantics.txt",
+        "sha256": "99674408a2de33c2136b94f98c3581c7c4572bc2a1e291e99a37fdf686496f69"
+      },
+      {
+        "bytes": 470475,
+        "path": "ui/tablet/fr/screen.png",
+        "sha256": "921ac5c5752904742d3b42308db810b02009c84abcc2d318f79cf96bd7907ad9"
+      },
+      {
+        "bytes": 34149,
+        "path": "ui/tablet/fr/semantics.txt",
+        "sha256": "6fa91d538a1f05a38aa3208c7dc26eddaab19b826a163c7c9da678b60e738f74"
+      },
+      {
+        "bytes": 472704,
+        "path": "ui/tablet/pt/screen.png",
+        "sha256": "8fa22bdd6cbea32e88352f024501b16dc3e50c0f805636c583bc50169058aa46"
+      },
+      {
+        "bytes": 34005,
+        "path": "ui/tablet/pt/semantics.txt",
+        "sha256": "4fc6e8074dc452e83aa58f34ad1825b51f178892b8ac461ceff4c2e63b182011"
+      },
+      {
+        "bytes": 547271,
+        "path": "ui/tablet/zh/screen.png",
+        "sha256": "a8f97705917185790397feb583e9fd8d6948df82395632b031165869ab9ab7e5"
+      },
+      {
+        "bytes": 33689,
+        "path": "ui/tablet/zh/semantics.txt",
+        "sha256": "95832df520a1bdfd30b3aea509b0953148aab8b8b283aa1c9a6d7aaa5713ff5b"
+      },
+      {
+        "bytes": 9579,
+        "path": "ui-coverage/phone-compact/complete-inventory.txt",
+        "sha256": "3ce53a2bf4d8789b2d4b54a3bc6398b83b7c0e77587452330d99bce3e9a9eae0"
+      },
+      {
+        "bytes": 40769,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-minicpm5-1b-fable5-q4km-gguf-semantics.txt",
+        "sha256": "b624c680d552fd021ee0ac7db1091f5d00d44c5017e0c9553afa494f33338627"
+      },
+      {
+        "bytes": 400160,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-minicpm5-1b-fable5-q4km-gguf.png",
+        "sha256": "8805b08f61939a30fd7db56b4d16c41076377f65e2993acc5730c8482dd53507"
+      },
+      {
+        "bytes": 40761,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-minicpm5-1b-web-litert-lm-semantics.txt",
+        "sha256": "d34458215f2985e7fbc04429e74acd392780cd873c11be2e4cf04d38ca468124"
+      },
+      {
+        "bytes": 356858,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-minicpm5-1b-web-litert-lm.png",
+        "sha256": "1600101de436ccdbfa8a5c3949d71c20b3efe61c763db54034d6b26e848658d7"
+      },
+      {
+        "bytes": 40792,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-nanbeige4.2-3b-q4-k-m-semantics.txt",
+        "sha256": "0c102f386ac50007d99da1dd036eb896baa27838524c3a2a67188fa852637329"
+      },
+      {
+        "bytes": 385789,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-nanbeige4.2-3b-q4-k-m.png",
+        "sha256": "9893a6803424053d7135a4738cc3bbc5067de9aac44ac722d4c77500df2894e0"
+      },
+      {
+        "bytes": 40699,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-qwen35-08b-q4km-gguf-semantics.txt",
+        "sha256": "4422e534700d944bcc5af1ac0ffb55edaeb6182abdf40d876052a6817a5d7319"
+      },
+      {
+        "bytes": 334641,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-qwen35-08b-q4km-gguf.png",
+        "sha256": "d32fda1fb4d4dab4ddd34df9c09447797b2ca9f7517ce1b7b9c4f6dcc3272d56"
+      },
+      {
+        "bytes": 40793,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-vibethinker-3b-litert-lm-semantics.txt",
+        "sha256": "88978172087ae01760282ffc79ed4336674216e36b602e3f05132306a249d1b7"
+      },
+      {
+        "bytes": 343253,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-model-vibethinker-3b-litert-lm.png",
+        "sha256": "c93ebf98cfa9fdff60126f9ac429620b49cd55cf70e83382e230ffa870c897e6"
+      },
+      {
+        "bytes": 4654,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-provider-ui.xml",
+        "sha256": "3bdc6a8f677e5850d59fef8a3858bdceac4ccddea6da482e0b86c83ea01f9f45"
+      },
+      {
+        "bytes": 119819,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-provider.png",
+        "sha256": "dc936f15190e4fb14cfe509ed9e63c3154349a8ce8f85573ee1e88f98bc7042c"
+      },
+      {
+        "bytes": 5777,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-tasker-action-ui.xml",
+        "sha256": "8621f01d49909c99037fe2944daffe085938811c8395fc1d7afa1099bb556507"
+      },
+      {
+        "bytes": 172138,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-tasker-action.png",
+        "sha256": "26653e0778a671793d4a19ebc0986de4864e501f9f46927982c5b1047423f581"
+      },
+      {
+        "bytes": 7166,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-tasker-condition-ui.xml",
+        "sha256": "5b4888a9ae9ea2f73874b1656383a2fdfb58b8685171a56bde1eaf4eefd56291"
+      },
+      {
+        "bytes": 197710,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-tasker-condition.png",
+        "sha256": "b7662fecca37ec5052653fc48f1c05e33ae44617d3dda7edfca82efd8187574c"
+      },
+      {
+        "bytes": 6350,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-tasker-event-ui.xml",
+        "sha256": "6940d2c5cc5fba4f24a2f53e6755e269300896beff018fa2616cd74eae4b9d69"
+      },
+      {
+        "bytes": 170422,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-de-view-tasker-event.png",
+        "sha256": "27de62cd39b22c6ecc93015db517bb6cf10f419ccfbb960a099177eb50f78a02"
+      },
+      {
+        "bytes": 40312,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-minicpm5-1b-fable5-q4km-gguf-semantics.txt",
+        "sha256": "d25c94b4b3dbfab2bd230cbfd0e4c8514e57f182893da12b45d33cf67fe9b98d"
+      },
+      {
+        "bytes": 391147,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-minicpm5-1b-fable5-q4km-gguf.png",
+        "sha256": "5605c9d6bd75a44e22c13b36b4dd7e1dba6cb8b5bb2d83a9115252c6204ee0a2"
+      },
+      {
+        "bytes": 40316,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-minicpm5-1b-web-litert-lm-semantics.txt",
+        "sha256": "098ceeeb193eedc812a6d6050e715eee08191cebd56b7f3351016f5add39a2a9"
+      },
+      {
+        "bytes": 357894,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-minicpm5-1b-web-litert-lm.png",
+        "sha256": "f31753b28203fcbfaa8d19e8696ea7f1459e58872c750fbbe84430e309d22eb4"
+      },
+      {
+        "bytes": 40324,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-nanbeige4.2-3b-q4-k-m-semantics.txt",
+        "sha256": "f5fd1cc9a24912d46e7c2caeb2f23b8e25bf50cacf820ca24f77ac0bd61cd422"
+      },
+      {
+        "bytes": 376830,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-nanbeige4.2-3b-q4-k-m.png",
+        "sha256": "7fb6efc5f79c7fb26f55830e2d58797029c4225a8a7ac37ec26cf8cd3f7029f4"
+      },
+      {
+        "bytes": 40229,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-qwen35-08b-q4km-gguf-semantics.txt",
+        "sha256": "d4e66b2ad347d6ee74024d2e62e453ae874c40409933462d751fd39dbb8d8373"
+      },
+      {
+        "bytes": 323079,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-qwen35-08b-q4km-gguf.png",
+        "sha256": "a7869754ff348c696ced4a6834985a60f3e9315a290c9e72fd4fb60d114d284e"
+      },
+      {
+        "bytes": 40349,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-vibethinker-3b-litert-lm-semantics.txt",
+        "sha256": "81c5c1076a1570d202590e584ed4110f2dcaf24078327402a0be053107b03eca"
+      },
+      {
+        "bytes": 347870,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-en-model-vibethinker-3b-litert-lm.png",
+        "sha256": "741ae83d67678b72620d234af694b4c47e130a5eb5a3b20b6de555bd38f87a02"
+      },
+      {
+        "bytes": 40709,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-minicpm5-1b-fable5-q4km-gguf-semantics.txt",
+        "sha256": "453300f2641d05ed7d2dc61ec258c78803c44d7b478a541121a4e01d340109c2"
+      },
+      {
+        "bytes": 399073,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-minicpm5-1b-fable5-q4km-gguf.png",
+        "sha256": "679f8fbff85e888b262ff41e16cd253419fbc1213ebcf7b587c0c59e16c308b3"
+      },
+      {
+        "bytes": 40701,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-minicpm5-1b-web-litert-lm-semantics.txt",
+        "sha256": "c8ee850737cf497bf1bd0f1ee6c6da93d1a712a455ab9dd49bff5ddd6563c0e3"
+      },
+      {
+        "bytes": 345488,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-minicpm5-1b-web-litert-lm.png",
+        "sha256": "5902596ea3573e14277d3e2949259acb7e62564ef81da25cede37f02401a2aac"
+      },
+      {
+        "bytes": 40703,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-nanbeige4.2-3b-q4-k-m-semantics.txt",
+        "sha256": "4e324c3f0cdcdffbf8b34faa5f2e13622217289db44200b7baed18e599cb3342"
+      },
+      {
+        "bytes": 383501,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-nanbeige4.2-3b-q4-k-m.png",
+        "sha256": "0eba159cecf6177121ddaa9ae61477012e8b00974fe24e23ca7330b7ebb60efc"
+      },
+      {
+        "bytes": 40623,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-qwen35-08b-q4km-gguf-semantics.txt",
+        "sha256": "9666e58a8df50b8a677f86476f4d1c4b5a58ba070f49263e0457255249d97e74"
+      },
+      {
+        "bytes": 329078,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-qwen35-08b-q4km-gguf.png",
+        "sha256": "c70f827fa821ddbc83720722e48aed77dcfddd95e57a79b8c4fc525e611da05b"
+      },
+      {
+        "bytes": 40748,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-vibethinker-3b-litert-lm-semantics.txt",
+        "sha256": "cf50229c05cc61f6db32cca07fb88925e96061fc95eea6d6ba2b81fe7a963e42"
+      },
+      {
+        "bytes": 344012,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-model-vibethinker-3b-litert-lm.png",
+        "sha256": "cc3b2ef835df5a48ea09720164e9d1146eaf1e0d27b1f72a1b18a1c48595f764"
+      },
+      {
+        "bytes": 4634,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-provider-ui.xml",
+        "sha256": "5f1c983e589a2deb191ab6b5bf88e47299a9c13d3e0ac1fda0e15752147549f8"
+      },
+      {
+        "bytes": 119586,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-provider.png",
+        "sha256": "76347582f95fbcd8befa712b9dd3ba762c1e6f59b9b808223665f63467fe3e0f"
+      },
+      {
+        "bytes": 5825,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-tasker-action-ui.xml",
+        "sha256": "e7251de68fbc8b9be1c4a17836d4b358ce8d21d8678f8edd78a17017c87d6a96"
+      },
+      {
+        "bytes": 172136,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-tasker-action.png",
+        "sha256": "a1c8a4aa73f51b243b8e1ca8f3ca2f21a0e3f91896e4c12fb921a653ad4d3da2"
+      },
+      {
+        "bytes": 7201,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-tasker-condition-ui.xml",
+        "sha256": "8e01ddea8a19ca22bd15911ef465f6fc93297a70104727b4b5d44fcf9783bf7b"
+      },
+      {
+        "bytes": 200305,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-tasker-condition.png",
+        "sha256": "c783e3ac552405cda1ae2faad42252a227c925a9cdcb2280c82ca1368b2c41b0"
+      },
+      {
+        "bytes": 6409,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-tasker-event-ui.xml",
+        "sha256": "cee9ef3cbb53175b795a4b3221a388a9ec56cb8d579818aaf4a11589aa0af33b"
+      },
+      {
+        "bytes": 172321,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-es-view-tasker-event.png",
+        "sha256": "eb6ffb6e9c30791b98177bd97ed461df81e6a90d2921bc8b62b2918d422037c2"
+      },
+      {
+        "bytes": 41110,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-minicpm5-1b-fable5-q4km-gguf-semantics.txt",
+        "sha256": "fa10017dd03642af54771c40c6e9883a62b6f0b81aa5839311db557292bacbba"
+      },
+      {
+        "bytes": 397442,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-minicpm5-1b-fable5-q4km-gguf.png",
+        "sha256": "b86032d9bcca73c1095c457d8101e1f418b1afe3a24da92c5cf68feeee9c6636"
+      },
+      {
+        "bytes": 41093,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-minicpm5-1b-web-litert-lm-semantics.txt",
+        "sha256": "aa44e085dbf4b5256d92a80fe1e51ae38a0332e3d7221952884524aa8b3075a1"
+      },
+      {
+        "bytes": 344080,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-minicpm5-1b-web-litert-lm.png",
+        "sha256": "0380dd7b1b7ec3d80c69db420755e66c694b3ae617ee98f33ed6cbec80c44419"
+      },
+      {
+        "bytes": 41091,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-nanbeige4.2-3b-q4-k-m-semantics.txt",
+        "sha256": "0b8a22a5d85acbccafc2d42af49548a22618fae627207794773f42f75ac2ddab"
+      },
+      {
+        "bytes": 382313,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-nanbeige4.2-3b-q4-k-m.png",
+        "sha256": "3a6a9a4a89e7c464a588f5a34265d0d03e46a9ff714c552a4da95a69b6699c43"
+      },
+      {
+        "bytes": 41036,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-qwen35-08b-q4km-gguf-semantics.txt",
+        "sha256": "fe2f14e5e36198f6bab3dcf39efe738afe5a99d5657e9f7365e0a6345d065202"
+      },
+      {
+        "bytes": 329052,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-qwen35-08b-q4km-gguf.png",
+        "sha256": "05aae562e9bf8d901fa24a40a267745fb5c26cc7c56a4f5c26a1387b9200b586"
+      },
+      {
+        "bytes": 41154,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-vibethinker-3b-litert-lm-semantics.txt",
+        "sha256": "6dd76fcc491421f316bfb4f7bfede39ad168494e61eb37d0a05bd955f3bbc3a1"
+      },
+      {
+        "bytes": 343810,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-vibethinker-3b-litert-lm.png",
+        "sha256": "0583d777d6bcf2f7b4a2a79d2663be09bf5ce3a37f1fa0766e0293a3fe066b40"
+      },
+      {
+        "bytes": 4648,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-provider-ui.xml",
+        "sha256": "416310b9fdf1124aede642804e964b5ef67ae10ed19e127789aa475730cf5809"
+      },
+      {
+        "bytes": 118104,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-provider.png",
+        "sha256": "bdc2965b76f67598c074cf7f4ab81eb9d90e5e4921a1afd5db4af949ffc1a293"
+      },
+      {
+        "bytes": 5816,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-tasker-action-ui.xml",
+        "sha256": "89c184f3a3e1ff5f671b817e78797181465b1f7998ff5e9557f0bdbd4c9763dc"
+      },
+      {
+        "bytes": 167191,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-tasker-action.png",
+        "sha256": "64f2c6edf5e94cc4cb5f784a505716294d33a3b07f0642826260038153709ebd"
+      },
+      {
+        "bytes": 7210,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-tasker-condition-ui.xml",
+        "sha256": "0e1d8e6874972e89ad891d0123be60fd5fd1491b0774fb89f2871df2970bc068"
+      },
+      {
+        "bytes": 196183,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-tasker-condition.png",
+        "sha256": "cf5db0aa255e6ed543d26c4d8f4291fb6160d3c96e156256090a3f95ed9c8ada"
+      },
+      {
+        "bytes": 6436,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-tasker-event-ui.xml",
+        "sha256": "f6af54805e97ffa66033a5048b7da5f6f1a1d13829bbd4a1bc00bb33f543d797"
+      },
+      {
+        "bytes": 170139,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-view-tasker-event.png",
+        "sha256": "673215b40967d6eeb93db59167e603b118bf0ff28f4d1f3408be590653e37a66"
+      },
+      {
+        "bytes": 40739,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-minicpm5-1b-fable5-q4km-gguf-semantics.txt",
+        "sha256": "1442ac10af8878608609043e87dff7d2db362780ad83e950595390c04187bb99"
+      },
+      {
+        "bytes": 403275,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-minicpm5-1b-fable5-q4km-gguf.png",
+        "sha256": "1131438a65999b57099e2652349e6a64456b11796f9184b2c1923babc8e8a267"
+      },
+      {
+        "bytes": 40736,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-minicpm5-1b-web-litert-lm-semantics.txt",
+        "sha256": "d8446052b91f1c9bd3bb3bbd41d53f2274e993e9e6b3e5a06829dea8d87615a2"
+      },
+      {
+        "bytes": 347090,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-minicpm5-1b-web-litert-lm.png",
+        "sha256": "1494f5ba99f3d7f5fb90857fda7a5366cf80b31fa1c49454c7820a57b104a01e"
+      },
+      {
+        "bytes": 40739,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-nanbeige4.2-3b-q4-k-m-semantics.txt",
+        "sha256": "93177b16e91a0863c37e8c13a576075f5631b0c10fd0ec4a58633dad56301e82"
+      },
+      {
+        "bytes": 393045,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-nanbeige4.2-3b-q4-k-m.png",
+        "sha256": "8a6db16b9772731cc6c15026b593f588ddf64aa95231d3a366abf3b2fd1dc408"
+      },
+      {
+        "bytes": 40679,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-qwen35-08b-q4km-gguf-semantics.txt",
+        "sha256": "8b6d9da332255227658c3007e9bd8e75b854bd18700932827b444cb3ea17a1ee"
+      },
+      {
+        "bytes": 362295,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-qwen35-08b-q4km-gguf.png",
+        "sha256": "99421e805bf8a9775f2a39bcdd71c66f891feb24bbd9d7d05b931983f40d61a3"
+      },
+      {
+        "bytes": 40776,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-vibethinker-3b-litert-lm-semantics.txt",
+        "sha256": "5d36d25bdaf05217de4aff0205f703f7eb04b24e8899d96631f33ceb11c7ee8f"
+      },
+      {
+        "bytes": 344392,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-model-vibethinker-3b-litert-lm.png",
+        "sha256": "cfce4a3a64492a18c280b577e811ab1badc640769659525f27e7f1f974b4d308"
+      },
+      {
+        "bytes": 4627,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-provider-ui.xml",
+        "sha256": "e765b95bdbef089f343229a746931412f14265d9d8e275ae5a6ff9aa77a0662d"
+      },
+      {
+        "bytes": 120614,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-provider.png",
+        "sha256": "4936d10482f864ae755822378b92dbfad0c6d289573d9568433a079c4fbb04eb"
+      },
+      {
+        "bytes": 5744,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-tasker-action-ui.xml",
+        "sha256": "467fafd459e239ff6d7ff65dde09dd6b398a164cd3470c3db33def53b162c52a"
+      },
+      {
+        "bytes": 166489,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-tasker-action.png",
+        "sha256": "3a42f538ae0cd6cefc545b2df1b3b33831ee1000e7d22e791234674124f54230"
+      },
+      {
+        "bytes": 7189,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-tasker-condition-ui.xml",
+        "sha256": "ad3a128f922ac42fddbe431297bcd499b74b828ab79ba7722399089160701cc8"
+      },
+      {
+        "bytes": 203496,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-tasker-condition.png",
+        "sha256": "1a02eace380ff1d44a75961c519a28d9fa6baf81e4e4bdac876e8f7a3b5a54e3"
+      },
+      {
+        "bytes": 6370,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-tasker-event-ui.xml",
+        "sha256": "ed3ccb9485d75a41da74448ac121361527066200f39e6f3f9b85420b5696dfa0"
+      },
+      {
+        "bytes": 171174,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-pt-view-tasker-event.png",
+        "sha256": "6f8a002195bc4938c8b29e62f814b855f1a4ac366283bb00cb5aa1d0d2636587"
+      },
+      {
+        "bytes": 40144,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-minicpm5-1b-fable5-q4km-gguf-semantics.txt",
+        "sha256": "5564a607c6a00397d4a9da32ff8d32b613e9fe8996fb7bca6d39039525f045e7"
+      },
+      {
+        "bytes": 440096,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-minicpm5-1b-fable5-q4km-gguf.png",
+        "sha256": "6ce662d15a9640ea8e345b384389c1548d346fa5b5d84cd7d7ba489f36623076"
+      },
+      {
+        "bytes": 40158,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-minicpm5-1b-web-litert-lm-semantics.txt",
+        "sha256": "0b941c132a1b0eed93de732e374fb235996970b5a3eee9b16f3618422361a8ec"
+      },
+      {
+        "bytes": 436310,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-minicpm5-1b-web-litert-lm.png",
+        "sha256": "808910c6ec576115b7ac6db6da905afd12b08fe7a7430bf3207770f563327ad4"
+      },
+      {
+        "bytes": 40146,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-nanbeige4.2-3b-q4-k-m-semantics.txt",
+        "sha256": "f7d7127d1c60220dbfa27241cbb32ad7173bda2080061f44a180fc629d23d3df"
+      },
+      {
+        "bytes": 436191,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-nanbeige4.2-3b-q4-k-m.png",
+        "sha256": "b5149f781e2c80094aa9c188ab21ee74b61280a7b49dddfc9865e9f58368b23f"
+      },
+      {
+        "bytes": 40066,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-qwen35-08b-q4km-gguf-semantics.txt",
+        "sha256": "3dd8ae0320e14d1b55a66c5949cad571c2adc42c846e6f7e4cf402d63b16d052"
+      },
+      {
+        "bytes": 448540,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-qwen35-08b-q4km-gguf.png",
+        "sha256": "2375b5df726c5dedafb374c6208253b63fac4e030d24de1bc79e159b2fa3ef87"
+      },
+      {
+        "bytes": 40151,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-vibethinker-3b-litert-lm-semantics.txt",
+        "sha256": "beab3eb94bb7b2566e93fda680b3fb173521a19c87c5a76e48f5ec98c07e2e8f"
+      },
+      {
+        "bytes": 409932,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-model-vibethinker-3b-litert-lm.png",
+        "sha256": "0a819f8cab285008d5f5720237370c4141ed5cadff87f69f080cb510420d8bb1"
+      },
+      {
+        "bytes": 4641,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-provider-ui.xml",
+        "sha256": "47c979a0398ad6ac2f6336a11f6cec992f33361c9abe3c5c660d43b6404789e8"
+      },
+      {
+        "bytes": 124509,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-provider.png",
+        "sha256": "573a17472c746aee455f147acd032e79bdca5911407f9112bf0dcec38ac89ac6"
+      },
+      {
+        "bytes": 5716,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-tasker-action-ui.xml",
+        "sha256": "4dd6f4c260ed5367db1cf0ecfa2e505b699ef04a3d7b79e7dee7783b330fe126"
+      },
+      {
+        "bytes": 178826,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-tasker-action.png",
+        "sha256": "67801376998ad4a7487bcc953852660527143c0a601038eeffc609ed9e531502"
+      },
+      {
+        "bytes": 7086,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-tasker-condition-ui.xml",
+        "sha256": "1834b37440552b416b97807d10a285907a04d0b0e3b1f4e50939a59381b49c15"
+      },
+      {
+        "bytes": 199053,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-tasker-condition.png",
+        "sha256": "6ee1d98148da528b9509c63ee578dda017f44d44dbb9577bbe02945eb98a347d"
+      },
+      {
+        "bytes": 6298,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-tasker-event-ui.xml",
+        "sha256": "bb2ebd5f43506058a3dde6e1f51846288f1b5a5918024114f6f278e794ecc6c6"
+      },
+      {
+        "bytes": 176807,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-zh-view-tasker-event.png",
+        "sha256": "3054b267c0a663ebaea29b649e3210cd4d2565edb1fddcc13e7530f91e4ac8ea"
+      },
+      {
+        "bytes": 26848,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-2-linux-semantics.txt",
+        "sha256": "0c98e0f4dff3193cb58bb61a29de0e05a95f8ee4171fc0d980390758f8d97edd"
+      },
+      {
+        "bytes": 503368,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-2-linux.png",
+        "sha256": "0ffebda838ca6b33f4aee76d9f9e7584bbfa4c8e978106617be5377ca077baa0"
+      },
+      {
+        "bytes": 21849,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-3-connectivity-semantics.txt",
+        "sha256": "d858415da702e309b93aaa77d0334ff890331f82032ba4041617da574a78a67c"
+      },
+      {
+        "bytes": 392802,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-3-connectivity.png",
+        "sha256": "ff9dbd1c954648840159ee5989baf9ec8597945e35fd53d463844cddbf9e9e4d"
+      },
+      {
+        "bytes": 17574,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-4-files-semantics.txt",
+        "sha256": "282b75a452c8c639154f462da03ab0c9d3304154ebf4cb821cc1cdea6cc68d0c"
+      },
+      {
+        "bytes": 456733,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-4-files.png",
+        "sha256": "d30359e7cef3ffbf2f5c35efd4546fc7ad8462fb2c1805470bb89eda873bec35"
+      },
+      {
+        "bytes": 25586,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-5-controls-semantics.txt",
+        "sha256": "9715b6c70ccb9d9f8cf7e819fcbb1f1c87be1fc49ab0c3717d941286fbc384c2"
+      },
+      {
+        "bytes": 438748,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-5-controls.png",
+        "sha256": "0ca0ab6d5ab374111e4db04863affaaf7ee8fbc49f1bdd94a3111ee8116d5b06"
+      },
+      {
+        "bytes": 15545,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-6-automations-semantics.txt",
+        "sha256": "a4f9cab53334bc53f8094dbec499822af8d4e89b8c011e47cf464d110eda6591"
+      },
+      {
+        "bytes": 384653,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-device-6-automations.png",
+        "sha256": "6434c4edbbd5951d99221e477e9c7dada559005e623af34df614bd0eef95b702"
+      },
+      {
+        "bytes": 30610,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-font-1-min-080-semantics.txt",
+        "sha256": "cd2d8838a12646a8d0e2d58fd7a902606263e59168b7eae44a67df7f0693764b"
+      },
+      {
+        "bytes": 361838,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-font-1-min-080.png",
+        "sha256": "e58a371eaa38d75c6a11a5ac433d7c7e5d4a6e89547359aed85cbd0f2a2b3f30"
+      },
+      {
+        "bytes": 30898,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-font-2-max-130-semantics.txt",
+        "sha256": "56f9f88f5822b668bc1dbb41337519923638293b96a7582a09adf43f6b7d5142"
+      },
+      {
+        "bytes": 424779,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-font-2-max-130.png",
+        "sha256": "765754a9542990f660a170c6f6de85bd2f92fa0cb14de12ac9f798143b6488a1"
+      },
+      {
+        "bytes": 30629,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-font-3-default-100-semantics.txt",
+        "sha256": "a125c9d6707a91c25a277e0d39485c7455cc3be4d19c5fac1a3a41c014eec227"
+      },
+      {
+        "bytes": 404448,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-font-3-default-100.png",
+        "sha256": "c9ec47552f11d7f14fa5c10bea1e73ab6b176e73e2558e12a46b3d3367bfd04d"
+      },
+      {
+        "bytes": 16564,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-1-hermes-semantics.txt",
+        "sha256": "6c7c191efba005c96f4c0e201e104f1d763bc6f57ecfb483cada390eabec38ce"
+      },
+      {
+        "bytes": 439649,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-1-hermes.png",
+        "sha256": "e9671f66054c3d7898a255d96d4430fe889c75c2c5770bb2e353baebacb74ffa"
+      },
+      {
+        "bytes": 126547,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-2-accounts-semantics.txt",
+        "sha256": "2342e729559fc432e649ebe5829b191b0f1b82078cf9660456b2f4db05cd35dd"
+      },
+      {
+        "bytes": 415778,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-2-accounts.png",
+        "sha256": "dbd8aafde81b3bd78f17f03ee00bcdadf9fc4081039daceb5d01170f1902945f"
+      },
+      {
+        "bytes": 8435,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-3-nousportal-semantics.txt",
+        "sha256": "992916728208c7ea59628cfaa079d5c4f757b304db92c768a25dea4fd42d3884"
+      },
+      {
+        "bytes": 258094,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-3-nousportal.png",
+        "sha256": "d2e55d72304fe754193ae6050c4855189617422a722d28302032db352cc3050e"
+      },
+      {
+        "bytes": 17366,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-4-device-semantics.txt",
+        "sha256": "b53ea7f2bb33b0024270cf5b95c88ece7748c67698a0d457508c7e104f32b432"
+      },
+      {
+        "bytes": 503253,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-4-device.png",
+        "sha256": "e05cad1b4a6f9ba8b9720c4c34b7c6a57a58b4bda7e9eacbe0f36bbbccf6c482"
+      },
+      {
+        "bytes": 16447,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-5-kanban-semantics.txt",
+        "sha256": "d68fb145d96f06568c4b05ce721cf55fb3419e5269b1f3471166a38b91aff225"
+      },
+      {
+        "bytes": 333660,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-5-kanban.png",
+        "sha256": "6f7cf81ffa365abb1fae57491deb1baa59c06c2bb491f97e2b6988aab502544e"
+      },
+      {
+        "bytes": 9052,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-6-terminal-semantics.txt",
+        "sha256": "d62266d27bda6806efbc3f6743d36aa127c5702c3e4191c908d85cc217dcea20"
+      },
+      {
+        "bytes": 439639,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-6-terminal.png",
+        "sha256": "b01d8c8edb4a7ac574224cf3723fcbd6e506352f9e5e77bddcebff401f7a1e11"
+      },
+      {
+        "bytes": 20395,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-7-settings-semantics.txt",
+        "sha256": "45ab04648c9a9c4139dea2c1a36a42d4cb5428a10f2fc8ec9c94f0fd20a0a201"
+      },
+      {
+        "bytes": 436758,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-7-settings.png",
+        "sha256": "448c9fa9dc82a964817de929a53705e6c62ec537a42f7b76d75ce6e8454674be"
+      },
+      {
+        "bytes": 24161,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-1-overview-semantics.txt",
+        "sha256": "3b81af0bdebcb0a2b6f58d6140c0ca5b5cd7941bbd0f48aaf844497f91dbf85b"
+      },
+      {
+        "bytes": 460831,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-1-overview.png",
+        "sha256": "99b375be925a85a121a605d8e350dcf69459ec01d367304fc9e0c614d909c55b"
+      },
+      {
+        "bytes": 17883,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-2-models-semantics.txt",
+        "sha256": "8ef420a0c10d5713ffcf660e071a1a9a6fa79cb4c524cd8d3c0079b58c8681ea"
+      },
+      {
+        "bytes": 453071,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-2-models.png",
+        "sha256": "75a67f55913011d4e5034db2fa494ab36c61b133eb6c2f5db2435e068d946eff"
+      },
+      {
+        "bytes": 30585,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-3-theme-semantics.txt",
+        "sha256": "aa9f9673457fbb7d334857fe20c3b1e63ca660dde0b3c0e76b4c4a565bd1f75d"
+      },
+      {
+        "bytes": 391391,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-3-theme.png",
+        "sha256": "1d542e2a751f3cb95f67078431e077848a1d98a2eac71d862bcf38ab121b35e3"
+      },
+      {
+        "bytes": 24807,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-4-tools-semantics.txt",
+        "sha256": "e4e3f87fe44486e68684be84d42901e1ac14dd70cfe416555d7a0344e9f63dc9"
+      },
+      {
+        "bytes": 417059,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-4-tools.png",
+        "sha256": "4e0494b0aa54f740732fe3d9272fbc048fd867c120232148aba7b6fb454331b4"
+      },
+      {
+        "bytes": 14848,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-5-privacy-semantics.txt",
+        "sha256": "444c74c3c69c230fd6dad70b346ed7c2395461757ed65e69c471376de73c0b8f"
+      },
+      {
+        "bytes": 449839,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-settings-5-privacy.png",
+        "sha256": "1c7d976003e403b5ea5d55d52802bab6d6c6de1d66204b6893baec43d39720c8"
+      },
+      {
+        "bytes": 30583,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-shape-1-soft-semantics.txt",
+        "sha256": "26d64d554fa5e5302a0e2bd38fc75d498f6ee978f4757478ce9d588ad0e7e768"
+      },
+      {
+        "bytes": 361838,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-shape-1-soft.png",
+        "sha256": "e58a371eaa38d75c6a11a5ac433d7c7e5d4a6e89547359aed85cbd0f2a2b3f30"
+      },
+      {
+        "bytes": 30874,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-shape-2-square-semantics.txt",
+        "sha256": "f956c06039c40b8023d94a4c6f23dda1fe912999c71cc77c9e903bdc4aeaca58"
+      },
+      {
+        "bytes": 424779,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-shape-2-square.png",
+        "sha256": "765754a9542990f660a170c6f6de85bd2f92fa0cb14de12ac9f798143b6488a1"
+      },
+      {
+        "bytes": 30599,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-shape-3-rounded-semantics.txt",
+        "sha256": "18695473a14bedb62c23b99ada1dc00d8a52e3c0cb94cd31f3a366420a45e472"
+      },
+      {
+        "bytes": 404448,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-shape-3-rounded.png",
+        "sha256": "c9ec47552f11d7f14fa5c10bea1e73ab6b176e73e2558e12a46b3d3367bfd04d"
+      },
+      {
+        "bytes": 16682,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-custom-light-semantics.txt",
+        "sha256": "b0dbbbf4c12cb6da7e3e130b30bcf7f884752c8fd8b56a43df70175b5a372c59"
+      },
+      {
+        "bytes": 468149,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-custom-light.png",
+        "sha256": "cfaee28d9acc094a4898914a1bd115005823a9194159c4481dcaffc08e2e3dfc"
+      },
+      {
+        "bytes": 30841,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-1-legacy-semantics.txt",
+        "sha256": "d188aa71c363fe793f0462b29ac0838191843dc476704d1f02e4b53b1f4190a6"
+      },
+      {
+        "bytes": 376369,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-1-legacy.png",
+        "sha256": "00e90ebb741ee6e5b4dbe969fbac23630d9ba1483b8375dce8190c039c326914"
+      },
+      {
+        "bytes": 30828,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-2-gold-semantics.txt",
+        "sha256": "b76155a6177def4a9705d24ea47d83d773e5ad4dee74d0035f0ca647b8951b55"
+      },
+      {
+        "bytes": 381072,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-2-gold.png",
+        "sha256": "f294ac3dcd3c0847c597847670bc6f385745756ee738295b4fad22252af76ba3"
+      },
+      {
+        "bytes": 30839,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-3-graphite-semantics.txt",
+        "sha256": "f7dfa7f4d9ac1188b5c8070070e816b85991ee4f15a69046fa7773304b7e338d"
+      },
+      {
+        "bytes": 395796,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-3-graphite.png",
+        "sha256": "c2186a1d4e4fae88fb355b5d35945c3d28a6496aa546ae37d791dcb2a40eff51"
+      },
+      {
+        "bytes": 30845,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-4-contrast-semantics.txt",
+        "sha256": "4295d3ffe9994d774a3023ecccd7db717be1986ca1e2dad4389e2d1a824e9eb6"
+      },
+      {
+        "bytes": 380282,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-4-contrast.png",
+        "sha256": "9e556ddfaaef1dada622beef4db3a1d0d970d66abff9f2905ab6e9569382e25a"
+      },
+      {
+        "bytes": 30840,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-5-hermes-semantics.txt",
+        "sha256": "ebda8d9ac9b43da24275d47adcb03e6ea02d0e3fc207265119f4087125f2ed80"
+      },
+      {
+        "bytes": 368954,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-theme-preset-5-hermes.png",
+        "sha256": "b40f727586a7a0af4757e44b2b0567db810d9a6f3bdfa68cb26eaee7c8fa9297"
+      },
+      {
+        "bytes": 4616,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-provider-ui.xml",
+        "sha256": "dd077e8d881f6d0fd3d7febd40f5855ec9a96863f740e601b7cbd90108ed063b"
+      },
+      {
+        "bytes": 98758,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-provider.png",
+        "sha256": "f46d9b6c1d7c2909af65abf4886dd8f26e5ebd80ef64b9ae49028044c038372e"
+      },
+      {
+        "bytes": 5683,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-tasker-action-ui.xml",
+        "sha256": "71a3b6854baf88814b57ad384754b2d56d3ed6d09ec6e12580e8e192e09e7668"
+      },
+      {
+        "bytes": 135930,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-tasker-action.png",
+        "sha256": "ee20ab50f9afbe3e0c89ce3ba76499698f4c24f0b9fbc45b0a97197046b9dd40"
+      },
+      {
+        "bytes": 7099,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-tasker-condition-ui.xml",
+        "sha256": "06c280ed98fbe85695cf7c28c25c983202d82249f6e150e0cbe9645d4faa0f82"
+      },
+      {
+        "bytes": 170293,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-tasker-condition.png",
+        "sha256": "edafa9dd6ed6be68035b0c9c05a9635d6953970e1b70fd2c1e16877a9b5e249d"
+      },
+      {
+        "bytes": 6281,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-tasker-event-ui.xml",
+        "sha256": "421908c0ab6d5e60650987f6ef30161399b497764b615c0aee80a32e723bf586"
+      },
+      {
+        "bytes": 140702,
+        "path": "ui-coverage/phone-compact/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-view-tasker-event.png",
+        "sha256": "1928a1125dd0896caeec039293805c6459fa96b8de45ddfe624a63d6d37ccbce"
+      },
+      {
+        "bytes": 17032,
+        "path": "ui-coverage/phone-compact/localized-inventory.txt",
+        "sha256": "12a9d4eadbd2239c9bc4f995dd948e2459258bbc9f9f65a8d864455ea48ec426"
+      },
+      {
+        "bytes": 9719,
+        "path": "ui-coverage/tablet/complete-inventory.txt",
+        "sha256": "fe5efecdf2ca9b879cb2eaeb8c9d4007498e0280a22ccd8813ff7f5984bc162f"
+      },
+      {
+        "bytes": 43633,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-2-linux-semantics.txt",
+        "sha256": "e05e7459d88a663be5080240279f6449af2df9fd88d7ecd3df4ca6dd28d15c9c"
+      },
+      {
+        "bytes": 508405,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-2-linux.png",
+        "sha256": "5da50761dcf6936b782a3274daca5b37377507bf1b8b7b6b29c1bc8fddfbd87f"
+      },
+      {
+        "bytes": 38597,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-3-connectivity-semantics.txt",
+        "sha256": "9eef85e0f34bedacb8c0a8486bb3c12ed5fdfd159f06ca965d677da7acfbcb2c"
+      },
+      {
+        "bytes": 430045,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-3-connectivity.png",
+        "sha256": "5d07be05a9efd1f8cac3cfe497ae1149f14bbe8cd44fa8e48f0014bf86d84f4c"
+      },
+      {
+        "bytes": 34318,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-4-files-semantics.txt",
+        "sha256": "9e2ee95faca09ddfc168a1c75b77eb9bad36932310efccc6de12207d993537bb"
+      },
+      {
+        "bytes": 434817,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-4-files.png",
+        "sha256": "a2a325d56d88aeab56c25a4599957dae8a2d389eb42c05c8ec98ccedfd588f89"
+      },
+      {
+        "bytes": 42362,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-5-controls-semantics.txt",
+        "sha256": "5aa7e83beb593ddb8b99c51d77e4ba90603b01f4ce816450b409f39c17acd3e4"
+      },
+      {
+        "bytes": 442146,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-5-controls.png",
+        "sha256": "06af4859cacbeaf41c5e116086f91fb1c284eb0047907d0f2bb55257b9eaedb6"
+      },
+      {
+        "bytes": 32289,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-6-automations-semantics.txt",
+        "sha256": "9f9abe0e170f8765af7f12234950ba9a3a804b50cd9f5c6d7bf9652ecede2529"
+      },
+      {
+        "bytes": 434886,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-device-6-automations.png",
+        "sha256": "d57620edc7114d9f99475ca1c18147c77351cc89dfa9cdd6ef739e9f5f6986d7"
+      },
+      {
+        "bytes": 40917,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-font-1-min-080-semantics.txt",
+        "sha256": "8af6bbff16c223ca53a31a567443277083f08e4ba7ad85538df3fcb36bd34a66"
+      },
+      {
+        "bytes": 385488,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-font-1-min-080.png",
+        "sha256": "883d2016e961806d5359fe0ccc8cb10dd8c07f81d33987d168a5570f24750596"
+      },
+      {
+        "bytes": 41213,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-font-2-max-130-semantics.txt",
+        "sha256": "955b30561ee50da4c2006bf320f30b4ccfa715848039636b35194fcf700c8bc6"
+      },
+      {
+        "bytes": 440042,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-font-2-max-130.png",
+        "sha256": "26d0b593716be82b8cd02a5f746160efbd66d10e067e28a81a502058ca926bc2"
+      },
+      {
+        "bytes": 40936,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-font-3-default-100-semantics.txt",
+        "sha256": "010163be3e5cd47600f97af3938c1bcf5c0ee4ae855cc9585306bcb3705db73a"
+      },
+      {
+        "bytes": 416273,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-font-3-default-100.png",
+        "sha256": "3580e36c95838298197bbd3f8911817e283c633e5bd54e5f8b6f6d6520e1e961"
+      },
+      {
+        "bytes": 33036,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-1-hermes-semantics.txt",
+        "sha256": "a6abe0011aa298dc4e4bf75beb700d1060d489a5ffdb05ea758a9852d6cb0071"
+      },
+      {
+        "bytes": 628751,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-1-hermes.png",
+        "sha256": "4e5ca28a813954e7d7aff3acc1358c8f0236b988a549cc0c2c4cf677f406a180"
+      },
+      {
+        "bytes": 138451,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-2-accounts-semantics.txt",
+        "sha256": "e1efa0ddee45d5f0a6cb0d55c9fef1ce61ea6f66575b4756756529ec5035ff21"
+      },
+      {
+        "bytes": 528480,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-2-accounts.png",
+        "sha256": "dc27ffe4d1964e9104287c241aef8c38189d233e62bdb0aff354a16b761301fe"
+      },
+      {
+        "bytes": 23416,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-3-nousportal-semantics.txt",
+        "sha256": "816b292772e8d6d27eced60afd37c46e6437c4098e6b42ab9032dff8adecfd6c"
+      },
+      {
+        "bytes": 331286,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-3-nousportal.png",
+        "sha256": "ccff563303e8976b929d7bf5c8fa555d8970da2d50d53101bef8e903a3ec8cf3"
+      },
+      {
+        "bytes": 34092,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-4-device-semantics.txt",
+        "sha256": "cc4205c38b16e3cbbfa9c2cd4d4a19680c5255dcf6c6ca8616e9c3dc1820b26f"
+      },
+      {
+        "bytes": 506298,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-4-device.png",
+        "sha256": "4015bcb3e16efb18d787be0ddd6176c279c13de1a79deb4b25e3887136373929"
+      },
+      {
+        "bytes": 28256,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-5-kanban-semantics.txt",
+        "sha256": "88e9cf6728b64ac4aa576bb65c2cc990865e58e818a5dce9b31b4d34298607aa"
+      },
+      {
+        "bytes": 469957,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-5-kanban.png",
+        "sha256": "a778db58260c71d540cf6821525eea047547a77c118c515ca77d0e3b528e765a"
+      },
+      {
+        "bytes": 19310,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-6-terminal-semantics.txt",
+        "sha256": "db7602ae301d8aea861dbf7382887ebeb025ff6c2dcd144f7b04d4b2aaf98c1e"
+      },
+      {
+        "bytes": 645772,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-6-terminal.png",
+        "sha256": "e117905eab4d4b43a13a84a92ca30e4c0aa41d679068cc582c7ea95bb3aee5c6"
+      },
+      {
+        "bytes": 34508,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-7-settings-semantics.txt",
+        "sha256": "41e63e36f0b65bde76d0a81593d739620e9d817568843a3cea0cdeb794ca75b4"
+      },
+      {
+        "bytes": 508920,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-section-7-settings.png",
+        "sha256": "cc9d3d37b517c003746e210019d7ab7f530ba5438fdb3509fc565c894095b975"
+      },
+      {
+        "bytes": 34500,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-1-overview-semantics.txt",
+        "sha256": "9b43f95242244cb1cfb90d1f020c904288750a73b0ed21b6a8d2fa25bad4fe69"
+      },
+      {
+        "bytes": 508973,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-1-overview.png",
+        "sha256": "0ee7eb3c34eb80e41dabfd9b46ebb2134295d14e41ac65c9abafb4b6ec2f477b"
+      },
+      {
+        "bytes": 29417,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-2-models-semantics.txt",
+        "sha256": "381cf2f27d49dda5523536013c8e4074b4cab6fd9a8305f212769866625e9161"
+      },
+      {
+        "bytes": 511742,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-2-models.png",
+        "sha256": "d6cc14d83146b31a0f083547de9d8d8dff4facff30cba58b5c70e66a9b572e43"
+      },
+      {
+        "bytes": 40896,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-3-theme-semantics.txt",
+        "sha256": "a4dd34dc24f5d4bf68b62d32957c7190f58f537c0e106ba2d28f44555cdd6fbc"
+      },
+      {
+        "bytes": 452325,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-3-theme.png",
+        "sha256": "b97f2ebc1832e8e1c560e84e113e797087363326f5de5cb81ed01cddf83ff965"
+      },
+      {
+        "bytes": 32627,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-4-tools-semantics.txt",
+        "sha256": "be64d2e554100018cde1f37af3183d8f869e8d6d4ab01baf348b09eca263add4"
+      },
+      {
+        "bytes": 458332,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-4-tools.png",
+        "sha256": "2ee494bec13166b37da033bc97bf0c81855229c528890ba5492297c2d8f24130"
+      },
+      {
+        "bytes": 25119,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-5-privacy-semantics.txt",
+        "sha256": "c638f3fd68d31374290fbd9ba804db52b87d9e7640306f317afcd4a603c56130"
+      },
+      {
+        "bytes": 445337,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-settings-5-privacy.png",
+        "sha256": "f9cba76812b268e6476505f898251b769694695d50a9a85ea74cce9785b537ca"
+      },
+      {
+        "bytes": 40890,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-shape-1-soft-semantics.txt",
+        "sha256": "39246359cfdd022fbdc4c949a8e862bbd2d5383488735bb337e6a8f779ff440e"
+      },
+      {
+        "bytes": 385488,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-shape-1-soft.png",
+        "sha256": "883d2016e961806d5359fe0ccc8cb10dd8c07f81d33987d168a5570f24750596"
+      },
+      {
+        "bytes": 41189,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-shape-2-square-semantics.txt",
+        "sha256": "ac51e025520646d230ab08b92a99565054c1f95c778b2b0139261326e6ccc60f"
+      },
+      {
+        "bytes": 440042,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-shape-2-square.png",
+        "sha256": "26d0b593716be82b8cd02a5f746160efbd66d10e067e28a81a502058ca926bc2"
+      },
+      {
+        "bytes": 40906,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-shape-3-rounded-semantics.txt",
+        "sha256": "15dd75d9591e86a5c78e3cf54a2c123483ba10a693b6acf85719ac7e347baaf3"
+      },
+      {
+        "bytes": 416273,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-shape-3-rounded.png",
+        "sha256": "3580e36c95838298197bbd3f8911817e283c633e5bd54e5f8b6f6d6520e1e961"
+      },
+      {
+        "bytes": 26876,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-custom-light-semantics.txt",
+        "sha256": "11f7102cb70cb6db02c779b18f90b7c76f091f120fa0f8804c0b484f8390efbc"
+      },
+      {
+        "bytes": 626882,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-custom-light.png",
+        "sha256": "33e0c4b7895ae360f14caf12548d65ef94ec032cf046b89076d135422d7ebdf0"
+      },
+      {
+        "bytes": 41145,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-1-legacy-semantics.txt",
+        "sha256": "08981621e0bdb04a42a43be54166f21eb51e6761ec629934470182489cf6f180"
+      },
+      {
+        "bytes": 437084,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-1-legacy.png",
+        "sha256": "b2e0e85fd8afc92d59055b7716a3fd7b8f1bdb3271bd60231dc9ae6c45b26691"
+      },
+      {
+        "bytes": 41135,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-2-gold-semantics.txt",
+        "sha256": "dee97e827ca2a36feaa123d1d3f8edfc94cc4ef1db08a3ca7689e0e6f66040d1"
+      },
+      {
+        "bytes": 430934,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-2-gold.png",
+        "sha256": "7dfd97a9f2a2a34b3ef56f90fbe4dc34aa67b0b24b73b6e265325ab5bfa3f5dc"
+      },
+      {
+        "bytes": 41147,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-3-graphite-semantics.txt",
+        "sha256": "89522347e615a30ff624f40c8779dd0bb142c39a48e9fbf175532b7d19fc4103"
+      },
+      {
+        "bytes": 442511,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-3-graphite.png",
+        "sha256": "25672430556e43cedd86d77779e96945ccee2f5996039f4785c22942fcbe0df8"
+      },
+      {
+        "bytes": 41151,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-4-contrast-semantics.txt",
+        "sha256": "ab3506454a5711d49559b86e49d1e6ffd216629e0408dc5abfc1b350747593cb"
+      },
+      {
+        "bytes": 415875,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-4-contrast.png",
+        "sha256": "0b7b2b8e1319344bde97f744622a04c3655c83cbc7af9a6207d5dda85866ff41"
+      },
+      {
+        "bytes": 41145,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-5-hermes-semantics.txt",
+        "sha256": "c8b4e0269f51637fffb577d70d5830754236f03fec0a0f2e359553640b60aa6e"
+      },
+      {
+        "bytes": 430060,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-theme-preset-5-hermes.png",
+        "sha256": "f48c7c2a1d0f4967014ae8428119d89ea930715e603c07ac469eeb8aed65008a"
+      },
+      {
+        "bytes": 4641,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-provider-ui.xml",
+        "sha256": "03e24cab34b03f6200ed26751772da6557d4ea7af8da81a067d21f98647b457e"
+      },
+      {
+        "bytes": 147209,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-provider.png",
+        "sha256": "89296216e10df4e1a74c90cc36d95c2815765789fb9948e3dda4847f044f2c21"
+      },
+      {
+        "bytes": 5715,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-tasker-action-ui.xml",
+        "sha256": "c490f5d9cc4857b65377117c0302ee9292893afa63b300afb53fb2fb8d936952"
+      },
+      {
+        "bytes": 176637,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-tasker-action.png",
+        "sha256": "f2f4fa92697d97c7d20971b32e5ffd7263a49ade3cf6e524f24e50eb6daa4c0d"
+      },
+      {
+        "bytes": 7144,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-tasker-condition-ui.xml",
+        "sha256": "497fdf5b348543dfdee0c7209d0707758a8e5ef10778b0d1f2fde97972bfc77e"
+      },
+      {
+        "bytes": 198263,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-tasker-condition.png",
+        "sha256": "fadc7d4bea2a081715c75c53875c9c1ad798c720a349e1dee3187a6ebe3da622"
+      },
+      {
+        "bytes": 6318,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-tasker-event-ui.xml",
+        "sha256": "301a5b09a446f4c0216482030e27044a8f749e9afb4b433dba2e31f981b43e39"
+      },
+      {
+        "bytes": 178857,
+        "path": "ui-coverage/tablet/headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-tasker-event.png",
+        "sha256": "dfa4ade91a4e44aa069c6938317f0fb46382bfa44c5acd7057757a7f27cfad5f"
+      }
+    ]
+  },
+  "historical_model_evidence": {
+    "artifact": {
+      "expected_bytes": 3654467584,
+      "file_name": "gemma-4-E4B-it.litertlm",
+      "model_id": "gemma-4-e4b-litert-lm",
+      "repository": "litert-community/gemma-4-E4B-it-litert-lm",
+      "required_llama_cpp_runtime_lane": null,
+      "revision": "9695417f248178c63a9f318c6e0c56cb917cb837",
+      "runtime": "litert-lm",
+      "sha256": "f335f2bfd1b758dc6476db16c0f41854bd6237e2658d604cbe566bcefd00a7bc"
+    },
+    "evidence_path": "models/gemma-4-e4b-litert-lm.json",
+    "excluded_from_release_matrix_and_quick_recommendations": true,
+    "required_accelerator": "cpu",
+    "required_runtime_entrypoint": "on-device-backend-manager",
+    "required_speculative_decoding": "disabled",
+    "scope": "issue-8-historical-experimental-text-only"
+  },
+  "issue_evidence": {
+    "issue_16": {
+      "failed_run_preservation_is_not_accepted_as_passing_evidence": true,
+      "path": "issues/issue-16-debian-sandbox.json",
+      "required_guest_execution_mode": "proot_distro_qemu",
+      "required_guest_path": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "required_success_disposition": "sandbox_removed_stopped",
+      "schema": "hermes-android-issue-16-debian-sandbox-v1"
+    },
+    "issue_8": {
+      "path": "issues/issue-8-tool-and-preflight.json",
+      "required_exact_prompts": [
+        "Run a command to tell me what time it is.",
+        "Check my device status"
+      ],
+      "required_model_and_provider_network_requests": 0,
+      "schema": "hermes-android-issue-8-tool-and-preflight-v1",
+      "twelve_b_artifact": {
+        "artifact_file_present": false,
+        "automatically_selected": false,
+        "catalog_declared_bytes": 6547589312,
+        "file_name": "gemma-4-12B-it.litertlm",
+        "model_id": "gemma-4-12b-litert-lm",
+        "present_in_mobile_quick_catalog": false,
+        "quick_start_eligible": false,
+        "release_certified": false,
+        "repository": "litert-community/gemma-4-12B-it-litert-lm",
+        "revision": "d7de8ec6dcf035c90999ff38560bf4c6eb45a947",
+        "sha256": "74fc29a10c20eb5b3ced6c389471a7994a0ffd657255b2a1c764262fb9054aef"
+      }
+    }
+  },
+  "physical_device_evidence": {
+    "authorization": "Explicit release-owner instruction on 2026-09-12: physical on-device validation is optional extra checking for all future releases, not a release gate; required AVD, source, signing, hosted release and both F-Droid gates remain unchanged.",
+    "classification": "optional-physical-validation",
+    "physical_validation_performed": false,
+    "release_tag": "v0.13.163",
+    "scope": "standing policy for this and future releases; physical checking is performed only when separately requested"
+  },
+  "registered_model_matrix": [
+    {
+      "expected_bytes": 688066496,
+      "file_name": "MiniCPM5-1B-Claude-Opus-Fable5-Thinking-Q4_K_M.gguf",
+      "model_id": "minicpm5-1b-fable5-q4-k-m",
+      "repository": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF",
+      "revision": "5a4ed2c3605634e7b043e8b98fa01e504b0dfbed",
+      "runtime": "llama.cpp",
+      "sha256": "b1c3bf2995e96cb792a0031e4e1497a500e9244c68ba17c24a7e6edf1fc59019"
+    },
+    {
+      "expected_bytes": 1103486896,
+      "file_name": "MiniCPM5-1B-web.litertlm",
+      "model_id": "minicpm5-1b-web-litert-lm",
+      "repository": "Tdamre/MiniCPM5-1B-litert-lm",
+      "revision": "06e61f79c625f864391fbb33049b5b46d1bfd7a6",
+      "runtime": "litert-lm",
+      "sha256": "a6d6d61fdfa0e04458fea344791d15ca304b54a40573e1b44ebab30c54d7bf1d"
+    },
+    {
+      "expected_bytes": 2574807840,
+      "file_name": "Nanbeige4.2-3B-Q4_K_M.gguf",
+      "model_id": "nanbeige4.2-3b-q4-k-m",
+      "repository": "Tdamre/Nanbeige4.2-3B-GGUF",
+      "required_llama_cpp_runtime_lane": "turboquant",
+      "revision": "128d8e87d69f9c1a30c37e40530c69deda96475d",
+      "runtime": "llama.cpp",
+      "sha256": "99c7bfb88907f7eee0a04c4314f1c46bca391819478d8cb90b3e164f09576489"
+    },
+    {
+      "expected_bytes": 532517120,
+      "file_name": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "model_id": "qwen3.5-0.8b-q4-k-m",
+      "repository": "unsloth/Qwen3.5-0.8B-GGUF",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "runtime": "llama.cpp",
+      "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+    },
+    {
+      "expected_bytes": 3446780848,
+      "file_name": "VibeThinker-3B.litertlm",
+      "model_id": "vibethinker-3b-litert-lm",
+      "repository": "Tdamre/VibeThinker-3B-litert-lm",
+      "revision": "9378fddbdce35a6ff818e0f08aa05dce6f1032aa",
+      "runtime": "litert-lm",
+      "sha256": "4cd4a856ab9fb890223d927efd4ed37268ecd1fa78559a9d27bf21daa6b8c22f"
+    }
+  ],
+  "schema": "hermes-android-release-evidence-manifest-v3",
+  "source_tree": {
+    "algorithm": "sha256-git-tree-contents-v1",
+    "digest": "cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755",
+    "excluded_prefix": "android/release-evidence/",
+    "file_count": 12885,
+    "git_object_format": "sha1"
+  },
+  "summary": {
+    "comprehensive_ui_capture_count": 116,
+    "device_models": [
+      "sdk_gphone16k_x86_64",
+      "sdk_gphone64_x86_64"
+    ],
+    "historical_issue8_model_count": 1,
+    "issue16_debian_sandbox_count": 1,
+    "issue8_tool_and_preflight_count": 1,
+    "launch_theme_capture_count": 4,
+    "launch_theme_review_count": 0,
+    "model_count": 5,
+    "performance_record_count": 2,
+    "physical_device_models": [],
+    "physical_nanbeige_repair_count": 0,
+    "ui_capture_count": 12
+  },
+  "tag": "v0.13.163",
+  "tested_binaries": {
+    "benchmark_target_apk_sha256": "74e53a0612e7141934b649743d0fe32e3a9ff5e9161721f9730030db403f41f8",
+    "benchmark_test_apk_sha256": "f613b336fb5f53ccb32e5cd70549235a45137496976d967d04ce21a1e81e0aa5",
+    "evidence_run_id": "v0.13.163-cb2f2d422fb09ef7-20261214-r2",
+    "ui_candidate_apk_sha256": "509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8",
+    "ui_instrumentation_apk_sha256": "7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc"
+  }
+}
