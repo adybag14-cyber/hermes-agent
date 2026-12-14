@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hermes-ui-evidence artifact="headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-tablet-1280x900dp-view-tasker-event" evidence-identity="framework:en:HermesTaskerEventEditActivity" coverage-kind="framework-view-activity" page-id="HermesTaskerEventEditActivity">
+  <metadata>
+    <entry key="profile" value="tablet-1280x900dp" />
+    <entry key="language" value="en" />
+    <entry key="theme_id" value="custom-light" />
+    <entry key="theme_primary" value="#1565C0" />
+    <entry key="theme_secondary" value="#8E24AA" />
+    <entry key="theme_background" value="#FAFBFF" />
+    <entry key="theme_surface" value="#FFFFFF" />
+    <entry key="theme_surface_variant" value="#E8EEF8" />
+    <entry key="card_shape" value="rounded" />
+    <entry key="ui_font_scale" value="1.0" />
+    <entry key="screen_width_dp" value="1280" />
+    <entry key="screen_height_dp" value="900" />
+    <entry key="system_font_scale" value="1.0" />
+    <entry key="package_id" value="com.mobilefork.hermesagent" />
+    <entry key="version_name" value="0.13.163" />
+    <entry key="version_code" value="146390" />
+    <entry key="build_variant" value="debug" />
+    <entry key="source_digest" value="cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755" />
+    <entry key="candidate_apk_sha256" value="509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8" />
+    <entry key="instrumentation_apk_sha256" value="7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc" />
+    <entry key="evidence_run_id" value="v0.13.163-cb2f2d422fb09ef7-20261214-r2" />
+    <entry key="device_serial" value="emulator-5582" />
+    <entry key="avd_name" value="Agent_Release_158_Play16K_20260926_Readme_16G" />
+    <entry key="device_boot_id" value="6ed7a1a9-c915-482c-9c4a-5648cb59ed2f" />
+    <entry key="build_fingerprint" value="google/sdk_gphone16k_x86_64/emu64xa16k:17/CE2A.260420.051.A3/16571990:userdebug/dev-keys" />
+    <entry key="screenshot_sha256" value="dfa4ade91a4e44aa069c6938317f0fb46382bfa44c5acd7057757a7f27cfad5f" />
+    <sentinel value="Agent event" />
+    <sentinel value="Choose a Agent automation or Shizuku event that Tasker can use in a profile." />
+    <sentinel value="Automation finished" />
+  </metadata>
+  <view-hierarchy>
+    <node class="com.android.internal.policy.DecorView" resource-id="" text="" hint="" content-desc="" visible="true" bounds="[0,0][2560,1800]" background="android.graphics.drawable.GradientDrawable">
+      <node class="android.widget.LinearLayout" resource-id="" text="" hint="" content-desc="" visible="true" bounds="[0,0][2560,1800]" background="">
+        <node class="android.view.ViewStub" resource-id="android:id/action_mode_bar_stub" text="" hint="" content-desc="" visible="false" bounds="[0,0][0,0]" background="" />
+        <node class="android.widget.FrameLayout" resource-id="android:id/content" text="" hint="" content-desc="" visible="true" bounds="[0,0][2560,1800]" background="">
+          <node class="android.widget.ScrollView" resource-id="" text="" hint="" content-desc="" visible="true" bounds="[0,0][2560,1800]" background="android.graphics.drawable.GradientDrawable">
+            <node class="android.widget.FrameLayout" resource-id="" text="" hint="" content-desc="" visible="true" bounds="[0,0][2560,1800]" background="">
+              <node class="android.widget.LinearLayout" resource-id="" text="" hint="" content-desc="" visible="true" bounds="[520,166][2040,1178]" background="android.graphics.drawable.GradientDrawable">
+                <node class="android.widget.TextView" resource-id="" text="Agent event" hint="" content-desc="" visible="true" bounds="[556,202][2004,261]" background="" />
+                <node class="android.widget.TextView" resource-id="" text="Choose a Agent automation or Shizuku event that Tasker can use in a profile." hint="" content-desc="" visible="true" bounds="[556,261][2004,366]" background="" />
+                <node class="android.widget.TextView" resource-id="" text="Event" hint="" content-desc="" visible="true" bounds="[556,366][2004,404]" background="" />
+                <node class="android.widget.Spinner" resource-id="" text="" hint="" content-desc="" visible="true" bounds="[556,416][2004,499]" background="android.graphics.drawable.GradientDrawable">
+                  <node class="android.widget.TextView" resource-id="android:id/text1" text="Automation finished" hint="" content-desc="" visible="true" bounds="[556,416][2004,499]" background="" />
+                </node>
+                <node class="android.widget.TextView" resource-id="" text="Saved automation" hint="" content-desc="" visible="true" bounds="[556,499][2004,577]" background="" />
+                <node class="android.widget.Spinner" resource-id="" text="" hint="" content-desc="" visible="true" bounds="[556,589][2004,672]" background="android.graphics.drawable.GradientDrawable">
+                  <node class="android.widget.TextView" resource-id="android:id/text1" text="No saved Agent automations ()" hint="" content-desc="" visible="true" bounds="[556,589][2004,672]" background="" />
+                </node>
+                <node class="android.widget.TextView" resource-id="" text="Automation ID" hint="" content-desc="" visible="true" bounds="[556,672][2004,750]" background="" />
+                <node class="android.widget.EditText" resource-id="" text="" hint="Existing Agent automation id" content-desc="" visible="true" bounds="[556,762][2004,853]" background="android.graphics.drawable.InsetDrawable" />
+                <node class="android.widget.TextView" resource-id="" text="Tasker event label" hint="" content-desc="" visible="true" bounds="[556,853][2004,931]" background="" />
+                <node class="android.widget.EditText" resource-id="" text="" hint="Optional label shown in Tasker" content-desc="" visible="true" bounds="[556,943][2004,1034]" background="android.graphics.drawable.InsetDrawable" />
+                <node class="android.widget.Button" resource-id="" text="Save" hint="" content-desc="" visible="true" bounds="[556,1046][2004,1142]" background="android.graphics.drawable.GradientDrawable" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </view-hierarchy>
+</hermes-ui-evidence>

@@ -1,0 +1,1487 @@
+evidence_type=headed-ui-coverage-bound
+evidence_identity=section:Accounts
+artifact=headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-profile-phone-411x914dp-section-2-accounts
+coverage_kind=app-section
+page_id=Accounts
+profile=phone-411x914dp
+language=en
+theme_id=hermes
+theme_primary=#24D6A3
+theme_secondary=#F1B84B
+theme_background=#03090C
+theme_surface=#0A1418
+theme_surface_variant=#111E22
+card_shape=rounded
+ui_font_scale=1.0
+screen_width_dp=411
+screen_height_dp=914
+system_font_scale=1.0
+package_id=com.mobilefork.hermesagent
+version_name=0.13.163
+version_code=146390
+build_variant=debug
+source_digest=cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755
+candidate_apk_sha256=509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8
+instrumentation_apk_sha256=7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc
+evidence_run_id=v0.13.163-cb2f2d422fb09ef7-20261214-r2
+device_serial=emulator-5582
+avd_name=Agent_Release_158_Phone_20260926_Readme
+device_boot_id=a2f19649-1c14-4961-a6f1-9b8fadc2e094
+build_fingerprint=google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys
+screenshot_sha256=dbd8aafde81b3bd78f17f03ee00bcdadf9fc4081039daceb5d01170f1902945f
+sentinel=Accounts
+sentinel=Corr3xt is used for app sign-in; providers use secure API keys or tokens in Settings.
+
+Printing with useUnmergedTree = 'true'
+Node #1 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+   Shape = 'RectangleShape'
+    |-Node #3 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+      TestTagsAsResourceId = 'true'
+       |-Node #5 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+         IsContainer = 'true'
+         Shape = 'RectangleShape'
+          |-Node #18 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          | IsContainer = 'true'
+          | Shape = 'RectangleShape'
+          |  |-Node #168 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          |    IsContainer = 'true'
+          |    Shape = 'RectangleShape'
+          |     |-Node #170 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          |       IsTraversalGroup = 'true'
+          |       Shape = 'androidx.compose.foundation.VerticalScrollableClipShape@e206e29'
+          |       VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=18819.0, reverseScrolling=false)'
+          |       Actions = [ScrollBy, ScrollByOffset]
+          |        |-Node #171 at (l=42.0, t=285.0, r=1038.0, b=391.0)px
+          |        | Text = '[Configure a reachable Corr3xt URL to enable app sign-in; providers use secure API keys or tokens in Settings.]'
+          |        | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #172 at (l=42.0, t=423.0, r=1038.0, b=507.0)px
+          |        | Text = '[Corr3xt is used for app sign-in; providers use secure API keys or tokens in Settings.]'
+          |        | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #173 at (l=42.0, t=539.0, r=1038.0, b=707.0)px
+          |        | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        | EditableText = ''
+          |        | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@d4eb32d'
+          |        | Focused = 'false'
+          |        | ImeAction = 'Default'
+          |        | InputText = ''
+          |        | IsEditable = 'true'
+          |        | TextSelectionRange = 'TextRange(0, 0)'
+          |        | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        | MergeDescendants = 'true'
+          |        |  |-Node #177 at (l=42.0, t=560.0, r=1038.0, b=707.0)px
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |-Node #182 at (l=84.0, t=602.0, r=530.0, b=665.0)px
+          |        |  | Text = '[Corr3xt auth base URL]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #179 at (l=84.0, t=602.0, r=996.0, b=665.0)px
+          |        |    Shape = 'RectangleShape'
+          |        |-Node #185 at (l=42.0, t=750.0, r=405.0, b=855.0)px
+          |        | Focused = 'false'
+          |        | Role = 'Button'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        | Actions = [OnClick, RequestFocus]
+          |        | MergeDescendants = 'true'
+          |        |  |-Node #187 at (l=105.0, t=776.0, r=342.0, b=829.0)px
+          |        |    Text = '[Save auth URL]'
+          |        |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #188 at (l=437.0, t=750.0, r=692.0, b=855.0)px
+          |        | Focused = 'false'
+          |        | Role = 'Button'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        | Actions = [OnClick, RequestFocus]
+          |        | MergeDescendants = 'true'
+          |        |  |-Node #190 at (l=500.0, t=776.0, r=629.0, b=829.0)px
+          |        |    Text = '[Refresh]'
+          |        |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #191 at (l=42.0, t=897.0, r=1038.0, b=1370.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #193 at (l=84.0, t=939.0, r=194.0, b=1002.0)px
+          |        |  | Text = '[Email]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #194 at (l=84.0, t=1023.0, r=996.0, b=1107.0)px
+          |        |  | Text = '[Sign in to the app through Corr3xt using an email link or password flow.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #195 at (l=84.0, t=1128.0, r=305.0, b=1181.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #198 at (l=84.0, t=1213.0, r=322.0, b=1318.0)px, Tag: 'AuthSignIn-email'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    [Disabled]
+          |        |    Actions = [OnClick]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #200 at (l=147.0, t=1239.0, r=259.0, b=1292.0)px
+          |        |       Text = '[Sign in]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #201 at (l=42.0, t=1402.0, r=1038.0, b=1833.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #203 at (l=84.0, t=1444.0, r=223.0, b=1507.0)px
+          |        |  | Text = '[Google]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #204 at (l=84.0, t=1528.0, r=860.0, b=1570.0)px
+          |        |  | Text = '[Sign in to the app with a Google account via Corr3xt.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #205 at (l=84.0, t=1591.0, r=305.0, b=1644.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #208 at (l=84.0, t=1676.0, r=322.0, b=1781.0)px, Tag: 'AuthSignIn-google'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    [Disabled]
+          |        |    Actions = [OnClick]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #210 at (l=147.0, t=1702.0, r=259.0, b=1755.0)px
+          |        |       Text = '[Sign in]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #211 at (l=42.0, t=1865.0, r=1038.0, b=2338.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #213 at (l=84.0, t=1907.0, r=208.0, b=1970.0)px
+          |        |  | Text = '[Phone]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #214 at (l=84.0, t=1991.0, r=996.0, b=2075.0)px
+          |        |  | Text = '[Sign in to the app with an SMS / phone verification flow via Corr3xt.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #215 at (l=84.0, t=2096.0, r=305.0, b=2149.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #218 at (l=84.0, t=2181.0, r=322.0, b=2286.0)px, Tag: 'AuthSignIn-phone'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    [Disabled]
+          |        |    Actions = [OnClick]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #220 at (l=147.0, t=2207.0, r=259.0, b=2260.0)px
+          |        |       Text = '[Sign in]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #221 at (l=42.0, t=2370.0, r=1038.0, b=3631.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #223 at (l=84.0, t=2412.0, r=314.0, b=2475.0)px
+          |        |  | Text = '[OpenRouter]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #224 at (l=84.0, t=2496.0, r=996.0, b=2580.0)px
+          |        |  | Text = '[Use an OpenRouter API key for Agent Android remote model calls.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #225 at (l=84.0, t=2601.0, r=305.0, b=2654.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #226 at (l=84.0, t=2675.0, r=479.0, b=2717.0)px
+          |        |  | Text = '[Agent provider: openrouter]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #227 at (l=84.0, t=2738.0, r=996.0, b=3001.0)px, Tag: 'AuthProviderCredential-openrouter'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@d66a5f3'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #231 at (l=84.0, t=2759.0, r=996.0, b=2906.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #236 at (l=126.0, t=2801.0, r=423.0, b=2864.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #233 at (l=126.0, t=2801.0, r=954.0, b=2864.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #238 at (l=126.0, t=2917.0, r=954.0, b=3001.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as OPENROUTER_API_KEY=...]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #241 at (l=84.0, t=3033.0, r=322.0, b=3138.0)px, Tag: 'AuthSignIn-openrouter'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #243 at (l=147.0, t=3059.0, r=259.0, b=3112.0)px
+          |        |  |    Text = '[Sign in]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #244 at (l=354.0, t=3033.0, r=560.0, b=3138.0)px, Tag: 'AuthProviderSaveCredential-openrouter'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #246 at (l=417.0, t=3059.0, r=497.0, b=3112.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #247 at (l=84.0, t=3180.0, r=590.0, b=3285.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #249 at (l=147.0, t=3206.0, r=527.0, b=3259.0)px
+          |        |  |    Text = '[Use API key in Settings]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #250 at (l=84.0, t=3327.0, r=688.0, b=3432.0)px, Tag: 'AuthProviderOpenSetup-openrouter'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #252 at (l=147.0, t=3353.0, r=625.0, b=3406.0)px
+          |        |  |    Text = '[Open OpenRouter setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #253 at (l=84.0, t=3474.0, r=471.0, b=3579.0)px, Tag: 'AuthProviderCopySetup-openrouter'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #255 at (l=147.0, t=3500.0, r=408.0, b=3553.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #256 at (l=503.0, t=3474.0, r=833.0, b=3579.0)px, Tag: 'AuthProviderCheckSetup-openrouter'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #258 at (l=566.0, t=3500.0, r=770.0, b=3553.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #259 at (l=42.0, t=3663.0, r=1038.0, b=4777.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #261 at (l=84.0, t=3705.0, r=227.0, b=3768.0)px
+          |        |  | Text = '[OpenAI]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #262 at (l=84.0, t=3789.0, r=996.0, b=3873.0)px
+          |        |  | Text = '[Use an OpenAI API key for Agent Android remote model calls. Opens setup in the in-app browser.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #263 at (l=84.0, t=3894.0, r=305.0, b=3947.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #264 at (l=84.0, t=3968.0, r=417.0, b=4010.0)px
+          |        |  | Text = '[Agent provider: openai]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #265 at (l=84.0, t=4031.0, r=996.0, b=4294.0)px, Tag: 'AuthProviderCredential-openai'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@836e2b0'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #269 at (l=84.0, t=4052.0, r=996.0, b=4199.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #274 at (l=126.0, t=4094.0, r=423.0, b=4157.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #271 at (l=126.0, t=4094.0, r=954.0, b=4157.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #276 at (l=126.0, t=4210.0, r=954.0, b=4294.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as OPENAI_API_KEY=...]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #279 at (l=84.0, t=4326.0, r=290.0, b=4431.0)px, Tag: 'AuthProviderSaveCredential-openai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #281 at (l=147.0, t=4352.0, r=227.0, b=4405.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #282 at (l=322.0, t=4326.0, r=814.0, b=4431.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #284 at (l=385.0, t=4352.0, r=751.0, b=4405.0)px
+          |        |  |    Text = '[Set up OpenAI API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #285 at (l=84.0, t=4473.0, r=614.0, b=4578.0)px, Tag: 'AuthProviderOpenSetup-openai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #287 at (l=147.0, t=4499.0, r=551.0, b=4552.0)px
+          |        |  |    Text = '[Open OpenAI setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #288 at (l=84.0, t=4620.0, r=471.0, b=4725.0)px, Tag: 'AuthProviderCopySetup-openai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #290 at (l=147.0, t=4646.0, r=408.0, b=4699.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #291 at (l=503.0, t=4620.0, r=833.0, b=4725.0)px, Tag: 'AuthProviderCheckSetup-openai'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #293 at (l=566.0, t=4646.0, r=770.0, b=4699.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #294 at (l=42.0, t=4809.0, r=1038.0, b=6112.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #296 at (l=84.0, t=4851.0, r=611.0, b=4914.0)px
+          |        |  | Text = '[Codex / OpenAI Responses]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #297 at (l=84.0, t=4935.0, r=996.0, b=5019.0)px
+          |        |  | Text = '[Sign in with ChatGPT (openai/codex OAuth: localhost:1455 PKCE, device-code fallback) or paste an API key.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #298 at (l=84.0, t=5040.0, r=305.0, b=5093.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #299 at (l=84.0, t=5114.0, r=514.0, b=5156.0)px
+          |        |  | Text = '[Agent provider: openai-codex]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #300 at (l=84.0, t=5177.0, r=996.0, b=5482.0)px, Tag: 'AuthProviderCredential-codex'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@c905529'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #304 at (l=84.0, t=5198.0, r=996.0, b=5345.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #309 at (l=126.0, t=5240.0, r=423.0, b=5303.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #306 at (l=126.0, t=5240.0, r=954.0, b=5303.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #311 at (l=126.0, t=5356.0, r=954.0, b=5482.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as OPENAI_API_KEY=...; also accepts CODEX_API_KEY, CHATGPT_WEB_ACCESS_TOKEN.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #314 at (l=84.0, t=5514.0, r=322.0, b=5619.0)px, Tag: 'AuthSignIn-codex'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #316 at (l=147.0, t=5540.0, r=259.0, b=5593.0)px
+          |        |  |    Text = '[Sign in]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #317 at (l=354.0, t=5514.0, r=560.0, b=5619.0)px, Tag: 'AuthProviderSaveCredential-codex'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #319 at (l=417.0, t=5540.0, r=497.0, b=5593.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #320 at (l=84.0, t=5661.0, r=590.0, b=5766.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #322 at (l=147.0, t=5687.0, r=527.0, b=5740.0)px
+          |        |  |    Text = '[Use API key in Settings]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #323 at (l=84.0, t=5808.0, r=939.0, b=5913.0)px, Tag: 'AuthProviderOpenSetup-codex'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #325 at (l=147.0, t=5834.0, r=876.0, b=5887.0)px
+          |        |  |    Text = '[Open Codex / OpenAI Responses setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #326 at (l=84.0, t=5955.0, r=471.0, b=6060.0)px, Tag: 'AuthProviderCopySetup-codex'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #328 at (l=147.0, t=5981.0, r=408.0, b=6034.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #329 at (l=503.0, t=5955.0, r=833.0, b=6060.0)px, Tag: 'AuthProviderCheckSetup-codex'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #331 at (l=566.0, t=5981.0, r=770.0, b=6034.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #332 at (l=42.0, t=6144.0, r=1038.0, b=7405.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #334 at (l=84.0, t=6186.0, r=258.0, b=6249.0)px
+          |        |  | Text = '[ChatGPT]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #335 at (l=84.0, t=6270.0, r=996.0, b=6354.0)px
+          |        |  | Text = '[Sign in with ChatGPT subscription via official Codex OAuth (in-app browser) or paste a web access token.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #336 at (l=84.0, t=6375.0, r=305.0, b=6428.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #337 at (l=84.0, t=6449.0, r=498.0, b=6491.0)px
+          |        |  | Text = '[Agent provider: chatgpt-web]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #338 at (l=84.0, t=6512.0, r=996.0, b=6775.0)px, Tag: 'AuthProviderCredential-chatgpt'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@a1cf0ae'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #342 at (l=84.0, t=6533.0, r=996.0, b=6680.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #347 at (l=126.0, t=6575.0, r=423.0, b=6638.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #344 at (l=126.0, t=6575.0, r=954.0, b=6638.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #349 at (l=126.0, t=6691.0, r=954.0, b=6775.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as CHATGPT_WEB_ACCESS_TOKEN=...]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #352 at (l=84.0, t=6807.0, r=322.0, b=6912.0)px, Tag: 'AuthSignIn-chatgpt'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #354 at (l=147.0, t=6833.0, r=259.0, b=6886.0)px
+          |        |  |    Text = '[Sign in]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #355 at (l=354.0, t=6807.0, r=560.0, b=6912.0)px, Tag: 'AuthProviderSaveCredential-chatgpt'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #357 at (l=417.0, t=6833.0, r=497.0, b=6886.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #358 at (l=84.0, t=6954.0, r=590.0, b=7059.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #360 at (l=147.0, t=6980.0, r=527.0, b=7033.0)px
+          |        |  |    Text = '[Use API key in Settings]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #361 at (l=84.0, t=7101.0, r=641.0, b=7206.0)px, Tag: 'AuthProviderOpenSetup-chatgpt'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #363 at (l=147.0, t=7127.0, r=578.0, b=7180.0)px
+          |        |  |    Text = '[Open ChatGPT setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #364 at (l=84.0, t=7248.0, r=471.0, b=7353.0)px, Tag: 'AuthProviderCopySetup-chatgpt'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #366 at (l=147.0, t=7274.0, r=408.0, b=7327.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #367 at (l=503.0, t=7248.0, r=833.0, b=7353.0)px, Tag: 'AuthProviderCheckSetup-chatgpt'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #369 at (l=566.0, t=7274.0, r=770.0, b=7327.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #370 at (l=42.0, t=7437.0, r=1038.0, b=8551.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #372 at (l=84.0, t=7479.0, r=433.0, b=7542.0)px
+          |        |  | Text = '[xAI / Grok API key]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #373 at (l=84.0, t=7563.0, r=996.0, b=7647.0)px
+          |        |  | Text = '[Use an xAI Grok API key from console.x.ai (in-app setup page).]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #374 at (l=84.0, t=7668.0, r=305.0, b=7721.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #375 at (l=84.0, t=7742.0, r=361.0, b=7784.0)px
+          |        |  | Text = '[Agent provider: xai]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #376 at (l=84.0, t=7805.0, r=996.0, b=8068.0)px, Tag: 'AuthProviderCredential-xai'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@43bae4f'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #380 at (l=84.0, t=7826.0, r=996.0, b=7973.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #385 at (l=126.0, t=7868.0, r=423.0, b=7931.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #382 at (l=126.0, t=7868.0, r=954.0, b=7931.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #387 at (l=126.0, t=7984.0, r=954.0, b=8068.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as XAI_API_KEY=...; also accepts GROK_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #390 at (l=84.0, t=8100.0, r=290.0, b=8205.0)px, Tag: 'AuthProviderSaveCredential-xai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #392 at (l=147.0, t=8126.0, r=227.0, b=8179.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #393 at (l=322.0, t=8100.0, r=990.0, b=8205.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #395 at (l=385.0, t=8126.0, r=927.0, b=8179.0)px
+          |        |  |    Text = '[Set up xAI / Grok API key API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #396 at (l=84.0, t=8247.0, r=790.0, b=8352.0)px, Tag: 'AuthProviderOpenSetup-xai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #398 at (l=147.0, t=8273.0, r=727.0, b=8326.0)px
+          |        |  |    Text = '[Open xAI / Grok API key setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #399 at (l=84.0, t=8394.0, r=471.0, b=8499.0)px, Tag: 'AuthProviderCopySetup-xai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #401 at (l=147.0, t=8420.0, r=408.0, b=8473.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #402 at (l=503.0, t=8394.0, r=833.0, b=8499.0)px, Tag: 'AuthProviderCheckSetup-xai'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #404 at (l=566.0, t=8420.0, r=770.0, b=8473.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #405 at (l=42.0, t=8583.0, r=1038.0, b=9886.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #407 at (l=84.0, t=8625.0, r=625.0, b=8688.0)px
+          |        |  | Text = '[xAI Grok OAuth (SuperGrok)]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #408 at (l=84.0, t=8709.0, r=996.0, b=8793.0)px
+          |        |  | Text = '[Full Grok SuperGrok subscription OAuth (PKCE + local callback) in the Agent in-app browser.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #409 at (l=84.0, t=8814.0, r=305.0, b=8867.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #410 at (l=84.0, t=8888.0, r=455.0, b=8930.0)px
+          |        |  | Text = '[Agent provider: xai-oauth]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #411 at (l=84.0, t=8951.0, r=996.0, b=9256.0)px, Tag: 'AuthProviderCredential-xai-oauth'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@c9f79dc'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #415 at (l=84.0, t=8972.0, r=996.0, b=9119.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #420 at (l=126.0, t=9014.0, r=423.0, b=9077.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #417 at (l=126.0, t=9014.0, r=954.0, b=9077.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #422 at (l=126.0, t=9130.0, r=954.0, b=9256.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as XAI_API_KEY=...; also accepts XAI_ACCESS_TOKEN, GROK_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #425 at (l=84.0, t=9288.0, r=322.0, b=9393.0)px, Tag: 'AuthSignIn-xai-oauth'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #427 at (l=147.0, t=9314.0, r=259.0, b=9367.0)px
+          |        |  |    Text = '[Sign in]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #428 at (l=354.0, t=9288.0, r=560.0, b=9393.0)px, Tag: 'AuthProviderSaveCredential-xai-oauth'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #430 at (l=417.0, t=9314.0, r=497.0, b=9367.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #431 at (l=84.0, t=9435.0, r=590.0, b=9540.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #433 at (l=147.0, t=9461.0, r=527.0, b=9514.0)px
+          |        |  |    Text = '[Use API key in Settings]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #434 at (l=84.0, t=9582.0, r=953.0, b=9687.0)px, Tag: 'AuthProviderOpenSetup-xai-oauth'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #436 at (l=147.0, t=9608.0, r=890.0, b=9661.0)px
+          |        |  |    Text = '[Open xAI Grok OAuth (SuperGrok) setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #437 at (l=84.0, t=9729.0, r=471.0, b=9834.0)px, Tag: 'AuthProviderCopySetup-xai-oauth'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #439 at (l=147.0, t=9755.0, r=408.0, b=9808.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #440 at (l=503.0, t=9729.0, r=833.0, b=9834.0)px, Tag: 'AuthProviderCheckSetup-xai-oauth'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #442 at (l=566.0, t=9755.0, r=770.0, b=9808.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #443 at (l=42.0, t=9918.0, r=1038.0, b=11221.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #445 at (l=84.0, t=9960.0, r=315.0, b=10023.0)px
+          |        |  | Text = '[Nous Portal]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #446 at (l=84.0, t=10044.0, r=996.0, b=10128.0)px
+          |        |  | Text = '[Sign in to Nous Portal with device code (opens verification in the in-app browser).]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #447 at (l=84.0, t=10149.0, r=305.0, b=10202.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #448 at (l=84.0, t=10223.0, r=390.0, b=10265.0)px
+          |        |  | Text = '[Agent provider: nous]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #449 at (l=84.0, t=10286.0, r=996.0, b=10591.0)px, Tag: 'AuthProviderCredential-nous'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@3301ae5'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #453 at (l=84.0, t=10307.0, r=996.0, b=10454.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #458 at (l=126.0, t=10349.0, r=423.0, b=10412.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #455 at (l=126.0, t=10349.0, r=954.0, b=10412.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #460 at (l=126.0, t=10465.0, r=954.0, b=10591.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as NOUS_API_KEY=...; also accepts NOUS_ACCESS_TOKEN.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #463 at (l=84.0, t=10623.0, r=322.0, b=10728.0)px, Tag: 'AuthSignIn-nous'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #465 at (l=147.0, t=10649.0, r=259.0, b=10702.0)px
+          |        |  |    Text = '[Sign in]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #466 at (l=354.0, t=10623.0, r=560.0, b=10728.0)px, Tag: 'AuthProviderSaveCredential-nous'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #468 at (l=417.0, t=10649.0, r=497.0, b=10702.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #469 at (l=84.0, t=10770.0, r=590.0, b=10875.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #471 at (l=147.0, t=10796.0, r=527.0, b=10849.0)px
+          |        |  |    Text = '[Use API key in Settings]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #472 at (l=84.0, t=10917.0, r=688.0, b=11022.0)px, Tag: 'AuthProviderOpenSetup-nous'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #474 at (l=147.0, t=10943.0, r=625.0, b=10996.0)px
+          |        |  |    Text = '[Open Nous Portal setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #475 at (l=84.0, t=11064.0, r=471.0, b=11169.0)px, Tag: 'AuthProviderCopySetup-nous'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #477 at (l=147.0, t=11090.0, r=408.0, b=11143.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #478 at (l=503.0, t=11064.0, r=833.0, b=11169.0)px, Tag: 'AuthProviderCheckSetup-nous'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #480 at (l=566.0, t=11090.0, r=770.0, b=11143.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #481 at (l=42.0, t=11253.0, r=1038.0, b=12409.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #483 at (l=84.0, t=11295.0, r=219.0, b=11358.0)px
+          |        |  | Text = '[Claude]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #484 at (l=84.0, t=11379.0, r=996.0, b=11463.0)px
+          |        |  | Text = '[Use an Anthropic / Claude API key for Agent Android remote model calls.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #485 at (l=84.0, t=11484.0, r=305.0, b=11537.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #486 at (l=84.0, t=11558.0, r=457.0, b=11600.0)px
+          |        |  | Text = '[Agent provider: anthropic]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #487 at (l=84.0, t=11621.0, r=996.0, b=11926.0)px, Tag: 'AuthProviderCredential-claude'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@5cb69ba'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #491 at (l=84.0, t=11642.0, r=996.0, b=11789.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #496 at (l=126.0, t=11684.0, r=423.0, b=11747.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #493 at (l=126.0, t=11684.0, r=954.0, b=11747.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #498 at (l=126.0, t=11800.0, r=954.0, b=11926.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as ANTHROPIC_API_KEY=...; also accepts ANTHROPIC_TOKEN.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #501 at (l=84.0, t=11958.0, r=290.0, b=12063.0)px, Tag: 'AuthProviderSaveCredential-claude'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #503 at (l=147.0, t=11984.0, r=227.0, b=12037.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #504 at (l=322.0, t=11958.0, r=807.0, b=12063.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #506 at (l=385.0, t=11984.0, r=744.0, b=12037.0)px
+          |        |  |    Text = '[Set up Claude API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #507 at (l=84.0, t=12105.0, r=607.0, b=12210.0)px, Tag: 'AuthProviderOpenSetup-claude'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #509 at (l=147.0, t=12131.0, r=544.0, b=12184.0)px
+          |        |  |    Text = '[Open Claude setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #510 at (l=84.0, t=12252.0, r=471.0, b=12357.0)px, Tag: 'AuthProviderCopySetup-claude'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #512 at (l=147.0, t=12278.0, r=408.0, b=12331.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #513 at (l=503.0, t=12252.0, r=833.0, b=12357.0)px, Tag: 'AuthProviderCheckSetup-claude'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #515 at (l=566.0, t=12278.0, r=770.0, b=12331.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #516 at (l=42.0, t=12441.0, r=1038.0, b=13555.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #518 at (l=84.0, t=12483.0, r=222.0, b=12546.0)px
+          |        |  | Text = '[Gemini]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #519 at (l=84.0, t=12567.0, r=996.0, b=12651.0)px
+          |        |  | Text = '[Use a Google AI Studio / Gemini API key for Agent Android remote model calls.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #520 at (l=84.0, t=12672.0, r=305.0, b=12725.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #521 at (l=84.0, t=12746.0, r=417.0, b=12788.0)px
+          |        |  | Text = '[Agent provider: gemini]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #522 at (l=84.0, t=12809.0, r=996.0, b=13072.0)px, Tag: 'AuthProviderCredential-gemini'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@1aee06b'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #526 at (l=84.0, t=12830.0, r=996.0, b=12977.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #531 at (l=126.0, t=12872.0, r=423.0, b=12935.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #528 at (l=126.0, t=12872.0, r=954.0, b=12935.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #533 at (l=126.0, t=12988.0, r=954.0, b=13072.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as GOOGLE_API_KEY=...; also accepts GEMINI_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #536 at (l=84.0, t=13104.0, r=290.0, b=13209.0)px, Tag: 'AuthProviderSaveCredential-gemini'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #538 at (l=147.0, t=13130.0, r=227.0, b=13183.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #539 at (l=322.0, t=13104.0, r=809.0, b=13209.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #541 at (l=385.0, t=13130.0, r=746.0, b=13183.0)px
+          |        |  |    Text = '[Set up Gemini API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #542 at (l=84.0, t=13251.0, r=609.0, b=13356.0)px, Tag: 'AuthProviderOpenSetup-gemini'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #544 at (l=147.0, t=13277.0, r=546.0, b=13330.0)px
+          |        |  |    Text = '[Open Gemini setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #545 at (l=84.0, t=13398.0, r=471.0, b=13503.0)px, Tag: 'AuthProviderCopySetup-gemini'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #547 at (l=147.0, t=13424.0, r=408.0, b=13477.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #548 at (l=503.0, t=13398.0, r=833.0, b=13503.0)px, Tag: 'AuthProviderCheckSetup-gemini'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #550 at (l=566.0, t=13424.0, r=770.0, b=13477.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #551 at (l=42.0, t=13587.0, r=1038.0, b=14701.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #553 at (l=84.0, t=13629.0, r=315.0, b=13692.0)px
+          |        |  | Text = '[Qwen Cloud]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #554 at (l=84.0, t=13713.0, r=996.0, b=13797.0)px
+          |        |  | Text = '[Use a Qwen Cloud / DashScope API key for Agent Android remote model calls.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #555 at (l=84.0, t=13818.0, r=305.0, b=13871.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #556 at (l=84.0, t=13892.0, r=426.0, b=13934.0)px
+          |        |  | Text = '[Agent provider: alibaba]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #557 at (l=84.0, t=13955.0, r=996.0, b=14218.0)px, Tag: 'AuthProviderCredential-qwen'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@d9857c8'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #561 at (l=84.0, t=13976.0, r=996.0, b=14123.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #566 at (l=126.0, t=14018.0, r=423.0, b=14081.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #563 at (l=126.0, t=14018.0, r=954.0, b=14081.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #568 at (l=126.0, t=14134.0, r=954.0, b=14218.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as DASHSCOPE_API_KEY=...; also accepts QWEN_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #571 at (l=84.0, t=14250.0, r=290.0, b=14355.0)px, Tag: 'AuthProviderSaveCredential-qwen'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #573 at (l=147.0, t=14276.0, r=227.0, b=14329.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #574 at (l=322.0, t=14250.0, r=890.0, b=14355.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #576 at (l=385.0, t=14276.0, r=827.0, b=14329.0)px
+          |        |  |    Text = '[Set up Qwen Cloud API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #577 at (l=84.0, t=14397.0, r=690.0, b=14502.0)px, Tag: 'AuthProviderOpenSetup-qwen'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #579 at (l=147.0, t=14423.0, r=627.0, b=14476.0)px
+          |        |  |    Text = '[Open Qwen Cloud setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #580 at (l=84.0, t=14544.0, r=471.0, b=14649.0)px, Tag: 'AuthProviderCopySetup-qwen'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #582 at (l=147.0, t=14570.0, r=408.0, b=14623.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #583 at (l=503.0, t=14544.0, r=833.0, b=14649.0)px, Tag: 'AuthProviderCheckSetup-qwen'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #585 at (l=566.0, t=14570.0, r=770.0, b=14623.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #586 at (l=42.0, t=14733.0, r=1038.0, b=15931.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #588 at (l=84.0, t=14775.0, r=436.0, b=14838.0)px
+          |        |  | Text = '[Qwen Coding Plan]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #589 at (l=84.0, t=14859.0, r=996.0, b=14943.0)px
+          |        |  | Text = '[Use a Qwen Coding Plan API key with the dedicated DashScope coding endpoint.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #590 at (l=84.0, t=14964.0, r=305.0, b=15017.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #591 at (l=84.0, t=15038.0, r=608.0, b=15080.0)px
+          |        |  | Text = '[Agent provider: alibaba-coding-plan]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #592 at (l=84.0, t=15101.0, r=996.0, b=15448.0)px, Tag: 'AuthProviderCredential-qwen-coding-plan'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@14c8061'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #596 at (l=84.0, t=15122.0, r=996.0, b=15269.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #601 at (l=126.0, t=15164.0, r=423.0, b=15227.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #598 at (l=126.0, t=15164.0, r=954.0, b=15227.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #603 at (l=126.0, t=15280.0, r=954.0, b=15448.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as BAILIAN_CODING_PLAN_API_KEY=...; also accepts ALIBABA_CODING_PLAN_API_KEY, DASHSCOPE_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #606 at (l=84.0, t=15480.0, r=290.0, b=15585.0)px, Tag: 'AuthProviderSaveCredential-qwen-coding-plan'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #608 at (l=147.0, t=15506.0, r=227.0, b=15559.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #609 at (l=322.0, t=15480.0, r=992.0, b=15585.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #611 at (l=385.0, t=15506.0, r=929.0, b=15559.0)px
+          |        |  |    Text = '[Set up Qwen Coding Plan API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #612 at (l=84.0, t=15627.0, r=791.0, b=15732.0)px, Tag: 'AuthProviderOpenSetup-qwen-coding-plan'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #614 at (l=147.0, t=15653.0, r=728.0, b=15706.0)px
+          |        |  |    Text = '[Open Qwen Coding Plan setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #615 at (l=84.0, t=15774.0, r=471.0, b=15879.0)px, Tag: 'AuthProviderCopySetup-qwen-coding-plan'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #617 at (l=147.0, t=15800.0, r=408.0, b=15853.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #618 at (l=503.0, t=15774.0, r=833.0, b=15879.0)px, Tag: 'AuthProviderCheckSetup-qwen-coding-plan'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #620 at (l=566.0, t=15800.0, r=770.0, b=15853.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #621 at (l=42.0, t=15963.0, r=1038.0, b=17308.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #623 at (l=84.0, t=16005.0, r=491.0, b=16068.0)px
+          |        |  | Text = '[Qwen OAuth (legacy)]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #624 at (l=84.0, t=16089.0, r=996.0, b=16215.0)px
+          |        |  | Text = '[Reuse an existing Qwen OAuth / Qwen Chat token in Agent Android; new Qwen OAuth sign-ins were discontinued on 2026-04-15, so use Qwen Cloud for new setup.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #625 at (l=84.0, t=16236.0, r=305.0, b=16289.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #626 at (l=84.0, t=16310.0, r=490.0, b=16352.0)px
+          |        |  | Text = '[Agent provider: qwen-oauth]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #627 at (l=84.0, t=16373.0, r=996.0, b=16678.0)px, Tag: 'AuthProviderCredential-qwen-oauth'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@8b66786'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #631 at (l=84.0, t=16394.0, r=996.0, b=16541.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #636 at (l=126.0, t=16436.0, r=423.0, b=16499.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #633 at (l=126.0, t=16436.0, r=954.0, b=16499.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #638 at (l=126.0, t=16552.0, r=954.0, b=16678.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as QWEN_ACCESS_TOKEN=...; also accepts QWEN_API_KEY, DASHSCOPE_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #641 at (l=84.0, t=16710.0, r=290.0, b=16815.0)px, Tag: 'AuthProviderSaveCredential-qwen-oauth'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #643 at (l=147.0, t=16736.0, r=227.0, b=16789.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #644 at (l=84.0, t=16857.0, r=800.0, b=16962.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #646 at (l=147.0, t=16883.0, r=737.0, b=16936.0)px
+          |        |  |    Text = '[Set up Qwen OAuth (legacy) API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #647 at (l=84.0, t=17004.0, r=838.0, b=17109.0)px, Tag: 'AuthProviderOpenSetup-qwen-oauth'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #649 at (l=147.0, t=17030.0, r=775.0, b=17083.0)px
+          |        |  |    Text = '[Open Qwen OAuth (legacy) setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #650 at (l=84.0, t=17151.0, r=471.0, b=17256.0)px, Tag: 'AuthProviderCopySetup-qwen-oauth'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #652 at (l=147.0, t=17177.0, r=408.0, b=17230.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #653 at (l=503.0, t=17151.0, r=833.0, b=17256.0)px, Tag: 'AuthProviderCheckSetup-qwen-oauth'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #655 at (l=566.0, t=17177.0, r=770.0, b=17230.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #656 at (l=42.0, t=17340.0, r=1038.0, b=18496.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #658 at (l=84.0, t=17382.0, r=310.0, b=17445.0)px
+          |        |  | Text = '[Z.AI / Zhipu]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #659 at (l=84.0, t=17466.0, r=996.0, b=17550.0)px
+          |        |  | Text = '[Use a Z.AI / Zhipu GLM API key. Opens console in the in-app browser.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #660 at (l=84.0, t=17571.0, r=305.0, b=17624.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #661 at (l=84.0, t=17645.0, r=361.0, b=17687.0)px
+          |        |  | Text = '[Agent provider: zai]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #662 at (l=84.0, t=17708.0, r=996.0, b=18013.0)px, Tag: 'AuthProviderCredential-zai'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@d91847'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #666 at (l=84.0, t=17729.0, r=996.0, b=17876.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #671 at (l=126.0, t=17771.0, r=423.0, b=17834.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #668 at (l=126.0, t=17771.0, r=954.0, b=17834.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #673 at (l=126.0, t=17887.0, r=954.0, b=18013.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as GLM_API_KEY=...; also accepts ZAI_API_KEY, Z_AI_API_KEY, BIGMODEL_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #676 at (l=84.0, t=18045.0, r=290.0, b=18150.0)px, Tag: 'AuthProviderSaveCredential-zai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #678 at (l=147.0, t=18071.0, r=227.0, b=18124.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #679 at (l=322.0, t=18045.0, r=887.0, b=18150.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #681 at (l=385.0, t=18071.0, r=824.0, b=18124.0)px
+          |        |  |    Text = '[Set up Z.AI / Zhipu API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #682 at (l=84.0, t=18192.0, r=686.0, b=18297.0)px, Tag: 'AuthProviderOpenSetup-zai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #684 at (l=147.0, t=18218.0, r=623.0, b=18271.0)px
+          |        |  |    Text = '[Open Z.AI / Zhipu setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #685 at (l=84.0, t=18339.0, r=471.0, b=18444.0)px, Tag: 'AuthProviderCopySetup-zai'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #687 at (l=147.0, t=18365.0, r=408.0, b=18418.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #688 at (l=503.0, t=18339.0, r=833.0, b=18444.0)px, Tag: 'AuthProviderCheckSetup-zai'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #690 at (l=566.0, t=18365.0, r=770.0, b=18418.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #691 at (l=42.0, t=18528.0, r=1038.0, b=19726.0)px
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |-Node #693 at (l=84.0, t=18570.0, r=407.0, b=18633.0)px
+          |        |  | Text = '[Z.AI Coding Plan]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #694 at (l=84.0, t=18654.0, r=996.0, b=18738.0)px
+          |        |  | Text = '[Use a Z.AI Coding Plan key with the dedicated GLM coding endpoint.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #695 at (l=84.0, t=18759.0, r=305.0, b=18812.0)px
+          |        |  | Text = '[Not signed in]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #696 at (l=84.0, t=18833.0, r=543.0, b=18875.0)px
+          |        |  | Text = '[Agent provider: zai-coding-plan]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #697 at (l=84.0, t=18896.0, r=996.0, b=19243.0)px, Tag: 'AuthProviderCredential-zai-coding-plan'
+          |        |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |        |  | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |        |  | EditableText = ''
+          |        |  | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@fbf2874'
+          |        |  | Focused = 'false'
+          |        |  | ImeAction = 'Default'
+          |        |  | InputText = ''
+          |        |  | IsEditable = 'true'
+          |        |  | TextSelectionRange = 'TextRange(0, 0)'
+          |        |  | [Password]
+          |        |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #701 at (l=84.0, t=18917.0, r=996.0, b=19064.0)px
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |        |  |  |-Node #706 at (l=126.0, t=18959.0, r=423.0, b=19022.0)px
+          |        |  |  | Text = '[API key / token]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #703 at (l=126.0, t=18959.0, r=954.0, b=19022.0)px
+          |        |  |  | Shape = 'RectangleShape'
+          |        |  |  |-Node #708 at (l=126.0, t=19075.0, r=954.0, b=19243.0)px
+          |        |  |    Text = '[Paste a raw key or a CLI env line such as GLM_CODING_PLAN_API_KEY=...; also accepts ZAI_CODING_PLAN_API_KEY, GLM_API_KEY, ZAI_API_KEY, Z_AI_API_KEY.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #711 at (l=84.0, t=19275.0, r=290.0, b=19380.0)px, Tag: 'AuthProviderSaveCredential-zai-coding-plan'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #713 at (l=147.0, t=19301.0, r=227.0, b=19354.0)px
+          |        |  |    Text = '[Save]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #714 at (l=322.0, t=19275.0, r=967.0, b=19380.0)px
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #716 at (l=385.0, t=19301.0, r=904.0, b=19354.0)px
+          |        |  |    Text = '[Set up Z.AI Coding Plan API key]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #717 at (l=84.0, t=19422.0, r=766.0, b=19527.0)px, Tag: 'AuthProviderOpenSetup-zai-coding-plan'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #719 at (l=147.0, t=19448.0, r=703.0, b=19501.0)px
+          |        |  |    Text = '[Open Z.AI Coding Plan setup page]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #720 at (l=84.0, t=19569.0, r=471.0, b=19674.0)px, Tag: 'AuthProviderCopySetup-zai-coding-plan'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #722 at (l=147.0, t=19595.0, r=408.0, b=19648.0)px
+          |        |  |    Text = '[Copy setup URL]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #723 at (l=503.0, t=19569.0, r=833.0, b=19674.0)px, Tag: 'AuthProviderCheckSetup-zai-coding-plan'
+          |        |    Focused = 'false'
+          |        |    Role = 'Button'
+          |        |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |    Actions = [OnClick, RequestFocus]
+          |        |    MergeDescendants = 'true'
+          |        |     |-Node #725 at (l=566.0, t=19595.0, r=770.0, b=19648.0)px
+          |        |       Text = '[Check setup]'
+          |        |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #726 at (l=42.0, t=19758.0, r=1038.0, b=21061.0)px
+          |          IsContainer = 'true'
+          |          Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |           |-Node #728 at (l=84.0, t=19800.0, r=465.0, b=19863.0)px
+          |           | Text = '[BigModel CN (智谱)]'
+          |           | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #729 at (l=84.0, t=19884.0, r=996.0, b=19968.0)px
+          |           | Text = '[Use open.bigmodel.cn API key for China-region Zhipu GLM. Setup opens in the in-app browser.]'
+          |           | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #730 at (l=84.0, t=19989.0, r=305.0, b=20042.0)px
+          |           | Text = '[Not signed in]'
+          |           | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #731 at (l=84.0, t=20063.0, r=454.0, b=20105.0)px
+          |           | Text = '[Agent provider: bigmodel]'
+          |           | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #732 at (l=84.0, t=20126.0, r=996.0, b=20431.0)px, Tag: 'AuthProviderCredential-bigmodel'
+          |           | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+          |           | ContentType = 'androidx.compose.ui.autofill.AndroidContentType@6e83062'
+          |           | EditableText = ''
+          |           | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@6fc19d'
+          |           | Focused = 'false'
+          |           | ImeAction = 'Default'
+          |           | InputText = ''
+          |           | IsEditable = 'true'
+          |           | TextSelectionRange = 'TextRange(0, 0)'
+          |           | [Password]
+          |           | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnClick, OnFillData, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+          |           | MergeDescendants = 'true'
+          |           |  |-Node #736 at (l=84.0, t=20147.0, r=996.0, b=20294.0)px
+          |           |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 6.0.dp), topEnd = CornerSize(size = 6.0.dp), bottomEnd = CornerSize(size = 6.0.dp), bottomStart = CornerSize(size = 6.0.dp))'
+          |           |  |-Node #741 at (l=126.0, t=20189.0, r=423.0, b=20252.0)px
+          |           |  | Text = '[API key / token]'
+          |           |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |  |-Node #738 at (l=126.0, t=20189.0, r=954.0, b=20252.0)px
+          |           |  | Shape = 'RectangleShape'
+          |           |  |-Node #743 at (l=126.0, t=20305.0, r=954.0, b=20431.0)px
+          |           |    Text = '[Paste a raw key or a CLI env line such as GLM_API_KEY=...; also accepts ZAI_API_KEY, Z_AI_API_KEY, BIGMODEL_API_KEY.]'
+          |           |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #746 at (l=84.0, t=20463.0, r=290.0, b=20568.0)px, Tag: 'AuthProviderSaveCredential-bigmodel'
+          |           | Focused = 'false'
+          |           | Role = 'Button'
+          |           | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |           | Actions = [OnClick, RequestFocus]
+          |           | MergeDescendants = 'true'
+          |           |  |-Node #748 at (l=147.0, t=20489.0, r=227.0, b=20542.0)px
+          |           |    Text = '[Save]'
+          |           |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #749 at (l=84.0, t=20610.0, r=777.0, b=20715.0)px
+          |           | Focused = 'false'
+          |           | Role = 'Button'
+          |           | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |           | Actions = [OnClick, RequestFocus]
+          |           | MergeDescendants = 'true'
+          |           |  |-Node #751 at (l=147.0, t=20636.0, r=714.0, b=20689.0)px
+          |           |    Text = '[Set up BigModel CN (智谱) API key]'
+          |           |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #752 at (l=84.0, t=20757.0, r=814.0, b=20862.0)px, Tag: 'AuthProviderOpenSetup-bigmodel'
+          |           | Focused = 'false'
+          |           | Role = 'Button'
+          |           | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |           | Actions = [OnClick, RequestFocus]
+          |           | MergeDescendants = 'true'
+          |           |  |-Node #754 at (l=147.0, t=20783.0, r=751.0, b=20836.0)px
+          |           |    Text = '[Open BigModel CN (智谱) setup page]'
+          |           |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #755 at (l=84.0, t=20904.0, r=471.0, b=21009.0)px, Tag: 'AuthProviderCopySetup-bigmodel'
+          |           | Focused = 'false'
+          |           | Role = 'Button'
+          |           | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |           | Actions = [OnClick, RequestFocus]
+          |           | MergeDescendants = 'true'
+          |           |  |-Node #757 at (l=147.0, t=20930.0, r=408.0, b=20983.0)px
+          |           |    Text = '[Copy setup URL]'
+          |           |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #758 at (l=503.0, t=20904.0, r=833.0, b=21009.0)px, Tag: 'AuthProviderCheckSetup-bigmodel'
+          |             Focused = 'false'
+          |             Role = 'Button'
+          |             Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |             Actions = [OnClick, RequestFocus]
+          |             MergeDescendants = 'true'
+          |              |-Node #760 at (l=566.0, t=20930.0, r=770.0, b=20983.0)px
+          |                Text = '[Check setup]'
+          |                Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |-Node #150 at (l=0.0, t=0.0, r=1080.0, b=253.0)px
+            IsContainer = 'true'
+            Shape = 'RoundedCornerShape(topStart = CornerSize(size = 28.0.dp), topEnd = CornerSize(size = 28.0.dp), bottomEnd = CornerSize(size = 28.0.dp), bottomStart = CornerSize(size = 28.0.dp))'
+             |-Node #154 at (l=32.0, t=95.0, r=158.0, b=221.0)px, Tag: 'HermesShellDrawerButton'
+             | ContentDescription = '[Open navigation menu]'
+             | Focused = 'false'
+             | Role = 'Button'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+             | Actions = [OnClick, RequestFocus]
+             | MergeDescendants = 'true'
+             |  |-Node #156 at (l=72.0, t=140.0, r=119.0, b=145.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #157 at (l=72.0, t=156.0, r=119.0, b=161.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #158 at (l=72.0, t=172.0, r=119.0, b=177.0)px
+             |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |-Node #159 at (l=179.0, t=119.0, r=258.0, b=198.0)px
+             | ContentDescription = '[Agent logo]'
+             | Role = 'Image'
+             | Shape = 'RectangleShape'
+             |-Node #161 at (l=279.0, t=106.0, r=462.0, b=169.0)px
+             | Text = '[Accounts]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #162 at (l=279.0, t=169.0, r=779.0, b=211.0)px
+             | Text = '[Corr3xt sign-in and provider access]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #164 at (l=800.0, t=126.0, r=930.0, b=190.0)px
+             | IsContainer = 'true'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+             |  |-Node #165 at (l=816.0, t=137.0, r=914.0, b=179.0)px
+             |    Text = '[ALPHA]'
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #166 at (l=941.0, t=126.0, r=1048.0, b=190.0)px
+               IsContainer = 'true'
+               Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+                |-Node #167 at (l=957.0, t=137.0, r=1032.0, b=179.0)px
+                  Text = '[FORK]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

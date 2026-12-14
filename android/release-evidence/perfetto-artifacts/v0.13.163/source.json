@@ -1,0 +1,62 @@
+{
+  "artifact_name": "hermes-android-perfetto-v0.13.163-cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755",
+  "evidence_run_id": "v0.13.163-cb2f2d422fb09ef7-20261214-r2",
+  "repository": "adybag14-cyber/hermes-agent",
+  "schema": "hermes-android-perfetto-release-source-v1",
+  "source_digest": "cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755",
+  "tag": "v0.13.163",
+  "trace_bytes": 51260000,
+  "trace_file_count": 10,
+  "traces": [
+    {
+      "bytes": 5811162,
+      "path": "phone-compact.traces/iteration-001.perfetto-trace",
+      "sha256": "258aaafaa037677823916ab4cbffe5894330325aaa5587fad49ac58ebdf8a4ad"
+    },
+    {
+      "bytes": 4526704,
+      "path": "phone-compact.traces/iteration-002.perfetto-trace",
+      "sha256": "3f0a0160e514aeacac57c67c935f3569936fccb1ba3bfe569253e29368a33e58"
+    },
+    {
+      "bytes": 5900958,
+      "path": "phone-compact.traces/iteration-003.perfetto-trace",
+      "sha256": "d6e942f065f87b6196a44de90c26d6dfb4280a5a3f38120865011415bd50aff2"
+    },
+    {
+      "bytes": 4508991,
+      "path": "phone-compact.traces/iteration-004.perfetto-trace",
+      "sha256": "99236523882dfc0173662c5cb772f8018bc84fe8b480323151b999d4e124e6dc"
+    },
+    {
+      "bytes": 4219692,
+      "path": "phone-compact.traces/iteration-005.perfetto-trace",
+      "sha256": "e8f50a0c179d438732f112f1b3e8960266d516d7f4d74fdd187b97198b4fc23e"
+    },
+    {
+      "bytes": 5123687,
+      "path": "tablet.traces/iteration-001.perfetto-trace",
+      "sha256": "e6453e21d8fdc7d05bb6a6f9d5ccd3a5edf7542084256511177e72ac4d36f821"
+    },
+    {
+      "bytes": 6603550,
+      "path": "tablet.traces/iteration-002.perfetto-trace",
+      "sha256": "692f6b738cf1dbcd35bf1581eee31f49f01a0f3493cefb9a6c5c70500b851bf2"
+    },
+    {
+      "bytes": 4960913,
+      "path": "tablet.traces/iteration-003.perfetto-trace",
+      "sha256": "3a7400eeebf854724b0a55bd4618dd570c7c7a3b74f42a83d831c0246034a559"
+    },
+    {
+      "bytes": 4892500,
+      "path": "tablet.traces/iteration-004.perfetto-trace",
+      "sha256": "d7112812bad53f38d022bf602d7a4bb0510f246847e62244cfadc14f2666e28f"
+    },
+    {
+      "bytes": 4711843,
+      "path": "tablet.traces/iteration-005.perfetto-trace",
+      "sha256": "0591a553cc3c4ff7589d2d126a2f3808f17fff546f22a77a630de0a1eef41962"
+    }
+  ]
+}

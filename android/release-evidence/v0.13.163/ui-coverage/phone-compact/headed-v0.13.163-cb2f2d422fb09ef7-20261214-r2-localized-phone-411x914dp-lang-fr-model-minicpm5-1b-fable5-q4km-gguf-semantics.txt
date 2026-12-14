@@ -1,0 +1,457 @@
+evidence_type=headed-ui-coverage-bound
+evidence_identity=localized-model:fr:minicpm5-1b-fable5-q4km-gguf
+artifact=headed-v0.13.163-cb2f2d422fb09ef7-20261214-r2-localized-phone-411x914dp-lang-fr-model-minicpm5-1b-fable5-q4km-gguf
+coverage_kind=six-language-recommended-model
+page_id=Settings.Models.minicpm5-1b-fable5-q4km-gguf
+profile=phone-411x914dp
+language=fr
+theme_id=hermes
+theme_primary=#24D6A3
+theme_secondary=#F1B84B
+theme_background=#03090C
+theme_surface=#0A1418
+theme_surface_variant=#111E22
+card_shape=rounded
+ui_font_scale=1.0
+screen_width_dp=411
+screen_height_dp=914
+system_font_scale=1.0
+package_id=com.mobilefork.hermesagent
+version_name=0.13.163
+version_code=146390
+build_variant=debug
+source_digest=cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755
+candidate_apk_sha256=509f6bd6c1b60a5fdfbf586efdd26d576e2e1e593cd81dc361c12e558f8681d8
+instrumentation_apk_sha256=7d8c82ff918ec4bc2cf7ef7c8a61ca65046102c9d84f76365abeec04fdab1edc
+evidence_run_id=v0.13.163-cb2f2d422fb09ef7-20261214-r2
+device_serial=emulator-5582
+avd_name=Agent_Release_158_Phone_20260926_Readme
+device_boot_id=a2f19649-1c14-4961-a6f1-9b8fadc2e094
+build_fingerprint=google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys
+screenshot_sha256=b86032d9bcca73c1095c457d8101e1f418b1afe3a24da92c5cf68feeee9c6636
+sentinel=MiniCPM5 1B Claude Opus Fable5 Q4_K_M (GGUF)
+sentinel=Modèle de raisonnement MiniCPM5 compact pour le moteur llama.cpp intégré, choisi en Q4_K_M pour une utilisation réaliste de la mémoire du téléphone.
+sentinel=GGUF · Cible de compatibilité MiniCPM5 avec llama.cpp
+
+Printing with useUnmergedTree = 'true'
+Node #1 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+   Shape = 'RectangleShape'
+    |-Node #3 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+      TestTagsAsResourceId = 'true'
+       |-Node #5 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+         IsContainer = 'true'
+         Shape = 'RectangleShape'
+          |-Node #18 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          | IsContainer = 'true'
+          | Shape = 'RectangleShape'
+          |  |-Node #168 at (l=0.0, t=253.0, r=1080.0, b=2337.0)px
+          |    IsContainer = 'true'
+          |    Shape = 'RectangleShape'
+          |     |-Node #171 at (l=42.0, t=285.0, r=1038.0, b=659.0)px, Tag: 'HermesSettingsPageNavigation'
+          |     | IsContainer = 'true'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |     |  |-Node #173 at (l=68.0, t=306.0, r=406.0, b=359.0)px
+          |     |  | Text = '[Réglages  ›  Modèles]'
+          |     |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #176 at (l=68.0, t=375.0, r=226.0, b=501.0)px, Tag: 'HermesSettingsPage_Overview'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #178 at (l=94.0, t=417.0, r=200.0, b=459.0)px
+          |     |  |    Text = '[Général]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #179 at (l=242.0, t=375.0, r=410.0, b=501.0)px, Tag: 'HermesSettingsPage_Models'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'true'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #181 at (l=268.0, t=417.0, r=384.0, b=459.0)px
+          |     |  |    Text = '[Modèles]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #182 at (l=426.0, t=375.0, r=578.0, b=501.0)px, Tag: 'HermesSettingsPage_Theme'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #184 at (l=455.0, t=417.0, r=549.0, b=459.0)px
+          |     |  |    Text = '[Thème]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #185 at (l=594.0, t=375.0, r=746.0, b=501.0)px, Tag: 'HermesSettingsPage_Tools'
+          |     |  | Focused = 'false'
+          |     |  | Role = 'Tab'
+          |     |  | Selected = 'false'
+          |     |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |  | Actions = [OnClick, RequestFocus]
+          |     |  | MergeDescendants = 'true'
+          |     |  |  |-Node #187 at (l=630.0, t=417.0, r=710.0, b=459.0)px
+          |     |  |    Text = '[Outils]'
+          |     |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |  |-Node #188 at (l=68.0, t=512.0, r=477.0, b=638.0)px, Tag: 'HermesSettingsPage_Privacy'
+          |     |    Focused = 'false'
+          |     |    Role = 'Tab'
+          |     |    Selected = 'false'
+          |     |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     |    Actions = [OnClick, RequestFocus]
+          |     |    MergeDescendants = 'true'
+          |     |     |-Node #190 at (l=94.0, t=554.0, r=451.0, b=596.0)px
+          |     |       Text = '[Confidentialité et sécurité]'
+          |     |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     |-Node #191 at (l=42.0, t=691.0, r=1038.0, b=2305.0)px, Tag: 'HermesSettingsContentList'
+          |       CollectionInfo = 'CollectionInfo(rowCount=8, columnCount=1)'
+          |       IsTraversalGroup = 'true'
+          |       Shape = 'androidx.compose.foundation.VerticalScrollableClipShape@3ccfd'
+          |       VerticalScrollAxisRange = 'ScrollAxisRange(value=3225.0, maxValue=3325.0, reverseScrolling=false)'
+          |       Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |        |-Node #1405 at (l=42.0, t=-2534.0, r=1038.0, b=5499.0)px, Tag: 'ModelPickerCard'
+          |        | IsContainer = 'true'
+          |        | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 28.0.dp), topEnd = CornerSize(size = 28.0.dp), bottomEnd = CornerSize(size = 28.0.dp), bottomStart = CornerSize(size = 28.0.dp))'
+          |        |  |-Node #1407 at (l=84.0, t=-2492.0, r=435.0, b=-2429.0)px
+          |        |  | Text = '[Choisir un modèle]'
+          |        |  | [Heading]
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1408 at (l=84.0, t=-2397.0, r=996.0, b=-2238.0)px
+          |        |  | Text = '[Importez un fichier de cet appareil ou choisissez un modèle téléchargé. Aucun compte ni internet requis pour les fichiers locaux.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1409 at (l=84.0, t=-2206.0, r=996.0, b=-2080.0)px, Tag: 'HermesImportModelButton'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1411 at (l=300.0, t=-2169.0, r=781.0, b=-2116.0)px
+          |        |  |    Text = '[Importer un fichier de modèle]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1412 at (l=84.0, t=-2048.0, r=996.0, b=-1964.0)px
+          |        |  | Text = '[GGUF, LiteRT-LM (.litertlm) ou Android .task. L’application détecte le moteur automatiquement.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1413 at (l=84.0, t=-1932.0, r=996.0, b=-1848.0)px
+          |        |  | Text = '[Le mode avion hors ligne est actif ; Agent utilisera donc seulement les modèles locaux importés ou déjà téléchargés.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1415 at (l=84.0, t=-1781.0, r=485.0, b=-1728.0)px
+          |        |  | Text = '[Modèles sur cet appareil]'
+          |        |  | [Heading]
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1416 at (l=84.0, t=-1696.0, r=996.0, b=-1612.0)px
+          |        |  | Text = '[Aucun modèle. Importez un fichier ci-dessus ou ouvrez Télécharger des modèles ci-dessous.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1418 at (l=84.0, t=-1580.0, r=996.0, b=-1379.0)px, Tag: 'ModelDownloadCatalog'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  | StateDescription = 'Développé'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1422 at (l=147.0, t=-1548.0, r=557.0, b=-1495.0)px
+          |        |  |  | Text = '[Télécharger des modèles]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1423 at (l=147.0, t=-1495.0, r=880.0, b=-1411.0)px
+          |        |  |  | Text = '[Parcourez le catalogue. Seuls les téléchargements nécessitent internet.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1424 at (l=912.0, t=-1506.0, r=933.0, b=-1453.0)px
+          |        |  |    ClearAndSetSemantics = 'true'
+          |        |  |-Node #1426 at (l=84.0, t=-1358.0, r=996.0, b=-1199.0)px, Tag: 'ModelDownloadOptions'
+          |        |  | Focused = 'false'
+          |        |  | Role = 'Button'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  | StateDescription = 'Réduit'
+          |        |  | Actions = [OnClick, RequestFocus]
+          |        |  | MergeDescendants = 'true'
+          |        |  |  |-Node #1430 at (l=147.0, t=-1326.0, r=587.0, b=-1273.0)px
+          |        |  |  | Text = '[Options de téléchargement]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1431 at (l=147.0, t=-1273.0, r=873.0, b=-1231.0)px
+          |        |  |  | Text = '[Préférence Wi-Fi et jeton Hugging Face facultatif.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1432 at (l=912.0, t=-1305.0, r=933.0, b=-1252.0)px
+          |        |  |    ClearAndSetSemantics = 'true'
+          |        |  |-Node #1434 at (l=84.0, t=-1154.0, r=538.0, b=-1101.0)px
+          |        |  | Text = '[Modèles locaux en un geste]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1435 at (l=84.0, t=-1080.0, r=996.0, b=-954.0)px
+          |        |  | Text = '[Choisissez un modèle mobile validé. Agent le télécharge, le marque comme préféré et démarre le runtime local dès que le fichier est prêt.]'
+          |        |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1436 at (l=84.0, t=-933.0, r=996.0, b=-113.0)px
+          |        |  | IsContainer = 'true'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |  |-Node #1438 at (l=121.0, t=-896.0, r=634.0, b=-843.0)px
+          |        |  |  | Text = '[Catalogue de modèles détectés]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1439 at (l=121.0, t=-822.0, r=959.0, b=-696.0)px
+          |        |  |  | Text = '[Choisissez un modèle dans le catalogue Cloudflare signé. Agent vérifie la signature puis télécharge le fichier choisi depuis Hugging Face.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1441 at (l=121.0, t=-664.0, r=959.0, b=-559.0)px
+          |        |  |  | Role = 'Button'
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |  | [Disabled]
+          |        |  |  | Actions = [OnClick]
+          |        |  |  | MergeDescendants = 'true'
+          |        |  |  |  |-Node #1443 at (l=327.0, t=-638.0, r=754.0, b=-585.0)px
+          |        |  |  |    Text = '[Choisir un modèle détecté]'
+          |        |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1446 at (l=121.0, t=-517.0, r=620.0, b=-412.0)px
+          |        |  |  | Role = 'Button'
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |  | [Disabled]
+          |        |  |  | Actions = [OnClick]
+          |        |  |  | MergeDescendants = 'true'
+          |        |  |  |  |-Node #1448 at (l=184.0, t=-491.0, r=557.0, b=-438.0)px
+          |        |  |  |    Text = '[Actualiser le catalogue]'
+          |        |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1449 at (l=121.0, t=-370.0, r=640.0, b=-265.0)px
+          |        |  |  | Role = 'Button'
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |  | [Disabled]
+          |        |  |  | Actions = [OnClick]
+          |        |  |  | MergeDescendants = 'true'
+          |        |  |  |  |-Node #1451 at (l=184.0, t=-344.0, r=577.0, b=-291.0)px
+          |        |  |  |    Text = '[Télécharger et démarrer]'
+          |        |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1452 at (l=121.0, t=-234.0, r=959.0, b=-150.0)px
+          |        |  |    Text = '[Touchez Actualiser le catalogue pour charger les modèles signés au besoin.]'
+          |        |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1453 at (l=84.0, t=-92.0, r=996.0, b=665.0)px, Tag: 'RecommendedLocalModelCard-qwen35-08b-q4km-gguf'
+          |        |  | IsContainer = 'true'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |  |-Node #1455 at (l=121.0, t=-55.0, r=620.0, b=-2.0)px
+          |        |  |  | Text = '[Qwen3.5 0.8B Q4_K_M (GGUF)]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1456 at (l=121.0, t=19.0, r=959.0, b=145.0)px
+          |        |  |  | Text = '[Petit modèle GGUF Unsloth pour des réponses visibles rapides, la création/suppression de fichiers et la validation des appels d’outils natifs sur téléphone.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1457 at (l=121.0, t=166.0, r=959.0, b=376.0)px
+          |        |  |  | Text = '[unsloth/Qwen3.5-0.8B-GGUF · Qwen3.5-0.8B-Q4_K_M.gguf
+Revision 6ab461498e2023f6e3c1baea90a8f0fe38ab64d0
+532517120 bytes · SHA-256 bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1458 at (l=121.0, t=397.0, r=959.0, b=481.0)px
+          |        |  |  | Text = '[GGUF · Appels d’outils sur téléphone avec Unsloth Q4_K_M]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1459 at (l=121.0, t=513.0, r=959.0, b=618.0)px
+          |        |  |    Role = 'Button'
+          |        |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |    [Disabled]
+          |        |  |    Actions = [OnClick]
+          |        |  |    MergeDescendants = 'true'
+          |        |  |     |-Node #1461 at (l=344.0, t=539.0, r=737.0, b=592.0)px
+          |        |  |       Text = '[Télécharger et démarrer]'
+          |        |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1462 at (l=84.0, t=686.0, r=996.0, b=1485.0)px, Tag: 'RecommendedLocalModelCard-nanbeige4.2-3b-q4-k-m'
+          |        |  | IsContainer = 'true'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |  |-Node #1464 at (l=121.0, t=723.0, r=872.0, b=776.0)px
+          |        |  |  | Text = '[Nanbeige4.2 3B Q4_K_M (GGUF · TurboQuant)]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1465 at (l=121.0, t=797.0, r=959.0, b=965.0)px
+          |        |  |  | Text = '[Artefact Nanbeige4.2 3B Q4_K_M exact publié par Tdamre. Il exige et sélectionne la voie llama.cpp TurboQuant optionnelle, car Stable ne peut pas charger l’ancienne architecture nanbeige.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1466 at (l=121.0, t=986.0, r=959.0, b=1238.0)px
+          |        |  |  | Text = '[Tdamre/Nanbeige4.2-3B-GGUF · Nanbeige4.2-3B-Q4_K_M.gguf
+Revision 128d8e87d69f9c1a30c37e40530c69deda96475d
+2574807840 bytes · SHA-256 99c7bfb88907f7eee0a04c4314f1c46bca391819478d8cb90b3e164f09576489]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1467 at (l=121.0, t=1259.0, r=925.0, b=1301.0)px
+          |        |  |  | Text = '[GGUF · Q4_K_M exact de Tdamre · TurboQuant requis]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1468 at (l=121.0, t=1333.0, r=959.0, b=1438.0)px
+          |        |  |    Role = 'Button'
+          |        |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |    [Disabled]
+          |        |  |    Actions = [OnClick]
+          |        |  |    MergeDescendants = 'true'
+          |        |  |     |-Node #1470 at (l=344.0, t=1359.0, r=737.0, b=1412.0)px
+          |        |  |       Text = '[Télécharger et démarrer]'
+          |        |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1471 at (l=84.0, t=1506.0, r=996.0, b=2305.0)px, Tag: 'RecommendedLocalModelCard-minicpm5-1b-fable5-q4km-gguf'
+          |        |  | IsContainer = 'true'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |  |-Node #1473 at (l=121.0, t=1543.0, r=949.0, b=1596.0)px
+          |        |  |  | Text = '[MiniCPM5 1B Claude Opus Fable5 Q4_K_M (GGUF)]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1474 at (l=121.0, t=1617.0, r=959.0, b=1743.0)px
+          |        |  |  | Text = '[Modèle de raisonnement MiniCPM5 compact pour le moteur llama.cpp intégré, choisi en Q4_K_M pour une utilisation réaliste de la mémoire du téléphone.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1475 at (l=121.0, t=1764.0, r=959.0, b=2016.0)px
+          |        |  |  | Text = '[GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF · MiniCPM5-1B-Claude-Opus-Fable5-Thinking-Q4_K_M.gguf
+Revision 5a4ed2c3605634e7b043e8b98fa01e504b0dfbed
+688066496 bytes · SHA-256 b1c3bf2995e96cb792a0031e4e1497a500e9244c68ba17c24a7e6edf1fc59019]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1476 at (l=121.0, t=2037.0, r=959.0, b=2121.0)px
+          |        |  |  | Text = '[GGUF · Cible de compatibilité MiniCPM5 avec llama.cpp]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1477 at (l=121.0, t=2153.0, r=959.0, b=2258.0)px
+          |        |  |    Role = 'Button'
+          |        |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |    [Disabled]
+          |        |  |    Actions = [OnClick]
+          |        |  |    MergeDescendants = 'true'
+          |        |  |     |-Node #1479 at (l=344.0, t=2179.0, r=737.0, b=2232.0)px
+          |        |  |       Text = '[Télécharger et démarrer]'
+          |        |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1480 at (l=84.0, t=2326.0, r=996.0, b=3524.0)px, Tag: 'RecommendedLocalModelCard-minicpm5-1b-web-litert-lm'
+          |        |  | IsContainer = 'true'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |  |-Node #1482 at (l=121.0, t=2363.0, r=660.0, b=2416.0)px
+          |        |  |  | Text = '[MiniCPM5 1B mobile (LiteRT-LM)]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1483 at (l=121.0, t=2437.0, r=959.0, b=2563.0)px
+          |        |  |  | Text = '[Artefact MiniCPM5 LiteRT-LM adapté au mobile, avec un cache web plus court et un modèle de discussion sûr pour Android.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1484 at (l=121.0, t=2584.0, r=959.0, b=2794.0)px
+          |        |  |  | Text = '[Tdamre/MiniCPM5-1B-litert-lm · MiniCPM5-1B-web.litertlm
+Revision 06e61f79c625f864391fbb33049b5b46d1bfd7a6
+1103486896 bytes · SHA-256 a6d6d61fdfa0e04458fea344791d15ca304b54a40573e1b44ebab30c54d7bf1d]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1485 at (l=121.0, t=2815.0, r=959.0, b=2899.0)px
+          |        |  |  | Text = '[LiteRT-LM · Cible de compatibilité MiniCPM5 mobile avec LiteRT-LM]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1486 at (l=121.0, t=2931.0, r=959.0, b=3036.0)px
+          |        |  |  | Role = 'Button'
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |  | [Disabled]
+          |        |  |  | Actions = [OnClick]
+          |        |  |  | MergeDescendants = 'true'
+          |        |  |  |  |-Node #1488 at (l=344.0, t=2957.0, r=737.0, b=3010.0)px
+          |        |  |  |    Text = '[Télécharger et démarrer]'
+          |        |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1489 at (l=121.0, t=3078.0, r=959.0, b=3183.0)px, Tag: 'ModelScopeMirror-minicpm5-1b-web-litert-lm'
+          |        |  |  | Role = 'Button'
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |  | [Disabled]
+          |        |  |  | Actions = [OnClick]
+          |        |  |  | MergeDescendants = 'true'
+          |        |  |  |  |-Node #1491 at (l=310.0, t=3104.0, r=771.0, b=3157.0)px
+          |        |  |  |    Text = '[Télécharger via ModelScope]'
+          |        |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1492 at (l=121.0, t=3214.0, r=959.0, b=3340.0)px, Tag: 'ModelScopeNote-minicpm5-1b-web-litert-lm'
+          |        |  |  | Text = '[Miroir public contenant les mêmes données vérifiées, sans jeton. La disponibilité varie ; un téléchargement interrompu peut recommencer.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1493 at (l=121.0, t=3372.0, r=757.0, b=3477.0)px, Tag: 'ModelScopeLicences-minicpm5-1b-web-litert-lm'
+          |        |  |    Focused = 'false'
+          |        |  |    Role = 'Button'
+          |        |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |    Actions = [OnClick, RequestFocus]
+          |        |  |    MergeDescendants = 'true'
+          |        |  |     |-Node #1495 at (l=153.0, t=3398.0, r=725.0, b=3451.0)px
+          |        |  |       Text = '[Détails et licences sur ModelScope]'
+          |        |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1496 at (l=84.0, t=3545.0, r=996.0, b=4974.0)px, Tag: 'RecommendedLocalModelCard-vibethinker-3b-litert-lm'
+          |        |  | IsContainer = 'true'
+          |        |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |        |  |  |-Node #1498 at (l=121.0, t=3582.0, r=568.0, b=3635.0)px
+          |        |  |  | Text = '[VibeThinker 3B (LiteRT-LM)]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1499 at (l=121.0, t=3656.0, r=959.0, b=3824.0)px
+          |        |  |  | Text = '[Modèle de raisonnement de trois milliards de paramètres converti pour le moteur LiteRT-LM natif, destiné aux téléphones et émulateurs disposant de beaucoup de RAM.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1500 at (l=121.0, t=3845.0, r=959.0, b=4055.0)px
+          |        |  |  | Text = '[Tdamre/VibeThinker-3B-litert-lm · VibeThinker-3B.litertlm
+Revision 9378fddbdce35a6ff818e0f08aa05dce6f1032aa
+3446780848 bytes · SHA-256 4cd4a856ab9fb890223d927efd4ed37268ecd1fa78559a9d27bf21daa6b8c22f]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1501 at (l=121.0, t=4076.0, r=959.0, b=4160.0)px
+          |        |  |  | Text = '[LiteRT-LM · Cible de compatibilité VibeThinker avec LiteRT-LM]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1502 at (l=121.0, t=4192.0, r=959.0, b=4297.0)px
+          |        |  |  | Role = 'Button'
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |  | [Disabled]
+          |        |  |  | Actions = [OnClick]
+          |        |  |  | MergeDescendants = 'true'
+          |        |  |  |  |-Node #1504 at (l=344.0, t=4218.0, r=737.0, b=4271.0)px
+          |        |  |  |    Text = '[Télécharger et démarrer]'
+          |        |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1505 at (l=121.0, t=4339.0, r=959.0, b=4444.0)px, Tag: 'ModelScopeMirror-vibethinker-3b-litert-lm'
+          |        |  |  | Role = 'Button'
+          |        |  |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |  | [Disabled]
+          |        |  |  | Actions = [OnClick]
+          |        |  |  | MergeDescendants = 'true'
+          |        |  |  |  |-Node #1507 at (l=310.0, t=4365.0, r=771.0, b=4418.0)px
+          |        |  |  |    Text = '[Télécharger via ModelScope]'
+          |        |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1508 at (l=121.0, t=4475.0, r=959.0, b=4601.0)px, Tag: 'ModelScopeNote-vibethinker-3b-litert-lm'
+          |        |  |  | Text = '[Miroir public contenant les mêmes données vérifiées, sans jeton. La disponibilité varie ; un téléchargement interrompu peut recommencer.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1509 at (l=121.0, t=4622.0, r=959.0, b=4790.0)px, Tag: 'ModelScopeResearch-vibethinker-3b-litert-lm'
+          |        |  |  | Text = '[Recherche/évaluation uniquement, sauf licence distincte. La mention MIT de VibeThinker ne prouve pas une dérogation aux conditions de recherche de Qwen. Consultez les licences du miroir.]'
+          |        |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |  |-Node #1510 at (l=121.0, t=4822.0, r=757.0, b=4927.0)px, Tag: 'ModelScopeLicences-vibethinker-3b-litert-lm'
+          |        |  |    Focused = 'false'
+          |        |  |    Role = 'Button'
+          |        |  |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |        |  |    Actions = [OnClick, RequestFocus]
+          |        |  |    MergeDescendants = 'true'
+          |        |  |     |-Node #1512 at (l=153.0, t=4848.0, r=725.0, b=4901.0)px
+          |        |  |       Text = '[Détails et licences sur ModelScope]'
+          |        |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |  |-Node #1513 at (l=84.0, t=4995.0, r=996.0, b=5457.0)px
+          |        |    Text = '[Saisissez n’importe quel dépôt Hugging Face, un dépôt hf://, l’URL de la page du dépôt, une URL resolve ou une URL directe de fichier. Agent essaie de privilégier un fichier natif pour le runtime lorsqu’il peut l’inférer ; si le dépôt n’expose pas clairement un artefact GGUF / LiteRT-LM, Agent se rabat sur un autre artefact ressemblant à un modèle et laisse le backend choisi décider s’il peut le charger. Si vous voulez forcer un fichier précis, renseignez le chemin du fichier dans le dépôt. Exemples : GGUF `Qwen/Qwen2.5-1.5B-Instruct-GGUF` ; LiteRT-LM `litert-community/Phi-4-mini-instruct`.]'
+          |        |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |        |-Node #1514 at (l=42.0, t=691.0, r=1038.0, b=1294.0)px, Tag: 'AgentDiagnosticsCard'
+          |          IsContainer = 'true'
+          |          Shape = 'RoundedCornerShape(topStart = CornerSize(size = 20.0.dp), topEnd = CornerSize(size = 20.0.dp), bottomEnd = CornerSize(size = 20.0.dp), bottomStart = CornerSize(size = 20.0.dp))'
+          |           |-Node #1517 at (l=42.0, t=691.0, r=476.0, b=754.0)px
+          |           | Text = '[Diagnostic et journaux]'
+          |           | [Heading]
+          |           | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #1518 at (l=42.0, t=691.0, r=954.0, b=817.0)px
+          |           | Text = '[Enregistrez le diagnostic de l’app, d’Android, de la mémoire et du démarrage du modèle dans le dossier choisi. Aucun modèle actif ni plantage requis.]'
+          |           | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #1519 at (l=42.0, t=691.0, r=954.0, b=817.0)px
+          |           | Text = '[Les secrets connus sont masqués, mais les noms de modèles et détails d’erreurs peuvent rester. Vérifiez le fichier avant partage. Aucun envoi automatique.]'
+          |           | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |           |-Node #1521 at (l=42.0, t=691.0, r=954.0, b=796.0)px, Tag: 'ExportDiagnosticLog'
+          |             Focused = 'false'
+          |             Role = 'Button'
+          |             Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |             Actions = [OnClick, RequestFocus]
+          |             MergeDescendants = 'true'
+          |              |-Node #1523 at (l=42.0, t=691.0, r=568.0, b=744.0)px
+          |                Text = '[Exporter le journal de diagnostic]'
+          |                Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |-Node #150 at (l=0.0, t=0.0, r=1080.0, b=253.0)px
+            IsContainer = 'true'
+            Shape = 'RoundedCornerShape(topStart = CornerSize(size = 28.0.dp), topEnd = CornerSize(size = 28.0.dp), bottomEnd = CornerSize(size = 28.0.dp), bottomStart = CornerSize(size = 28.0.dp))'
+             |-Node #154 at (l=32.0, t=95.0, r=158.0, b=221.0)px, Tag: 'HermesShellDrawerButton'
+             | ContentDescription = '[Ouvrir le menu de navigation]'
+             | Focused = 'false'
+             | Role = 'Button'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+             | Actions = [OnClick, RequestFocus]
+             | MergeDescendants = 'true'
+             |  |-Node #156 at (l=72.0, t=140.0, r=119.0, b=145.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #157 at (l=72.0, t=156.0, r=119.0, b=161.0)px
+             |  | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |  |-Node #158 at (l=72.0, t=172.0, r=119.0, b=177.0)px
+             |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 1.0.dp), topEnd = CornerSize(size = 1.0.dp), bottomEnd = CornerSize(size = 1.0.dp), bottomStart = CornerSize(size = 1.0.dp))'
+             |-Node #159 at (l=179.0, t=119.0, r=258.0, b=198.0)px
+             | ContentDescription = '[Logo Agent]'
+             | Role = 'Image'
+             | Shape = 'RectangleShape'
+             |-Node #161 at (l=279.0, t=106.0, r=460.0, b=169.0)px
+             | Text = '[Réglages]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #162 at (l=279.0, t=169.0, r=793.0, b=211.0)px
+             | Text = '[Fournisseur de runtime et configuration API]'
+             | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #164 at (l=814.0, t=126.0, r=944.0, b=190.0)px
+             | IsContainer = 'true'
+             | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+             |  |-Node #165 at (l=830.0, t=137.0, r=928.0, b=179.0)px
+             |    Text = '[ALPHA]'
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #166 at (l=955.0, t=126.0, r=1048.0, b=190.0)px
+               IsContainer = 'true'
+               Shape = 'RoundedCornerShape(topStart = CornerSize(size = 999.0.dp), topEnd = CornerSize(size = 999.0.dp), bottomEnd = CornerSize(size = 999.0.dp), bottomStart = CornerSize(size = 999.0.dp))'
+                |-Node #167 at (l=971.0, t=137.0, r=1032.0, b=179.0)px
+                  Text = '[Fork]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

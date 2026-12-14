@@ -1,0 +1,17 @@
+{
+  "artifact_archive_bytes": 51056579,
+  "artifact_created_at": "2026-12-14T21:42:50Z",
+  "artifact_digest": "sha256:5248c52fbf8af9a969fc8d4ad8a28ef5b46ae55911c933a98125f1b3bd965b99",
+  "artifact_expires_at": "2027-03-14T21:42:16Z",
+  "artifact_id": 16812712944,
+  "artifact_name": "hermes-android-perfetto-v0.13.163-cb2f2d422fb09ef79098eb26ca9254ea7d4ed6d1cc5768a89ab9e0545eeb7755",
+  "repository": "adybag14-cyber/hermes-agent",
+  "retention_days": 90,
+  "schema": "hermes-android-perfetto-release-receipt-v1",
+  "source_manifest_sha256": "93591ae5ea56f82f4aa2ad19e2e0fd8609a098c93089415a49e5e953eddf1196",
+  "tag": "v0.13.163",
+  "workflow_head_sha": "d6e10c826bfa4849ab1f92229651d18566d3695a",
+  "workflow_run_attempt": 1,
+  "workflow_run_id": 49400031582,
+  "workflow_url": "https://github.com/adybag14-cyber/hermes-agent/actions/runs/49400031582"
+}
