@@ -196,6 +196,36 @@ def test_android_push_workflow_uses_node24_ready_action_versions():
     assert 'python -m pytest' not in workflow
 
 
+def test_unit_workflows_install_the_test_jdk_without_switching_the_build_jdk():
+    workflows = REPO_ROOT / ".github/workflows"
+    gradle = (REPO_ROOT / "android/app/build.gradle.kts").read_text(encoding="utf-8")
+    (test_jdk,) = re.findall(r"JavaLanguageVersion\.of\((\d+)\)", gradle)
+    props = (REPO_ROOT / "android/gradle.properties").read_text(encoding="utf-8")
+    (homes,) = re.findall(r"^org\.gradle\.java\.installations\.fromEnv=(.+)$", props, re.M)
+    assert f"JAVA_HOME_{test_jdk}_X64" in homes.split(",")
+
+    def installed_jdks(name):
+        config = yaml.safe_load((workflows / name).read_text(encoding="utf-8"))
+        (setup,) = [
+            step for job in config["jobs"].values() for step in job["steps"]
+            if step.get("uses", "").startswith("actions/setup-java@")
+        ]
+        return setup["with"]["java-version"].split()
+
+    # The signed candidate task is packaging-only. Host tests need the same
+    # default JDK plus a separate runtime capable of loading the AAR.
+    (build_jdk,) = installed_jdks("android-device-candidate.yml")
+    unit_workflows = {
+        path.name for path in workflows.glob("android*.yml")
+        if ":app:testDebugUnitTest" in path.read_text(encoding="utf-8")
+    }
+    assert {"android.yml", "android-release.yml"} <= unit_workflows
+    for workflow in unit_workflows:
+        versions = installed_jdks(workflow)
+        assert test_jdk in versions[:-1], workflow
+        assert versions[-1] == build_jdk, workflow
+
+
 def test_android_push_workflow_compiles_android_test_sources():
     workflow = (REPO_ROOT / ".github/workflows/android.yml").read_text(encoding="utf-8")
 

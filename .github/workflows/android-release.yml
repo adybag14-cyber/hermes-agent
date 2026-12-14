@@ -30,11 +30,14 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Set up Java 21
+      - name: Set up JDK 25 for host tests and JDK 21 for Android builds
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
-          java-version: '21'
+          # The last JDK stays on PATH and in JAVA_HOME.
+          java-version: |
+            25
+            21
           problem-matcher: true
 
       - name: Set up Python 3.13 for Chaquopy

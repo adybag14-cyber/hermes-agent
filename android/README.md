@@ -319,6 +319,15 @@ To test an Android AAR built locally from LiteRT-LM `main`:
 The version override must be one exact version. `latest.release`, `+`, and
 other moving dependency selectors are rejected for the release contract.
 
+## Host test JVM
+
+The LiteRT-LM 0.20.1 AAR includes Java 25 class files (major version 69).
+Use JDK 21 for Gradle and Android builds. For `:app:testDebugUnitTest`, also
+install JDK 25 in a Gradle-detectable location, or set `JAVA_HOME_25_X64`
+(`JAVA_HOME_25_ARM64` on ARM64) to its directory. Only the host test process
+uses that toolchain. Android bytecode still targets Java 17; an APK-only
+build, including the F-Droid recipe, does not need the test JDK.
+
 ## Building on Windows
 
 Use Android Studio's JBR and a real CPython 3.13 executable. Do not let Gradle

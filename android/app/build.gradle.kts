@@ -6,6 +6,8 @@ import com.chaquo.python.PythonPlugin
 import groovy.json.JsonSlurper
 import java.security.MessageDigest
 import org.gradle.api.artifacts.Configuration
+import org.gradle.jvm.toolchain.JavaLanguageVersion
+import org.gradle.jvm.toolchain.JavaToolchainService
 import java.nio.file.Files
 
 plugins {
@@ -345,6 +347,12 @@ if (hermesSourceDigest.isNotBlank()) {
     }
 }
 
+// LiteRT-LM 0.20.1 ships classfile 69. Resolve this launcher lazily for JVM tests
+// only; Android packaging and the F-Droid buildserver continue to use JDK 21.
+val hostTestLauncher = extensions.getByType<JavaToolchainService>().launcherFor {
+    languageVersion.set(JavaLanguageVersion.of(25))
+}
+
 android {
     namespace = "com.mobilefork.hermesagent"
     compileSdk = 37
@@ -476,6 +484,7 @@ android {
         unitTests {
             isIncludeAndroidResources = true
             all { test ->
+                test.javaLauncher.set(hostTestLauncher)
                 test.maxParallelForks = 1
                 test.jvmArgs(
                     "--add-opens=java.base/java.io=ALL-UNNAMED",
