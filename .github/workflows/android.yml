@@ -120,6 +120,7 @@ jobs:
 
       - name: Verify generated runtimes inside the APK
         run: |
+          python scripts/verify_android_fdroid_apk.py android/app/build/outputs/apk/debug/app-debug.apk
           python scripts/verify_android_runtime_package.py android/app/build/outputs/apk/debug/app-debug.apk \
             --python-bundle "${GRADLE_USER_HOME:-$HOME/.gradle}/hermes-python-runtime"
 

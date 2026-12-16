@@ -43,7 +43,7 @@ def _dex_entry_names(archive: zipfile.ZipFile, artifact: Path) -> list[str]:
         raise SourceBindingError("Android artifact contains duplicate application DEX entries")
     indexed_names.sort()
     indices = [index for index, _ in indexed_names]
-    if indices and indices != list(range(1, indices[-1] + 1)):
+    if any(index != expected for expected, index in enumerate(indices, start=1)):
         raise SourceBindingError("Android artifact application DEX sequence is not contiguous")
     return [name for _, name in indexed_names]
 
@@ -103,7 +103,7 @@ def _read_mutf8(
     return payload[start:offset]
 
 
-def _dex_string_values(payload: bytes, context: str) -> set[bytes]:
+def _dex_string_values(payload: bytes, context: str, *, types_only: bool = False) -> set[bytes]:
     # DEX stores string constants in an indexed string_data table. Parsing the
     # table avoids treating unrelated values such as Compose's "unbounded" as
     # the namespaced source-identity sentinel.
@@ -165,6 +165,22 @@ def _dex_string_values(payload: bytes, context: str) -> set[bytes]:
         ):
             raise SourceBindingError(f"Invalid DEX map authority in {context}")
 
+    type_indices: set[int] | None = None
+    if types_only:
+        type_count, type_offset = struct.unpack_from("<II", payload, 0x40)
+        if (
+            not 0 < type_count <= 65535
+            or type_offset < table_end
+            or type_offset % 4 != 0
+            or type_offset + type_count * 4 > data_offset
+            or map_items.get(0x0002) != (type_count, type_offset)
+        ):
+            raise SourceBindingError(f"Invalid DEX type table in {context}")
+        indices = struct.unpack_from(f"<{type_count}I", payload, type_offset)
+        if indices[-1] >= string_count or any(a >= b for a, b in zip(indices, indices[1:])):
+            raise SourceBindingError(f"Invalid DEX type descriptor index in {context}")
+        type_indices = set(indices)
+
     values: set[bytes] = set()
     string_data_offsets: set[int] = set()
     for index in range(string_count):
@@ -177,7 +193,9 @@ def _dex_string_values(payload: bytes, context: str) -> set[bytes]:
             raise SourceBindingError(f"Duplicate DEX string offset in {context}")
         string_data_offsets.add(string_data_offset)
         utf16_size, value_offset = _read_uleb128(payload, string_data_offset, context)
-        values.add(_read_mutf8(payload, value_offset, utf16_size, context))
+        value = _read_mutf8(payload, value_offset, utf16_size, context)
+        if type_indices is None or index in type_indices:
+            values.add(value)
     if map_items[0x2002][1] != min(string_data_offsets):
         raise SourceBindingError(f"Invalid DEX string-data map offset in {context}")
     return values
