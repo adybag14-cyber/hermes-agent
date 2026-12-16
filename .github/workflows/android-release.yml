@@ -81,12 +81,18 @@ jobs:
       - name: Verify tag and source release identity
         id: release_identity
         run: |
-          identity="$(python scripts/check_android_release_identity.py --tag "$GITHUB_REF_NAME")"
+          set -euo pipefail
+          identity="$(python scripts/check_android_release_identity.py --tag "$GITHUB_REF_NAME" --include-validation-profile)"
           printf '%s\n' "$identity"
           version_name="$(printf '%s\n' "$identity" | sed -n 's/^versionName=//p')"
           version_code="$(printf '%s\n' "$identity" | sed -n 's/^versionCode=//p')"
+          validation_profile="$(printf '%s\n' "$identity" | sed -n 's/^validationProfile=//p')"
           test -n "$version_name"
           test -n "$version_code"
+          case "$validation_profile" in
+            headed-avd-perfetto|full-fdroid-corrective-no-device) ;;
+            *) printf 'Unrecognized Android release validation profile\n' >&2; exit 1 ;;
+          esac
           source_identity="$(python scripts/android_release_evidence.py source-identity \
             --repo-root . \
             --require-clean)"
@@ -96,8 +102,43 @@ jobs:
           echo "version_name=$version_name" >> "$GITHUB_OUTPUT"
           echo "version_code=$version_code" >> "$GITHUB_OUTPUT"
           echo "source_digest=$source_digest" >> "$GITHUB_OUTPUT"
+          echo "validation_profile=$validation_profile" >> "$GITHUB_OUTPUT"
+
+      - name: Authorize Full corrective release validation
+        if: steps.release_identity.outputs.validation_profile == 'full-fdroid-corrective-no-device'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          EXPECTED_RELEASE_COMMIT: ${{ steps.authority.outputs.release_commit }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_SHA" = "$EXPECTED_RELEASE_COMMIT"
+          # The corrective profile makes no device-evidence claim and must never
+          # carry copied captures or a previously published trace receipt.
+          evidence_paths="$(git ls-tree -r --name-only HEAD -- \
+            "android/release-evidence/$GITHUB_REF_NAME" \
+            "android/release-evidence/perfetto-artifacts/$GITHUB_REF_NAME")"
+          test -z "$evidence_paths"
+          android_runs="$(gh api --method GET \
+            "repos/$GITHUB_REPOSITORY/actions/workflows/android.yml/runs" \
+            -f branch="$DEFAULT_BRANCH" -f event=push -f head_sha="$GITHUB_SHA" -F per_page=100)"
+          android_run="$(jq -er \
+            --arg repository "$GITHUB_REPOSITORY" --arg sha "$GITHUB_SHA" --arg branch "$DEFAULT_BRANCH" '
+              [.workflow_runs[]
+               | select(.path == ".github/workflows/android.yml"
+                        and .event == "push" and .head_branch == $branch and .head_sha == $sha
+                        and .head_repository.full_name == $repository and .repository.full_name == $repository)]
+              | sort_by(.run_number, .run_attempt) | last
+              | select(.status == "completed" and .conclusion == "success") | .id' <<< "$android_runs")"
+          printf '%s' "$android_run" | grep -Eq '^[1-9][0-9]*$'
+          {
+            printf '### Full F-Droid corrective release\n\n'
+            printf 'Exact-source Android CI: %s/%s/actions/runs/%s\n\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$android_run"
+            printf 'Physical device, emulator and Perfetto validation: not performed.\n'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Resolve the verified external Perfetto artifact
+        if: steps.release_identity.outputs.validation_profile == 'headed-avd-perfetto'
         id: perfetto
         env:
           GH_TOKEN: ${{ github.token }}
@@ -112,6 +153,7 @@ jobs:
             "$(jq -er .artifact_id "$RUNNER_TEMP/perfetto-receipt.json")" >> "$GITHUB_OUTPUT"
 
       - name: Download exact release traces before signing
+        if: steps.release_identity.outputs.validation_profile == 'headed-avd-perfetto'
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           artifact-ids: ${{ steps.perfetto.outputs.artifact_id }}
@@ -122,6 +164,7 @@ jobs:
           digest-mismatch: error
 
       - name: Verify committed headed-device release evidence
+        if: steps.release_identity.outputs.validation_profile == 'headed-avd-perfetto'
         run: |
           # This verifies evidence captured by the local hardware-accelerated
           # AVD lane. It does not turn the compile-only CI runner into device
@@ -302,7 +345,16 @@ jobs:
       - name: Verify final Full APK DEX before publication
         run: python scripts/verify_android_fdroid_apk.py android/app/build/outputs/apk/release/app-universal-release.apk
 
+      - name: Verify final Full corrective APK alignment before publication
+        if: steps.release_identity.outputs.validation_profile == 'full-fdroid-corrective-no-device'
+        run: |
+          set -euo pipefail
+          sdk_root="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          "$sdk_root/build-tools/36.0.0/zipalign" -c -P 16 4 \
+            android/app/build/outputs/apk/release/app-universal-release.apk
+
       - name: Require final release APK to match the certified physical-device candidate
+        if: steps.release_identity.outputs.validation_profile == 'headed-avd-perfetto'
         working-directory: android
         env:
           HERMES_RELEASE_TAG: ${{ github.ref_name }}
@@ -393,13 +445,26 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           HERMES_RELEASE_TAG: ${{ github.ref_name }}
+          HERMES_VALIDATION_PROFILE: ${{ steps.release_identity.outputs.validation_profile }}
+          EXPECTED_VERSION_CODE: ${{ steps.release_identity.outputs.version_code }}
         run: |
+          set -euo pipefail
           title="Agent ${HERMES_RELEASE_TAG}"
           notes_file="RELEASE_${HERMES_RELEASE_TAG}.md"
+          if [ "$HERMES_VALIDATION_PROFILE" = 'full-fdroid-corrective-no-device' ]; then
+            notes_file="$RUNNER_TEMP/full-fdroid-corrective-notes.md"
+            {
+              cat "fastlane/metadata/android/en-US/changelogs/${EXPECTED_VERSION_CODE}.txt"
+              printf '\nThis corrective Full release did not run physical-device or emulator tests and has no Perfetto traces.\n'
+            } > "$notes_file"
+          fi
           if gh release view "$HERMES_RELEASE_TAG" >/dev/null 2>&1; then
             edit_args=(--draft --target "$GITHUB_SHA" --title "$title")
             if [ -f "$notes_file" ]; then
               edit_args+=(--notes-file "$notes_file")
+            fi
+            if [ "$HERMES_VALIDATION_PROFILE" = 'full-fdroid-corrective-no-device' ]; then
+              test "$(gh release view "$HERMES_RELEASE_TAG" --json isDraft --jq .isDraft)" = 'true'
             fi
             gh release edit "$HERMES_RELEASE_TAG" "${edit_args[@]}"
           else

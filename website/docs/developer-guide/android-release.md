@@ -24,6 +24,19 @@ Release flow:
 8. GitHub Actions creates or updates the matching release as a draft, uploads the APK, AAB, and checksum files, and verifies the complete asset manifest.
 9. The workflow publishes the release only after the signed artifacts and checksums pass verification.
 
+## The v0.13.164 Full corrective release
+
+This F-Droid packaging fix uses the one-version `full-fdroid-corrective-no-device`
+profile. The maintainer chose not to run physical-device or emulator tests or
+capture Perfetto traces for this release. It does not reuse older evidence.
+The workflow requires a successful Android push run for the tagged commit on
+the live default branch, followed by the normal tagged Python and Android
+regression checks, signing, APK/source and runtime verification, 16 KiB APK
+alignment, and the final Full-only APK policy scan. The GitHub release notes
+record which tests were not performed. Fresh F-Droid updater discovery and
+pinned-buildserver reproduction against the public APK still follow publication.
+Other tags retain the normal headed-device and trace gates above.
+
 ## Published-latest compatibility monitoring
 
 Release and F-Droid builds continue to use the exact `liteRtLmStableVersion` pin in `android/app/build.gradle.kts`. The normal Android and Android Release workflows fail if that release pin no longer matches Google Maven metadata.

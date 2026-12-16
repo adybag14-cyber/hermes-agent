@@ -63,6 +63,42 @@ def test_android_release_identity_matches_fdroid_metadata_and_rejects_a_wrong_ta
         identity_module.validate_release_identity(REPO_ROOT, f"v{major}.{minor}.{patch + 1}")
 
 
+@pytest.mark.parametrize(
+    ("version", "code", "profile"),
+    [
+        ("0.13.163", 146390, "headed-avd-perfetto"),
+        ("0.13.164", 146490, "full-fdroid-corrective-no-device"),
+        ("0.13.164-rc1", 146431, "headed-avd-perfetto"),
+        ("0.13.165", 146590, "headed-avd-perfetto"),
+    ],
+)
+def test_android_release_validation_profile_is_bound_to_exact_version(tmp_path, version, code, profile):
+    fdroid = tmp_path / "fdroid"
+    fdroid.mkdir()
+    (fdroid / "com.mobilefork.hermesagent.version").write_text(
+        f"versionName={version}\nversionCode={code}\n",
+        encoding="utf-8",
+    )
+    metadata = fdroid / "com.mobilefork.hermesagent.yml.template"
+    metadata.write_text(f"CurrentVersion: {version}\nCurrentVersionCode: {code}\n", encoding="utf-8")
+    argv = [
+        sys.executable, str(REPO_ROOT / "scripts/check_android_release_identity.py"),
+        "--repo-root", str(tmp_path), "--tag", f"v{version}", "--include-validation-profile",
+    ]
+    result = subprocess.run(argv, capture_output=True, text=True, check=True)
+    assert result.stdout.splitlines() == [
+        f"versionName={version}",
+        f"versionCode={code}",
+        f"validationProfile={profile}",
+    ]
+
+    metadata.write_text(f"CurrentVersion: {version}\nCurrentVersionCode: {code + 1}\n", encoding="utf-8")
+    rejected = subprocess.run(argv, capture_output=True, text=True)
+    assert rejected.returncode != 0
+    assert "Android versionCode mismatch" in rejected.stderr
+    assert "validationProfile" not in rejected.stdout
+
+
 def _assert_external_actions_are_commit_pinned(workflow: str) -> None:
     action_refs = re.findall(r"^\s*-?\s*uses:\s*([^\s#]+)", workflow, flags=re.MULTILINE)
     assert action_refs
