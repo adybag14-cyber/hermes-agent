@@ -33,11 +33,13 @@ def _uleb128(value: int) -> bytes:
             return bytes(encoded)
 
 
-def _dex_with_strings(*values: str) -> bytes:
-    values = tuple(sorted(values))
+def _dex_with_strings(*values: str, types: tuple[str, ...] = ()) -> bytes:
+    values = tuple(sorted((*values, *types)))
+    indices = [values.index(t) for t in sorted(types)]
     header_size = 0x70
     string_ids_offset = header_size
-    string_data_offset = string_ids_offset + len(values) * 4
+    type_offset = string_ids_offset + len(values) * 4
+    string_data_offset = type_offset + len(indices) * 4
     data = bytearray()
     offsets: list[int] = []
     for value in values:
@@ -50,24 +52,28 @@ def _dex_with_strings(*values: str) -> bytes:
     while (string_data_offset + len(data)) % 4:
         data.append(0)
     map_offset = string_data_offset + len(data)
-    map_items = (
+    map_items = [
         (0x0000, 1, 0),
         (0x0001, len(values), string_ids_offset),
         (0x2002, len(values), offsets[0]),
         (0x1000, 1, map_offset),
-    )
+    ]
+    if indices:
+        map_items.insert(2, (0x0002, len(indices), type_offset))
     data.extend(struct.pack("<I", len(map_items)))
     for item_type, item_count, item_offset in map_items:
         data.extend(struct.pack("<HHII", item_type, 0, item_count, item_offset))
 
-    file_size = header_size + len(values) * 4 + len(data)
+    file_size = string_data_offset + len(data)
     header = bytearray(header_size)
     header[:8] = b"dex\n035\0"
     struct.pack_into("<III", header, 0x20, file_size, header_size, 0x12345678)
     struct.pack_into("<I", header, 0x34, map_offset)
     struct.pack_into("<II", header, 0x38, len(values), string_ids_offset)
+    if indices:
+        struct.pack_into("<II", header, 0x40, len(indices), type_offset)
     struct.pack_into("<II", header, 0x68, len(data), string_data_offset)
-    payload = header + b"".join(struct.pack("<I", offset) for offset in offsets) + data
+    payload = header + b"".join(struct.pack("<I", offset) for offset in offsets + indices) + data
     payload[12:32] = hashlib.sha1(payload[32:]).digest()  # noqa: S324 - DEX format
     struct.pack_into("<I", payload, 8, zlib.adler32(payload[12:]) & 0xFFFFFFFF)
     return bytes(payload)
@@ -215,3 +221,66 @@ def test_release_artifact_wraps_invalid_zip(tmp_path):
 
     with pytest.raises(verifier.SourceBindingError, match="Unable to inspect"):
         verifier.verify_source_binding(artifact, EXPECTED_DIGEST)
+
+
+@pytest.mark.parametrize(
+    "descriptor",
+    [
+        "Lcom/google/android/play/core/aipacks/AiPackManager;",
+        "Lcom/google/android/play/core/assetpacks/AssetPackManager;",
+        "Lcom/google/android/play/core/common/PlayCoreDialogWrapperActivity;",
+        "[[Lcom/google/android/gms/tasks/Task;",
+        "Lcom/google/android/gms/common/GoogleApiAvailability;",
+        "Lcom/google/firebase/FirebaseException;",
+    ],
+)
+def test_full_apk_rejects_nonfree_types_in_secondary_dex_even_if_only_referenced(tmp_path, descriptor):
+    from scripts.verify_android_fdroid_apk import verify
+
+    apk = tmp_path / "app.apk"
+    with zipfile.ZipFile(apk, "w") as archive:
+        archive.writestr("classes.dex", _dex_with_strings(types=("Lorg/example/Safe;",)))
+        archive.writestr("classes2.dex", _dex_with_strings(types=(descriptor,)))
+    with pytest.raises(ValueError, match="Forbidden Play/GMS/Firebase types"):
+        verify(apk)
+
+
+def test_full_apk_retains_local_model_runtime_and_ignores_strings_that_are_not_types(tmp_path):
+    from scripts.verify_android_fdroid_apk import verify
+
+    apk = tmp_path / "app.apk"
+    with zipfile.ZipFile(apk, "w") as archive:
+        archive.writestr(
+            "classes.dex",
+            _dex_with_strings(
+                "Lcom/google/android/play/core/aipacks/AiPackManager;",
+                types=(
+                    "Lcom/google/ai/edge/litertlm/Engine;",
+                    "Lcom/google/ai/edge/litert/CompiledModel;",
+                    "Lcom/google/firebase/encoders/Encoder;",
+                ),
+            ),
+        )
+    assert verify(apk) == ["classes.dex"]
+
+
+@pytest.mark.parametrize("invalid", ["missing", "hidden", "gap", "no-types", "offset", "index"])
+def test_full_apk_rejects_incomplete_or_unreadable_type_evidence(tmp_path, invalid):
+    from scripts.verify_android_fdroid_apk import SourceBindingError, verify
+
+    apk = tmp_path / "app.apk"
+    payload = bytearray(_dex_with_strings(types=("Lorg/example/Safe;",)))
+    if invalid == "offset":
+        struct.pack_into("<I", payload, 0x44, 0)
+    if invalid == "index":
+        offset = struct.unpack_from("<I", payload, 0x44)[0]
+        struct.pack_into("<I", payload, offset, 1)
+    _resign_dex(payload)
+    with zipfile.ZipFile(apk, "w") as archive:
+        if invalid != "missing":
+            archive.writestr("classes.dex", payload)
+        if invalid in ("hidden", "gap", "no-types"):
+            entry = {"hidden": "assets/hidden.dex", "gap": "classes3.dex", "no-types": "classes2.dex"}
+            archive.writestr(entry[invalid], _dex_with_strings("text only"))
+    with pytest.raises(SourceBindingError):
+        verify(apk)

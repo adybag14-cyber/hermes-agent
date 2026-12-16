@@ -1,5 +1,16 @@
 import java.util.Properties
 import java.io.ByteArrayOutputStream
+import java.io.ByteArrayInputStream
+import java.time.LocalDateTime
+import java.util.zip.ZipEntry
+import java.util.zip.ZipInputStream
+import java.util.zip.ZipOutputStream
+import org.gradle.api.artifacts.transform.CacheableTransform
+import org.gradle.api.artifacts.transform.InputArtifact
+import org.gradle.api.artifacts.transform.TransformAction
+import org.gradle.api.artifacts.transform.TransformOutputs
+import org.gradle.api.artifacts.transform.TransformParameters
+import org.gradle.api.artifacts.type.ArtifactTypeDefinition
 import org.gradle.process.ExecOperations
 import javax.inject.Inject
 import com.chaquo.python.PythonPlugin
@@ -847,7 +858,72 @@ afterEvaluate {
     }
 }
 
+// LiteRT 2.4.1 packages an optional Play-backed download adapter in its Apache-2.0
+// API AAR. Removing the proprietary dependency alone leaves references to absent
+// Play/GMS types in DEX. Hermes supplies local files to LiteRT-LM, never Play AI packs.
+// Keep the rest of the AAR (including JNI, manifest and notices) intact. See #40.
+@CacheableTransform
+abstract class LocalLiteRtApi : TransformAction<TransformParameters.None> {
+    @get:InputArtifact
+    @get:PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract val inputArtifact: Provider<FileSystemLocation>
+
+    private fun rewriteZip(bytes: ByteArray, edit: (String, ByteArray) -> ByteArray?): ByteArray {
+        val result = ByteArrayOutputStream()
+        ZipOutputStream(result).use { output ->
+            ZipInputStream(ByteArrayInputStream(bytes)).use { input ->
+                while (true) {
+                    val entry = input.nextEntry ?: break
+                    val content = edit(entry.name, input.readBytes()) ?: continue
+                    output.putNextEntry(ZipEntry(entry.name).apply {
+                        timeLocal = LocalDateTime.of(1980, 2, 1, 0, 0)
+                    })
+                    output.write(content)
+                    output.closeEntry()
+                }
+            }
+        }
+        return result.toByteArray()
+    }
+
+    override fun transform(outputs: TransformOutputs) {
+        val aar = inputArtifact.get().asFile
+        val provider = "com/google/ai/edge/litert/deployment/AiPackModelProvider"
+        val removed = mutableSetOf<String>()
+        val localApi = rewriteZip(aar.readBytes()) { path, data ->
+            if (path != "classes.jar") data else rewriteZip(data) { name, bytes ->
+                if (name == "$provider.class" || (name.startsWith("$provider\$") && name.endsWith(".class"))) {
+                    removed.add(name)
+                    null
+                } else bytes
+            }
+        }
+        check(removed.size == 5 && "$provider.class" in removed) {
+            "Unexpected LiteRT AI pack adapter layout; review the dependency before packaging"
+        }
+        outputs.file(aar.name).writeBytes(localApi)
+    }
+}
+
 dependencies {
+    // Select only this exact upstream component; do not rewrite other AARs.
+    val artifactType = ArtifactTypeDefinition.ARTIFACT_TYPE_ATTRIBUTE
+    val apiWithPlay = "hermes-litert-api-with-play"
+    components.withModule("com.google.ai.edge.litert:litert-api") {
+        if (id.version == "2.4.1") {
+            allVariants {
+                attributes { attribute(artifactType, apiWithPlay) }
+                withDependencies {
+                    removeAll { it.group == "com.google.android.play" && it.name == "ai-delivery" }
+                }
+            }
+        }
+    }
+    registerTransform(LocalLiteRtApi::class) {
+        from.attribute(artifactType, apiWithPlay)
+        to.attribute(artifactType, "aar")
+    }
+
     val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
 
     implementation("androidx.core:core-ktx:1.19.1")

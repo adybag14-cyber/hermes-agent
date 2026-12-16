@@ -253,6 +253,7 @@ jobs:
           test -x "$apksigner"
           test -x "$aapt2"
           test -f "$unsigned_apk"
+          python ../scripts/verify_android_fdroid_apk.py "$unsigned_apk"
           python ../scripts/verify_android_runtime_package.py "$unsigned_apk" \
             --python-bundle "${GRADLE_USER_HOME:-$HOME/.gradle}/hermes-python-runtime"
           python ../scripts/verify_android_source_bound_artifact.py \
@@ -297,6 +298,9 @@ jobs:
       - name: Remove signing material
         if: ${{ always() }}
         run: rm -f android/release.keystore android/keystore.properties
+
+      - name: Verify final Full APK DEX before publication
+        run: python scripts/verify_android_fdroid_apk.py android/app/build/outputs/apk/release/app-universal-release.apk
 
       - name: Require final release APK to match the certified physical-device candidate
         working-directory: android
