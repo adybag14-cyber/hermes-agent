@@ -1,0 +1,1 @@
+移除完整版 APK 中未使用的 Google Play 模型分发依赖，修复 F-Droid 拒绝该 APK 的问题。保留 LiteRT-LM 0.20.1 和离线模型导入。发布前会检查打包后的 APK，防止问题复发。

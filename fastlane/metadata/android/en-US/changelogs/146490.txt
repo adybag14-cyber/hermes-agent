@@ -1,0 +1,1 @@
+Fix F-Droid rejection of the Full APK by removing the unused Google Play model delivery dependency. Keep LiteRT-LM 0.20.1 and offline model imports. Check the packaged app for this regression before publishing.
